@@ -56,6 +56,8 @@ export class Explorer {
   private lensTarget = 0;
   private colors: THREE.Color[];
   private focusCodes: Set<string> | null = null;
+  /** Called after every selection change (used by the classics panel). */
+  onSelect: ((p: Point | null) => void) | null = null;
 
   constructor(private v: Viewer, private atlas: Atlas) {
     this.colors = atlas.points.map((p) => new THREE.Color(MERIDIAN.get(p.meridian)!.color));
@@ -187,8 +189,8 @@ export class Explorer {
       const isSel = this.sel === pts[i];
       c.copy(this.colors[i]); if (dimmed && !isSel) c.lerp(dim, 0.72);
       P.setColor(i, c);
-      P.setFlag(i, isSel ? 1 : 0);
-      P.setSize(i, hidden && !isSel ? 0 : isSel ? 1 : i === this.hover ? 1.4 : off ? 0.45 : this.focusCodes ? 1.5 : dimmed ? 0.72 : 1);
+      P.setFlag(i, isSel ? 1 : this.focusCodes && !off ? 2 : 0);
+      P.setSize(i, hidden && !isSel ? 0 : isSel ? (this.focusCodes ? 1.6 : 1) : i === this.hover ? 1.4 : off ? 0.4 : this.focusCodes ? 2.1 : dimmed ? 0.72 : 1);
     }
     for (const m of MERIDIANS) {
       const hidden = !this.show.lines || (this.isolate !== null && m.code !== this.isolate);
@@ -234,6 +236,7 @@ export class Explorer {
   // ------------------------------------------------------------------ selection
   select(p: Point | null, fly = false, animate = true) {
     this.sel = p;
+    this.onSelect?.(p);
     if (p && this.isolate && p.meridian !== this.isolate) this.isolate = null;
     this.refresh();
     this.card.hidden = !p;
@@ -254,7 +257,8 @@ export class Explorer {
     const i = this.atlas.points.indexOf(p); const t0 = performance.now();
     const step = () => {
       const k = (performance.now() - t0) / 420; if (this.sel !== p) return;
-      this.v.points.setSize(i, k < 1 ? 1 + 0.5 * Math.sin(k * Math.PI) : 1);
+      const b = this.focusCodes ? 1.6 : 1;
+      this.v.points.setSize(i, k < 1 ? b * (1 + 0.5 * Math.sin(k * Math.PI)) : b);
       this.v.requestRender();
       if (k < 1) requestAnimationFrame(step);
     };
