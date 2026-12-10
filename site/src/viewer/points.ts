@@ -45,6 +45,7 @@ const FRAG = /* glsl */ `
 uniform vec3 uRim;
 uniform vec3 uInk;
 uniform vec3 uRing;
+uniform vec3 uFocus;
 uniform float uStyle;
 varying vec2 vUv;
 varying vec3 vColor;
@@ -77,12 +78,16 @@ void main() {
     col = mix(core, uRim, smoothstep(rim - raa * 0.6, rim, r));
     col = mix(col, uInk, smoothstep(1.0 - 1.6 * raa, 1.0 - 0.3 * raa, r) * 0.5);
     alpha = edge;
+    bool foc = vFlag > 1.5 && vFlag < 2.5;
     if (sel) {
-      float ring = band(d, 0.80, 0.97, aa);
-      float halo = band(d, 0.56, 0.80, aa);
-      col = mix(col, uRim, halo * 0.85);
-      col = mix(col, uRing, ring);
-      alpha = max(edge, max(ring, halo * 0.85));
+      float ring = band(d, 0.78, 0.98, aa);
+      float halo = band(d, 0.56, 0.78, aa);
+      col = mix(col, uRim, halo * 0.9);
+      col = mix(col, uFocus, ring);
+      alpha = max(edge, max(ring, halo * 0.9));
+    } else if (foc) {
+      float ring = band(r, 0.74, 1.0, raa);
+      col = mix(col, uFocus, ring);
     }
   }
   if (alpha < 0.01) discard;
@@ -131,7 +136,7 @@ export class PointCloud {
     const uniforms = {
       uWorld: { value: style.worldMm }, uMinPx: { value: style.minPx }, uMaxPx: { value: style.maxPx },
       uProjScale: { value: 1 }, uPxToNdc: { value: new THREE.Vector2(0.001, 0.001) }, uLift: { value: style.lift }, uPick: { value: 0 },
-      uRim: { value: new THREE.Color('#fbf8f2') }, uInk: { value: new THREE.Color('#2a2622') }, uRing: { value: new THREE.Color('#1d1b19') },
+      uRim: { value: new THREE.Color('#fbf8f2') }, uInk: { value: new THREE.Color('#2a2622') }, uRing: { value: new THREE.Color('#1d1b19') }, uFocus: { value: new THREE.Color('#d4442c') },
       uStyle: { value: style.style || 0 },
     };
     this.material = new THREE.ShaderMaterial({ vertexShader: VERT, fragmentShader: FRAG, uniforms, alphaToCoverage: true });

@@ -422,3 +422,23 @@ html[data-figure] .topbar, html[data-figure] .skip, html[data-figure] .page, htm
 .cl-det li { border-left: 2px solid var(--accent); padding: 4px 8px; font-size: 14px; line-height: 1.55; }
 .cl-det small { display: block; color: var(--muted); font-size: 11.5px; }
 .cl-warn { font-size: 12px; color: var(--accent); margin: 6px 2px; }
+
+.cl-read { font-size: 12px; color: var(--muted); margin: 6px 2px 0; line-height: 1.7; }
+.cl-c { display: inline-block; margin: 2px 4px 0 0; padding: 0 6px; border-radius: 8px; background: color-mix(in srgb, var(--accent) 10%, transparent); color: var(--ink); }
+.cl-c i { font-style: normal; color: var(--muted); }
+.cl-unk { display: block; color: var(--muted); font-style: italic; }
+
+.cl-mode { display: flex; gap: 0; margin: 8px 0 2px; border: 1px solid var(--line); border-radius: 9px; overflow: hidden; }
+.cl-mode button { flex: 1; min-height: 34px; border: 0; background: none; color: inherit; font: 500 12.5px var(--sans); cursor: pointer; }
+.cl-mode button + button { border-left: 1px solid var(--line); }
+.cl-mode button[aria-pressed="true"] { background: var(--accent); color: #fff; }
+.cl-badges { display: flex; flex-wrap: wrap; gap: 3px; }
+.cl-badges em, .cl-det li em { font-style: normal; font-size: 11px; color: var(--muted); border: 1px solid var(--line); border-radius: 8px; padding: 0 5px; }
+.cl-badges em.w { color: var(--accent); border-color: var(--accent); }
+.cl-how { margin: 8px 0; padding: 8px 10px; border: 1px solid var(--line); border-radius: 8px; font-size: 12.5px; }
+.cl-how details { margin-top: 4px; }
+.cl-how summary { cursor: pointer; }
+.cl-how p { margin: 4px 0 2px; color: var(--muted); font-size: 13px; line-height: 1.6; }
+.cl-how .w { color: var(--accent); font-weight: 600; }
+.cl-how small { display: block; margin-top: 6px; color: var(--muted); font-size: 11px; }
+.cl-empty { font-size: 12.5px; color: var(--muted); cursor: default; }
