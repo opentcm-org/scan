@@ -402,3 +402,23 @@ html[data-figure] .topbar, html[data-figure] .skip, html[data-figure] .page, htm
 .fig .legend b { font: 600 12px var(--mono); width: 22px; }
 .fig .flabel { position: absolute; transform: translate(-50%, -50%); font: 600 10.5px/1 var(--mono); color: #1f1c18; white-space: nowrap; text-shadow: 0 0 2px #fff, 0 0 2px #fff, 0 0 3px #fff; }
 .fig .ftitle { position: absolute; font-family: var(--serif); color: #1f1c18; }
+
+/* classics search */
+.classics .cl-q input { width: 100%; min-height: 38px; padding: 0 10px; border: 1px solid var(--line); border-radius: 8px; background: transparent; color: inherit; font: 14px var(--sans); }
+.cl-chips { display: flex; flex-wrap: wrap; gap: 4px; margin: 8px 0 4px; }
+.cl-chips button { border: 1px solid var(--line); background: none; color: inherit; border-radius: 12px; padding: 3px 8px; font: 12px var(--sans); cursor: pointer; }
+.cl-chips button[aria-pressed="true"] { border-color: var(--accent); color: var(--accent); }
+.cl-meta, .cl-note { font-size: 12px; color: var(--muted); margin: 6px 2px; }
+.cl-list { list-style: none; margin: 0; padding: 0; counter-reset: cl; }
+.cl-list li { display: grid; gap: 2px; padding: 6px 4px; border-radius: 6px; cursor: pointer; font-size: 13px; }
+.cl-list li:hover, .cl-list li[aria-current="true"] { background: color-mix(in srgb, var(--accent) 12%, transparent); }
+.cl-name i { font-style: normal; margin-right: 4px; font-size: 14px; }
+.cl-name em { font-style: normal; font-size: 11px; color: var(--muted); border: 1px solid var(--line); border-radius: 8px; padding: 0 5px; }
+.cl-name em.w { color: var(--accent); border-color: var(--accent); }
+.cl-bar { height: 4px; background: var(--line); border-radius: 2px; overflow: hidden; }
+.cl-bar span { display: block; height: 100%; background: var(--accent); }
+.cl-sub { font-size: 11.5px; color: var(--muted); }
+.cl-det ul { list-style: none; margin: 8px 0 0; padding: 0; display: grid; gap: 6px; }
+.cl-det li { border-left: 2px solid var(--accent); padding: 4px 8px; font-size: 14px; line-height: 1.55; }
+.cl-det small { display: block; color: var(--muted); font-size: 11.5px; }
+.cl-warn { font-size: 12px; color: var(--accent); margin: 6px 2px; }
