@@ -3,6 +3,7 @@ import { initLang } from './i18n';
 import { loadAtlas, url } from './data';
 import { Viewer } from './viewer/viewer';
 import { Explorer, bindChrome } from './ui/explorer';
+import { Classics } from './ui/classics';
 
 function webglOK() {
   try {
@@ -32,6 +33,7 @@ async function explorer() {
   try { v = new Viewer(document.getElementById('gl') as HTMLCanvasElement, atlas); } catch (e) { console.error(e); showFallback(); return; }
   const ex = new Explorer(v, atlas);
   explorerRef = ex;
+  new Classics(ex, atlas, document.getElementById('panel')!);
   ex.applyTheme();
   ex.resize();
   v.setView('home', false);

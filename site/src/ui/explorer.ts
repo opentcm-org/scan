@@ -55,6 +55,7 @@ export class Explorer {
   private lens = 0;
   private lensTarget = 0;
   private colors: THREE.Color[];
+  private focusCodes: Set<string> | null = null;
 
   constructor(private v: Viewer, private atlas: Atlas) {
     this.colors = atlas.points.map((p) => new THREE.Color(MERIDIAN.get(p.meridian)!.color));
@@ -181,12 +182,13 @@ export class Explorer {
     for (let i = 0; i < pts.length; i++) {
       const m = pts[i].meridian;
       const hidden = !this.show.points || (this.isolate !== null && m !== this.isolate);
-      const dimmed = this.hoverMer !== null && m !== this.hoverMer && !hidden;
+      const off = this.focusCodes !== null && !this.focusCodes.has(pts[i].code);
+      const dimmed = (this.hoverMer !== null && m !== this.hoverMer && !hidden) || off;
       const isSel = this.sel === pts[i];
       c.copy(this.colors[i]); if (dimmed && !isSel) c.lerp(dim, 0.72);
       P.setColor(i, c);
       P.setFlag(i, isSel ? 1 : 0);
-      P.setSize(i, hidden && !isSel ? 0 : isSel ? 1 : i === this.hover ? 1.4 : dimmed ? 0.72 : 1);
+      P.setSize(i, hidden && !isSel ? 0 : isSel ? 1 : i === this.hover ? 1.4 : off ? 0.45 : this.focusCodes ? 1.5 : dimmed ? 0.72 : 1);
     }
     for (const m of MERIDIANS) {
       const hidden = !this.show.lines || (this.isolate !== null && m.code !== this.isolate);
@@ -217,6 +219,16 @@ export class Explorer {
   private setSkinOpacity(a: number) {
     this.v.body.setSkinOpacity(a);
     const out = this.panel.querySelector('.slider output'); if (out) out.textContent = `${Math.round(a * 100)}%`;
+  }
+
+  // ------------------------------------------------------------------ classics search hooks
+  /** Emphasise these point codes and dim the rest; null clears. */
+  setFocusCodes(codes: Set<string> | null) { this.focusCodes = codes; this.refresh(); }
+  /** Select a point by WHO code (left side for bilateral points) and fly to it. */
+  selectCode(code: string) {
+    const c = this.atlas.codes.find((x) => x.code === code); if (!c) return false;
+    const id = c.ids.find((x) => x.endsWith('_L')) || c.ids[0];
+    this.select(this.atlas.byId.get(id)!, true); return true;
   }
 
   // ------------------------------------------------------------------ selection
