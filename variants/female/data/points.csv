@@ -1,0 +1,671 @@
+id,code,side,meridian,index,name_pinyin,name_zh,x_mm,y_mm,z_mm,nearest_bone,bone_distance_mm
+LU1_L,LU1,L,LU,1,Zhongfu,中府,96.05,1305.30,42.70,Second rib.l,36.4
+LU1_R,LU1,R,LU,1,Zhongfu,中府,-96.03,1305.72,42.28,Second rib.r,36.4
+LU2_L,LU2,L,LU,2,Yunmen,云门,79.11,1318.70,29.62,Clavicle.l,17.2
+LU2_R,LU2,R,LU,2,Yunmen,云门,-78.33,1319.08,29.22,Clavicle.r,17.2
+LU3_L,LU3,L,LU,3,Tianfu,天府,200.86,1139.82,23.25,Humerus.l,25.7
+LU3_R,LU3,R,LU,3,Tianfu,天府,-201.00,1137.54,23.51,Humerus.r,25.7
+LU4_L,LU4,L,LU,4,Xiabai,侠白,201.14,1127.73,25.17,Humerus.l,28.3
+LU4_R,LU4,R,LU,4,Xiabai,侠白,-201.33,1125.74,25.38,Humerus.r,28.3
+LU5_L,LU5,L,LU,5,Chize,尺泽,213.64,1041.98,21.00,Humerus.l,21.8
+LU5_R,LU5,R,LU,5,Chize,尺泽,-213.64,1041.97,21.00,Humerus.r,21.8
+LU6_L,LU6,L,LU,6,Kongzui,孔最,214.53,957.61,33.33,Radius.l,31.1
+LU6_R,LU6,R,LU,6,Kongzui,孔最,-214.56,957.62,33.32,Radius.r,31.1
+LU7_L,LU7,L,LU,7,Lieque,列缺,240.47,859.72,29.57,Radius.l,8.6
+LU7_R,LU7,R,LU,7,Lieque,列缺,-240.47,859.72,29.57,Radius.r,8.6
+LU8_L,LU8,L,LU,8,Jingqu,经渠,237.37,855.56,42.57,Radius.l,8.2
+LU8_R,LU8,R,LU,8,Jingqu,经渠,-237.37,855.56,42.57,Radius.r,8.2
+LU9_L,LU9,L,LU,9,Taiyuan,太渊,238.20,843.61,47.20,Trapezium bone.l,10.1
+LU9_R,LU9,R,LU,9,Taiyuan,太渊,-238.19,843.64,47.21,Trapezium bone.r,10.1
+LU10_L,LU10,L,LU,10,Yuji,鱼际,241.39,824.18,51.70,First metacarpal bone.l,8.5
+LU10_R,LU10,R,LU,10,Yuji,鱼际,-241.41,824.09,51.70,First metacarpal bone.r,8.5
+LU11_L,LU11,L,LU,11,Shaoshang,少商,241.44,776.87,59.00,Distal phalanx of first finger of hand.l,4.4
+LU11_R,LU11,R,LU,11,Shaoshang,少商,-241.45,776.85,59.00,Distal phalanx of first finger of hand.r,4.4
+LI1_L,LI1,L,LI,1,Shangyang,商阳,234.87,725.57,60.06,Distal phalanx of second finger of hand.l,4.3
+LI1_R,LI1,R,LI,1,Shangyang,商阳,-234.88,725.62,60.07,Distal phalanx of second finger of hand.r,4.3
+LI2_L,LI2,L,LI,2,Erjian,二间,240.26,755.57,35.77,Proximal phalanx of second finger of hand.l,6.0
+LI2_R,LI2,R,LI,2,Erjian,二间,-240.26,755.56,35.77,Proximal phalanx of second finger of hand.r,6.0
+LI3_L,LI3,L,LI,3,Sanjian,三间,239.72,768.13,30.43,Second metacarpal bone.l,10.9
+LI3_R,LI3,R,LI,3,Sanjian,三间,-239.72,768.12,30.44,Second metacarpal bone.r,10.9
+LI4_L,LI4,L,LI,4,Hegu,合谷,242.14,798.94,29.37,First metacarpal bone.l,12.9
+LI4_R,LI4,R,LI,4,Hegu,合谷,-242.14,798.93,29.36,First metacarpal bone.r,12.9
+LI5_L,LI5,L,LI,5,Yangxi,阳溪,241.22,836.75,31.20,Radius.l,6.9
+LI5_R,LI5,R,LI,5,Yangxi,阳溪,-241.22,836.76,31.19,Radius.r,6.9
+LI6_L,LI6,L,LI,6,Pianli,偏历,239.60,884.76,21.45,Radius.l,9.5
+LI6_R,LI6,R,LI,6,Pianli,偏历,-239.60,884.78,21.44,Radius.r,9.5
+LI7_L,LI7,L,LI,7,Wenliu,温溜,237.66,921.26,13.60,Radius.l,11.8
+LI7_R,LI7,R,LI,7,Wenliu,温溜,-237.66,921.26,13.60,Radius.r,11.8
+LI8_L,LI8,L,LI,8,Xialian,下廉,232.05,969.84,4.10,Radius.l,26.2
+LI8_R,LI8,R,LI,8,Xialian,下廉,-232.05,969.84,4.09,Radius.r,26.2
+LI9_L,LI9,L,LI,9,Shanglian,上廉,230.46,982.97,1.68,Radius.l,28.4
+LI9_R,LI9,R,LI,9,Shanglian,上廉,-230.46,982.97,1.69,Radius.r,28.4
+LI10_L,LI10,L,LI,10,Shousanli,手三里,227.73,1004.62,-1.14,Radius.l,29.3
+LI10_R,LI10,R,LI,10,Shousanli,手三里,-227.74,1004.61,-1.13,Radius.r,29.3
+LI11_L,LI11,L,LI,11,Quchi,曲池,219.16,1037.76,-6.66,Humerus.l,17.3
+LI11_R,LI11,R,LI,11,Quchi,曲池,-219.16,1037.75,-6.66,Humerus.r,17.3
+LI12_L,LI12,L,LI,12,Zhouliao,肘髎,216.27,1052.60,-5.65,Humerus.l,19.7
+LI12_R,LI12,R,LI,12,Zhouliao,肘髎,-216.36,1052.25,-5.62,Humerus.r,19.7
+LI13_L,LI13,L,LI,13,Shouwuli,手五里,212.04,1092.79,3.35,Humerus.l,30.5
+LI13_R,LI13,R,LI,13,Shouwuli,手五里,-212.04,1092.80,3.32,Humerus.r,30.5
+LI14_L,LI14,L,LI,14,Binao,臂臑,208.08,1166.63,2.53,Humerus.l,25.0
+LI14_R,LI14,R,LI,14,Binao,臂臑,-208.01,1163.98,2.90,Humerus.r,25.0
+LI15_L,LI15,L,LI,15,Jianyu,肩髃,154.09,1321.56,2.57,Scapula.l,11.8
+LI15_R,LI15,R,LI,15,Jianyu,肩髃,-154.05,1321.58,2.55,Scapula.r,11.8
+LI16_L,LI16,L,LI,16,Jugu,巨骨,119.89,1329.49,-45.42,Clavicle.l,23.4
+LI16_R,LI16,R,LI,16,Jugu,巨骨,-120.01,1329.49,-45.35,Clavicle.r,23.4
+LI17_L,LI17,L,LI,17,Tianding,天鼎,42.55,1374.68,20.16,Vertebra C5,35.9
+LI17_R,LI17,R,LI,17,Tianding,天鼎,-42.29,1375.47,21.08,Vertebra C5,35.9
+LI18_L,LI18,L,LI,18,Futu,扶突,41.67,1391.21,25.88,Mandible,32.3
+LI18_R,LI18,R,LI,18,Futu,扶突,-41.70,1391.22,25.76,Mandible,32.3
+LI19_L,LI19,L,LI,19,Kouheliao,口禾髎,30.44,1433.93,107.94,Maxilla.l,8.6
+LI19_R,LI19,R,LI,19,Kouheliao,口禾髎,-30.39,1434.43,107.96,Maxilla.r,8.6
+LI20_L,LI20,L,LI,20,Yingxiang,迎香,-32.16,1443.64,106.82,Maxilla.r,8.6
+LI20_R,LI20,R,LI,20,Yingxiang,迎香,32.11,1443.55,106.86,Maxilla.l,8.6
+ST1_L,ST1,L,ST,1,Chengqi,承泣,44.89,1462.39,100.68,Zygomatic bone.l,9.6
+ST1_R,ST1,R,ST,1,Chengqi,承泣,-44.94,1462.47,100.66,Zygomatic bone.r,9.6
+ST2_L,ST2,L,ST,2,Sibai,四白,43.22,1453.55,100.43,Maxilla.l,11.7
+ST2_R,ST2,R,ST,2,Sibai,四白,-43.18,1453.54,100.45,Maxilla.r,11.7
+ST3_L,ST3,L,ST,3,Juliao,巨髎,43.02,1442.63,97.35,Maxilla.l,12.8
+ST3_R,ST3,R,ST,3,Juliao,巨髎,-43.06,1442.38,97.21,Maxilla.r,12.8
+ST4_L,ST4,L,ST,4,Dicang,地仓,41.02,1423.82,92.34,Upper first premolar.l,11.5
+ST4_R,ST4,R,ST,4,Dicang,地仓,-41.41,1423.75,91.69,Upper first premolar.r,11.5
+ST5_L,ST5,L,ST,5,Daying,大迎,47.26,1414.54,51.28,Mandible,13.8
+ST5_R,ST5,R,ST,5,Daying,大迎,-47.37,1414.73,51.11,Mandible,13.8
+ST6_L,ST6,L,ST,6,Jiache,颊车,53.50,1434.17,31.69,Mandible,17.2
+ST6_R,ST6,R,ST,6,Jiache,颊车,-53.46,1433.80,32.26,Mandible,17.2
+ST7_L,ST7,L,ST,7,Xiaguan,下关,75.65,1454.07,21.65,Temporal bone.l,7.8
+ST7_R,ST7,R,ST,7,Xiaguan,下关,-75.72,1454.08,21.57,Temporal bone.r,7.8
+ST8_L,ST8,L,ST,8,Touwei,头维,61.93,1543.12,48.63,Frontal bone,5.9
+ST8_R,ST8,R,ST,8,Touwei,头维,-61.92,1543.12,48.63,Frontal bone,5.9
+ST9_L,ST9,L,ST,9,Renying,人迎,31.19,1376.99,38.41,Hyoid bone,25.1
+ST9_R,ST9,R,ST,9,Renying,人迎,-31.06,1376.88,38.50,Hyoid bone,25.1
+ST10_L,ST10,L,ST,10,Shuitu,水突,25.45,1356.77,39.69,Clavicle.l,36.6
+ST10_R,ST10,R,ST,10,Shuitu,水突,-25.77,1356.83,39.49,Clavicle.r,36.6
+ST11_L,ST11,L,ST,11,Qishe,气舍,18.69,1330.89,42.47,Clavicle.l,11.8
+ST11_R,ST11,R,ST,11,Qishe,气舍,-18.59,1330.94,42.48,Clavicle.r,11.8
+ST12_L,ST12,L,ST,12,Quepen,缺盆,48.04,1329.22,30.05,Clavicle.l,15.1
+ST12_R,ST12,R,ST,12,Quepen,缺盆,-47.93,1329.28,30.04,Clavicle.r,15.1
+ST13_L,ST13,L,ST,13,Qihu,气户,55.23,1312.73,45.00,Clavicle.l,16.3
+ST13_R,ST13,R,ST,13,Qihu,气户,-55.28,1312.65,45.07,Clavicle.r,16.3
+ST14_L,ST14,L,ST,14,Kufang,库房,69.74,1290.03,58.58,Second rib.l,31.2
+ST14_R,ST14,R,ST,14,Kufang,库房,-70.35,1290.12,58.36,Second rib.r,31.2
+ST15_L,ST15,L,ST,15,Wuyi,屋翳,81.58,1258.29,84.83,Third rib.l,38.4
+ST15_R,ST15,R,ST,15,Wuyi,屋翳,-81.37,1259.90,83.65,Third rib.r,38.4
+ST16_L,ST16,L,ST,16,Yingchuang,膺窗,94.34,1230.09,100.58,Fourth rib.l,34.8
+ST16_R,ST16,R,ST,16,Yingchuang,膺窗,-92.73,1231.76,100.12,Fourth rib.r,34.8
+ST17_L,ST17,L,ST,17,Ruzhong,乳中,111.75,1186.70,118.26,Fifth rib.l,41.4
+ST17_R,ST17,R,ST,17,Ruzhong,乳中,-112.00,1188.58,116.84,Fifth rib.r,41.4
+ST18_L,ST18,L,ST,18,Rugen,乳根,104.51,1132.25,105.88,Sixth rib.l,18.2
+ST18_R,ST18,R,ST,18,Rugen,乳根,-104.41,1132.17,105.78,Sixth rib.r,18.2
+ST19_L,ST19,L,ST,19,Burong,不容,42.18,1096.63,124.64,Sixth rib.l,61.6
+ST19_R,ST19,R,ST,19,Burong,不容,-42.05,1096.51,124.68,Sixth rib.r,61.6
+ST20_L,ST20,L,ST,20,Chengman,承满,41.89,1073.93,125.66,Sixth rib.l,75.2
+ST20_R,ST20,R,ST,20,Chengman,承满,-42.22,1073.77,125.64,Sixth rib.r,75.2
+ST21_L,ST21,L,ST,21,Liangmen,梁门,39.66,1047.71,122.98,Seventh rib.l,87.1
+ST21_R,ST21,R,ST,21,Liangmen,梁门,-40.32,1047.51,122.87,Seventh rib.r,87.1
+ST22_L,ST22,L,ST,22,Guanmen,关门,36.58,1025.21,120.71,Eighth rib.l,94.0
+ST22_R,ST22,R,ST,22,Guanmen,关门,-37.87,1025.25,120.44,Eighth rib.r,94.0
+ST23_L,ST23,L,ST,23,Taiyi,太乙,37.54,1001.95,117.65,Eighth rib.l,107.9
+ST23_R,ST23,R,ST,23,Taiyi,太乙,-37.98,1001.79,117.53,Eighth rib.r,107.9
+ST24_L,ST24,L,ST,24,Huaroumen,滑肉门,40.67,979.82,117.40,Vertebra L3,105.2
+ST24_R,ST24,R,ST,24,Huaroumen,滑肉门,-40.65,979.80,117.41,Vertebra L3,105.2
+ST25_L,ST25,L,ST,25,Tianshu,天枢,43.24,958.55,119.48,Vertebra L3,106.0
+ST25_R,ST25,R,ST,25,Tianshu,天枢,-43.42,958.78,119.40,Vertebra L3,106.1
+ST26_L,ST26,L,ST,26,Wailing,外陵,43.03,928.67,120.39,Hip bone.l,95.9
+ST26_R,ST26,R,ST,26,Wailing,外陵,-45.59,927.09,118.81,Hip bone.r,95.9
+ST27_L,ST27,L,ST,27,Daju,大巨,41.85,890.77,112.88,Hip bone.l,84.2
+ST27_R,ST27,R,ST,27,Daju,大巨,-45.39,892.13,112.43,Hip bone.r,84.2
+ST28_L,ST28,L,ST,28,Shuidao,水道,38.28,865.56,107.29,Hip bone.l,84.0
+ST28_R,ST28,R,ST,28,Shuidao,水道,-43.54,867.53,106.95,Hip bone.r,84.0
+ST29_L,ST29,L,ST,29,Guilai,归来,41.03,837.38,101.37,Hip bone.l,52.5
+ST29_R,ST29,R,ST,29,Guilai,归来,-40.99,837.91,101.46,Hip bone.r,52.5
+ST30_L,ST30,L,ST,30,Qichong,气冲,42.67,806.12,92.36,Hip bone.l,24.7
+ST30_R,ST30,R,ST,30,Qichong,气冲,-41.48,805.99,92.31,Hip bone.r,24.7
+ST31_L,ST31,L,ST,31,Biguan,髀关,104.88,743.95,94.88,Femur.l,69.9
+ST31_R,ST31,R,ST,31,Biguan,髀关,-104.84,743.95,94.89,Femur.r,69.9
+ST32_L,ST32,L,ST,32,Futu,伏兔,93.61,533.99,59.53,Femur.l,52.1
+ST32_R,ST32,R,ST,32,Futu,伏兔,-93.61,534.01,59.54,Femur.r,52.1
+ST33_L,ST33,L,ST,33,Yinshi,阴市,82.80,484.52,42.62,Femur.l,49.3
+ST33_R,ST33,R,ST,33,Yinshi,阴市,-82.75,484.25,42.54,Femur.r,49.3
+ST34_L,ST34,L,ST,34,Liangqiu,梁丘,83.27,460.54,34.91,Femur.l,48.7
+ST34_R,ST34,R,ST,34,Liangqiu,梁丘,-83.26,460.43,34.87,Femur.r,48.7
+ST35_L,ST35,L,ST,35,Dubi,犊鼻,90.00,395.99,5.13,Patella.l,29.8
+ST35_R,ST35,R,ST,35,Dubi,犊鼻,-90.50,396.53,5.18,Patella.r,29.8
+ST36_L,ST36,L,ST,36,Zusanli,足三里,97.37,337.07,5.18,Tibia.l,27.8
+ST36_R,ST36,R,ST,36,Zusanli,足三里,-98.08,338.44,5.14,Tibia.r,27.8
+ST37_L,ST37,L,ST,37,Shangjuxu,上巨虚,102.72,276.73,1.37,Tibia.l,30.1
+ST37_R,ST37,R,ST,37,Shangjuxu,上巨虚,-102.88,278.89,1.56,Tibia.r,30.1
+ST38_L,ST38,L,ST,38,Tiaokou,条口,97.16,243.68,-1.15,Tibia.l,23.5
+ST38_R,ST38,R,ST,38,Tiaokou,条口,-97.10,246.13,-0.99,Tibia.r,23.5
+ST39_L,ST39,L,ST,39,Xiajuxu,下巨虚,100.78,222.12,-3.03,Tibia.l,22.8
+ST39_R,ST39,R,ST,39,Xiajuxu,下巨虚,-100.56,224.05,-2.81,Tibia.r,22.8
+ST40_L,ST40,L,ST,40,Fenglong,丰隆,117.24,238.62,-8.97,Fibula.l,33.9
+ST40_R,ST40,R,ST,40,Fenglong,丰隆,-116.24,244.96,-7.60,Fibula.r,33.9
+ST41_L,ST41,L,ST,41,Jiexi,解溪,86.04,88.32,3.61,Navicular bone.l,13.3
+ST41_R,ST41,R,ST,41,Jiexi,解溪,-85.20,92.87,0.84,Navicular bone.r,13.4
+ST42_L,ST42,L,ST,42,Chongyang,冲阳,82.55,60.48,30.96,Second metatarsal bone.l,9.4
+ST42_R,ST42,R,ST,42,Chongyang,冲阳,-82.98,59.69,31.68,Second metatarsal bone.r,9.4
+ST43_L,ST43,L,ST,43,Xiangu,陷谷,91.07,30.55,80.27,Third metatarsal bone.l,7.6
+ST43_R,ST43,R,ST,43,Xiangu,陷谷,-90.84,30.61,80.29,Third metatarsal bone.r,7.6
+ST44_L,ST44,L,ST,44,Neiting,内庭,91.47,22.67,95.47,Proximal phalanx of third finger of foot.l,6.3
+ST44_R,ST44,R,ST,44,Neiting,内庭,-91.48,22.51,94.87,Proximal phalanx of third finger of foot.r,6.3
+ST45_L,ST45,L,ST,45,Lidui,厉兑,91.39,17.41,125.12,Distal phalanx of third finger of foot.l,6.3
+ST45_R,ST45,R,ST,45,Lidui,厉兑,-91.38,17.41,125.12,Distal phalanx of third finger of foot.r,6.3
+SP1_L,SP1,L,SP,1,Yinbai,隐白,67.54,19.57,128.87,Distal phalanx of first finger of foot.l,6.0
+SP1_R,SP1,R,SP,1,Yinbai,隐白,-67.54,19.57,128.88,Distal phalanx of first finger of foot.r,6.0
+SP2_L,SP2,L,SP,2,Dadu,大都,42.95,23.74,111.14,Proximal phalanx of first finger of foot.l,2.0
+SP2_R,SP2,R,SP,2,Dadu,大都,-42.96,23.75,111.22,Proximal phalanx of first finger of foot.r,2.0
+SP3_L,SP3,L,SP,3,Taibai,太白,39.05,22.56,89.46,First metatarsal bone.l,8.4
+SP3_R,SP3,R,SP,3,Taibai,太白,-38.98,22.42,89.29,First metatarsal bone.r,8.4
+SP4_L,SP4,L,SP,4,Gongsun,公孙,39.31,27.90,65.83,First metatarsal bone.l,13.0
+SP4_R,SP4,R,SP,4,Gongsun,公孙,-39.30,27.89,65.88,First metatarsal bone.r,13.0
+SP5_L,SP5,L,SP,5,Shangqiu,商丘,59.02,75.85,-6.39,Talus.l,11.2
+SP5_R,SP5,R,SP,5,Shangqiu,商丘,-59.02,75.63,-6.10,Talus.r,11.2
+SP6_L,SP6,L,SP,6,Sanyinjiao,三阴交,60.56,157.51,-35.92,Tibia.l,17.6
+SP6_R,SP6,R,SP,6,Sanyinjiao,三阴交,-60.49,157.71,-36.41,Tibia.r,17.6
+SP7_L,SP7,L,SP,7,Lougu,漏谷,53.70,212.11,-30.13,Tibia.l,25.5
+SP7_R,SP7,R,SP,7,Lougu,漏谷,-53.87,212.34,-29.67,Tibia.r,25.6
+SP8_L,SP8,L,SP,8,Diji,地机,39.84,287.90,-39.93,Tibia.l,37.4
+SP8_R,SP8,R,SP,8,Diji,地机,-39.96,287.09,-39.23,Tibia.r,37.4
+SP9_L,SP9,L,SP,9,Yinlingquan,阴陵泉,37.73,353.01,-51.93,Tibia.l,10.8
+SP9_R,SP9,R,SP,9,Yinlingquan,阴陵泉,-37.73,353.28,-52.07,Tibia.r,10.8
+SP10_L,SP10,L,SP,10,Xuehai,血海,40.59,465.23,20.06,Femur.l,45.4
+SP10_R,SP10,R,SP,10,Xuehai,血海,-40.48,465.13,19.86,Femur.r,45.4
+SP11_L,SP11,L,SP,11,Jimen,箕门,54.85,626.63,83.95,Femur.l,52.6
+SP11_R,SP11,R,SP,11,Jimen,箕门,-54.84,626.58,83.94,Femur.r,52.6
+SP12_L,SP12,L,SP,12,Chongmen,冲门,63.31,807.49,93.83,Hip bone.l,46.9
+SP12_R,SP12,R,SP,12,Chongmen,冲门,-63.06,807.49,93.79,Hip bone.r,46.9
+SP13_L,SP13,L,SP,13,Fushe,府舍,73.37,833.31,93.29,Hip bone.l,54.4
+SP13_R,SP13,R,SP,13,Fushe,府舍,-74.48,838.39,94.16,Hip bone.r,54.4
+SP14_L,SP14,L,SP,14,Fujie,腹结,90.48,925.79,101.72,Hip bone.l,49.1
+SP14_R,SP14,R,SP,14,Fujie,腹结,-90.67,926.84,100.82,Hip bone.r,49.1
+SP15_L,SP15,L,SP,15,Daheng,大横,91.84,952.71,97.59,Hip bone.l,71.8
+SP15_R,SP15,R,SP,15,Daheng,大横,-91.32,953.91,97.76,Hip bone.r,71.8
+SP16_L,SP16,L,SP,16,Fuai,腹哀,89.78,1026.02,94.82,Eighth rib.l,57.1
+SP16_R,SP16,R,SP,16,Fuai,腹哀,-89.85,1026.09,94.75,Eighth rib.r,57.1
+SP17_L,SP17,L,SP,17,Shidou,食窦,118.49,1143.92,77.39,Sixth rib.l,20.8
+SP17_R,SP17,R,SP,17,Shidou,食窦,-118.65,1144.58,76.58,Sixth rib.r,20.8
+SP18_L,SP18,L,SP,18,Tianxi,天溪,121.47,1185.17,89.02,Fifth rib.l,39.6
+SP18_R,SP18,R,SP,18,Tianxi,天溪,-121.50,1184.91,89.55,Fifth rib.r,39.6
+SP19_L,SP19,L,SP,19,Xiongxiang,胸乡,116.17,1213.11,92.58,Fourth rib.l,40.3
+SP19_R,SP19,R,SP,19,Xiongxiang,胸乡,-116.12,1213.71,92.36,Fourth rib.r,40.3
+SP20_L,SP20,L,SP,20,Zhourong,周荣,106.69,1245.24,85.94,Third rib.l,45.6
+SP20_R,SP20,R,SP,20,Zhourong,周荣,-112.76,1279.35,60.56,Third rib.r,45.6
+SP21_L,SP21,L,SP,21,Dabao,大包,131.34,1155.14,28.24,Seventh rib.l,16.2
+SP21_R,SP21,R,SP,21,Dabao,大包,-131.61,1155.25,26.49,Seventh rib.r,16.2
+HT1_L,HT1,L,HT,1,Jiquan,极泉,133.84,1205.06,8.08,Sixth rib.l,25.9
+HT1_R,HT1,R,HT,1,Jiquan,极泉,-133.59,1202.35,7.24,Sixth rib.r,25.9
+HT2_L,HT2,L,HT,2,Qingling,青灵,146.86,1089.73,-31.83,Humerus.l,34.5
+HT2_R,HT2,R,HT,2,Qingling,青灵,-146.86,1089.77,-31.85,Humerus.r,34.5
+HT3_L,HT3,L,HT,3,Shaohai,少海,162.48,1035.87,11.18,Humerus.l,16.7
+HT3_R,HT3,R,HT,3,Shaohai,少海,-162.45,1035.93,11.16,Humerus.r,16.7
+HT4_L,HT4,L,HT,4,Lingdao,灵道,207.25,855.35,38.02,Ulna.l,13.2
+HT4_R,HT4,R,HT,4,Lingdao,灵道,-207.24,855.35,38.00,Ulna.r,13.2
+HT5_L,HT5,L,HT,5,Tongli,通里,209.20,846.92,38.99,Ulna.l,10.4
+HT5_R,HT5,R,HT,5,Tongli,通里,-209.19,846.92,38.98,Ulna.r,10.4
+HT6_L,HT6,L,HT,6,Yinxi,阴郄,210.05,840.07,39.43,Ulna.l,9.1
+HT6_R,HT6,R,HT,6,Yinxi,阴郄,-210.06,840.07,39.44,Ulna.r,9.1
+HT7_L,HT7,L,HT,7,Shenmen,神门,211.32,833.46,41.70,Pisiform bone.l,7.0
+HT7_R,HT7,R,HT,7,Shenmen,神门,-211.32,833.46,41.69,Pisiform bone.r,7.0
+HT8_L,HT8,L,HT,8,Shaofu,少府,201.70,788.95,75.38,Fifth metacarpal bone.l,13.8
+HT8_R,HT8,R,HT,8,Shaofu,少府,-201.70,788.94,75.38,Fifth metacarpal bone.r,13.8
+HT9_L,HT9,L,HT,9,Shaochong,少冲,215.90,742.11,81.44,Distal phalanx of fifth finger of hand.l,3.3
+HT9_R,HT9,R,HT,9,Shaochong,少冲,-216.01,742.43,81.29,Distal phalanx of fifth finger of hand.r,3.3
+SI1_L,SI1,L,SI,1,Shaoze,少泽,177.97,764.26,108.71,Middle phalanx of fifth finger of hand.l,3.3
+SI1_R,SI1,R,SI,1,Shaoze,少泽,-179.88,763.80,107.56,Middle phalanx of fifth finger of hand.r,3.3
+SI2_L,SI2,L,SI,2,Qiangu,前谷,215.82,769.45,60.74,Proximal phalanx of fifth finger of hand.l,5.7
+SI2_R,SI2,R,SI,2,Qiangu,前谷,-215.81,769.45,60.77,Proximal phalanx of fifth finger of hand.r,5.7
+SI3_L,SI3,L,SI,3,Houxi,后溪,213.97,786.00,50.94,Fifth metacarpal bone.l,8.9
+SI3_R,SI3,R,SI,3,Houxi,后溪,-213.88,786.14,50.98,Fifth metacarpal bone.r,8.9
+SI4_L,SI4,L,SI,4,Wangu,腕骨,205.68,814.49,52.20,Fifth metacarpal bone.l,15.2
+SI4_R,SI4,R,SI,4,Wangu,腕骨,-205.67,814.49,52.22,Fifth metacarpal bone.r,15.2
+SI5_L,SI5,L,SI,5,Yanggu,阳谷,211.92,830.09,44.13,Pisiform bone.l,4.0
+SI5_R,SI5,R,SI,5,Yanggu,阳谷,-211.92,830.09,44.12,Pisiform bone.r,4.0
+SI6_L,SI6,L,SI,6,Yanglao,养老,212.05,844.17,15.33,Ulna.l,7.7
+SI6_R,SI6,R,SI,6,Yanglao,养老,-212.05,844.17,15.33,Ulna.r,7.7
+SI7_L,SI7,L,SI,7,Zhizheng,支正,187.00,910.51,7.61,Ulna.l,17.5
+SI7_R,SI7,R,SI,7,Zhizheng,支正,-187.00,910.53,7.60,Ulna.r,17.5
+SI8_L,SI8,L,SI,8,Xiaohai,小海,157.93,1030.30,-18.62,Humerus.l,10.6
+SI8_R,SI8,R,SI,8,Xiaohai,小海,-157.98,1030.35,-18.75,Humerus.r,10.6
+SI9_L,SI9,L,SI,9,Jianzhen,肩贞,123.97,1234.58,-60.75,Scapula.l,49.2
+SI9_R,SI9,R,SI,9,Jianzhen,肩贞,-123.97,1234.58,-60.74,Scapula.r,49.2
+SI10_L,SI10,L,SI,10,Naoshu,臑俞,126.59,1281.80,-66.85,Scapula.l,31.6
+SI10_R,SI10,R,SI,10,Naoshu,臑俞,-126.64,1281.85,-66.82,Scapula.r,31.6
+SI11_L,SI11,L,SI,11,Tianzong,天宗,91.50,1265.83,-79.28,Scapula.l,33.0
+SI11_R,SI11,R,SI,11,Tianzong,天宗,-91.48,1265.82,-79.28,Scapula.r,33.0
+SI12_L,SI12,L,SI,12,Bingfeng,秉风,99.22,1299.61,-72.75,Scapula.l,22.8
+SI12_R,SI12,R,SI,12,Bingfeng,秉风,-99.31,1299.90,-72.64,Scapula.r,22.8
+SI13_L,SI13,L,SI,13,Quyuan,曲垣,54.76,1289.55,-78.88,Scapula.l,30.0
+SI13_R,SI13,R,SI,13,Quyuan,曲垣,-54.80,1289.50,-78.90,Scapula.r,30.0
+SI14_L,SI14,L,SI,14,Jianwaishu,肩外俞,55.93,1328.88,-60.40,Scapula.l,37.2
+SI14_R,SI14,R,SI,14,Jianwaishu,肩外俞,-54.79,1328.12,-60.84,Scapula.r,37.2
+SI15_L,SI15,L,SI,15,Jianzhongshu,肩中俞,35.87,1343.48,-50.26,Vertebra T2,38.7
+SI15_R,SI15,R,SI,15,Jianzhongshu,肩中俞,-35.68,1343.05,-50.47,Vertebra T2,38.7
+SI16_L,SI16,L,SI,16,Tianchuang,天窗,44.35,1393.33,13.48,Vertebra C4,28.4
+SI16_R,SI16,R,SI,16,Tianchuang,天窗,-44.36,1393.68,13.63,Vertebra C4,28.6
+SI17_L,SI17,L,SI,17,Tianrong,天容,45.86,1413.45,27.75,Mandible,13.9
+SI17_R,SI17,R,SI,17,Tianrong,天容,-45.79,1412.83,26.94,Mandible,13.9
+SI18_L,SI18,L,SI,18,Quanliao,颧髎,54.49,1443.89,79.69,Zygomatic bone.l,12.5
+SI18_R,SI18,R,SI,18,Quanliao,颧髎,-54.45,1443.89,79.83,Zygomatic bone.r,12.5
+SI19_L,SI19,L,SI,19,Tinggong,听宫,74.24,1453.79,18.45,Temporal bone.l,9.1
+SI19_R,SI19,R,SI,19,Tinggong,听宫,-74.06,1453.75,18.52,Temporal bone.r,9.1
+BL1_L,BL1,L,BL,1,Jingming,睛明,22.52,1475.87,105.41,Maxilla.l,2.7
+BL1_R,BL1,R,BL,1,Jingming,睛明,-22.55,1475.89,105.40,Maxilla.r,2.7
+BL2_L,BL2,L,BL,2,Zanzhu,攒竹,12.95,1493.50,106.93,Frontal bone,8.3
+BL2_R,BL2,R,BL,2,Zanzhu,攒竹,-11.79,1495.91,109.55,Frontal bone,8.3
+BL3_L,BL3,L,BL,3,Meichong,眉冲,6.72,1567.28,91.24,Frontal bone,4.2
+BL3_R,BL3,R,BL,3,Meichong,眉冲,-6.71,1567.28,91.24,Frontal bone,4.2
+BL4_L,BL4,L,BL,4,Qucha,曲差,19.57,1566.44,89.12,Frontal bone,4.4
+BL4_R,BL4,R,BL,4,Qucha,曲差,-19.57,1566.44,89.12,Frontal bone,4.4
+BL5_L,BL5,L,BL,5,Wuchu,五处,17.18,1577.26,77.09,Frontal bone,4.1
+BL5_R,BL5,R,BL,5,Wuchu,五处,-17.18,1577.26,77.09,Frontal bone,4.1
+BL6_L,BL6,L,BL,6,Chengguang,承光,19.33,1590.68,44.76,Parietal bone.l,4.6
+BL6_R,BL6,R,BL,6,Chengguang,承光,-19.36,1590.67,44.76,Frontal bone,4.7
+BL7_L,BL7,L,BL,7,Tongtian,通天,23.82,1589.85,12.86,Parietal bone.l,4.3
+BL7_R,BL7,R,BL,7,Tongtian,通天,-23.83,1589.85,12.87,Parietal bone.r,4.1
+BL8_L,BL8,L,BL,8,Luoque,络却,24.72,1577.66,-24.78,Parietal bone.l,4.7
+BL8_R,BL8,R,BL,8,Luoque,络却,-24.72,1577.66,-24.78,Parietal bone.r,4.6
+BL9_L,BL9,L,BL,9,Yuzhen,玉枕,25.19,1466.36,-45.41,Occipital bone,5.7
+BL9_R,BL9,R,BL,9,Yuzhen,玉枕,-25.19,1466.36,-45.41,Occipital bone,5.7
+BL10_L,BL10,L,BL,10,Tianzhu,天柱,17.07,1425.77,-25.11,Occipital bone,24.6
+BL10_R,BL10,R,BL,10,Tianzhu,天柱,-17.06,1425.77,-25.11,Occipital bone,24.6
+BL11_L,BL11,L,BL,11,Dazhu,大杼,27.47,1326.78,-58.61,Vertebra T1,37.0
+BL11_R,BL11,R,BL,11,Dazhu,大杼,-25.53,1325.83,-58.83,Vertebra T1,37.0
+BL12_L,BL12,L,BL,12,Fengmen,风门,22.95,1301.18,-68.01,Vertebra T2,39.5
+BL12_R,BL12,R,BL,12,Fengmen,风门,-22.60,1300.88,-67.93,Vertebra T2,39.5
+BL13_L,BL13,L,BL,13,Feishu,肺俞,21.96,1276.86,-71.89,Vertebra T3,37.0
+BL13_R,BL13,R,BL,13,Feishu,肺俞,-21.97,1276.89,-71.89,Vertebra T3,37.0
+BL14_L,BL14,L,BL,14,Jueyinshu,厥阴俞,24.02,1249.91,-74.54,Scapula.l,38.2
+BL14_R,BL14,R,BL,14,Jueyinshu,厥阴俞,-24.02,1249.91,-74.54,Scapula.r,38.2
+BL15_L,BL15,L,BL,15,Xinshu,心俞,21.81,1225.91,-73.22,Scapula.l,40.1
+BL15_R,BL15,R,BL,15,Xinshu,心俞,-21.81,1225.90,-73.22,Scapula.r,40.1
+BL16_L,BL16,L,BL,16,Dushu,督俞,20.76,1193.54,-68.24,Vertebra T6,44.5
+BL16_R,BL16,R,BL,16,Dushu,督俞,-20.78,1193.54,-68.24,Vertebra T6,44.5
+BL17_L,BL17,L,BL,17,Geshu,膈俞,21.12,1157.83,-58.76,Eighth rib.l,45.2
+BL17_R,BL17,R,BL,17,Geshu,膈俞,-21.12,1157.83,-58.76,Eighth rib.r,45.2
+BL18_L,BL18,L,BL,18,Ganshu,肝俞,14.92,1097.70,-39.59,Vertebra T9,42.2
+BL18_R,BL18,R,BL,18,Ganshu,肝俞,-14.93,1097.68,-39.59,Vertebra T9,42.2
+BL19_L,BL19,L,BL,19,Danshu,胆俞,13.72,1075.13,-37.18,Vertebra T10,38.7
+BL19_R,BL19,R,BL,19,Danshu,胆俞,-13.74,1075.12,-37.19,Vertebra T10,38.8
+BL20_L,BL20,L,BL,20,Pishu,脾俞,12.48,1047.38,-35.42,Eleventh rib.l,39.6
+BL20_R,BL20,R,BL,20,Pishu,脾俞,-12.49,1047.41,-35.42,Eleventh rib.r,39.6
+BL21_L,BL21,L,BL,21,Weishu,胃俞,12.20,1012.24,-35.49,Twelfth rib.l,37.5
+BL21_R,BL21,R,BL,21,Weishu,胃俞,-12.25,1011.89,-35.51,Twelfth rib.r,37.5
+BL22_L,BL22,L,BL,22,Sanjiaoshu,三焦俞,16.09,973.81,-43.34,Vertebra L1,41.5
+BL22_R,BL22,R,BL,22,Sanjiaoshu,三焦俞,-15.84,972.72,-43.60,Vertebra L1,41.5
+BL23_L,BL23,L,BL,23,Shenshu,肾俞,21.08,950.16,-51.27,Vertebra L2,41.9
+BL23_R,BL23,R,BL,23,Shenshu,肾俞,-17.26,949.55,-51.54,Vertebra L2,41.9
+BL24_L,BL24,L,BL,24,Qihaishu,气海俞,22.66,931.32,-60.01,Vertebra L3,43.0
+BL24_R,BL24,R,BL,24,Qihaishu,气海俞,-18.09,931.09,-60.90,Vertebra L3,43.0
+BL25_L,BL25,L,BL,25,Dachangshu,大肠俞,24.00,912.10,-70.18,Hip bone.l,31.2
+BL25_R,BL25,R,BL,25,Dachangshu,大肠俞,-19.49,911.17,-70.45,Hip bone.r,31.2
+BL26_L,BL26,L,BL,26,Guanyuanshu,关元俞,24.96,897.39,-79.49,Hip bone.l,21.0
+BL26_R,BL26,R,BL,26,Guanyuanshu,关元俞,-20.84,896.20,-79.55,Hip bone.r,21.0
+BL27_L,BL27,L,BL,27,Xiaochangshu,小肠俞,25.77,885.43,-89.45,Hip bone.l,33.6
+BL27_R,BL27,R,BL,27,Xiaochangshu,小肠俞,-22.01,882.60,-90.56,Hip bone.r,33.6
+BL28_L,BL28,L,BL,28,Pangguangshu,膀胱俞,22.89,870.92,-95.15,Sacrum,42.0
+BL28_R,BL28,R,BL,28,Pangguangshu,膀胱俞,-21.75,870.53,-95.39,Sacrum,42.0
+BL29_L,BL29,L,BL,29,Zhonglushu,中膂俞,20.40,856.16,-100.23,Sacrum,49.1
+BL29_R,BL29,R,BL,29,Zhonglushu,中膂俞,-20.28,856.68,-100.08,Sacrum,49.1
+BL30_L,BL30,L,BL,30,Baihuanshu,白环俞,17.96,838.30,-102.05,Sacrum,57.8
+BL30_R,BL30,R,BL,30,Baihuanshu,白环俞,-18.13,838.30,-102.13,Sacrum,57.8
+BL31_L,BL31,L,BL,31,Shangliao,上髎,17.79,881.63,-89.97,Sacrum,33.8
+BL31_R,BL31,R,BL,31,Shangliao,上髎,-13.86,880.73,-89.42,Sacrum,33.8
+BL32_L,BL32,L,BL,32,Chiliao,次髎,15.64,869.13,-91.93,Sacrum,32.8
+BL32_R,BL32,R,BL,32,Chiliao,次髎,-12.07,869.03,-92.52,Sacrum,32.7
+BL33_L,BL33,L,BL,33,Zhongliao,中髎,11.32,854.74,-95.49,Sacrum,38.6
+BL33_R,BL33,R,BL,33,Zhongliao,中髎,-10.96,855.12,-95.21,Sacrum,38.6
+BL34_L,BL34,L,BL,34,Xialiao,下髎,7.70,839.98,-95.29,Sacrum,49.8
+BL34_R,BL34,R,BL,34,Xialiao,下髎,-7.67,840.18,-95.24,Sacrum,49.8
+BL35_L,BL35,L,BL,35,Huiyang,会阳,4.42,820.11,-92.38,Coccyx,55.4
+BL35_R,BL35,R,BL,35,Huiyang,会阳,-4.03,820.29,-92.06,Coccyx,55.4
+BL36_L,BL36,L,BL,36,Chengfu,承扶,26.21,756.87,-71.89,Hip bone.l,78.3
+BL36_R,BL36,R,BL,36,Chengfu,承扶,-25.07,759.19,-73.55,Hip bone.r,78.3
+BL37_L,BL37,L,BL,37,Yinmen,殷门,52.80,608.50,-60.12,Femur.l,80.5
+BL37_R,BL37,R,BL,37,Yinmen,殷门,-48.91,611.99,-58.36,Femur.r,80.5
+BL38_L,BL38,L,BL,38,Fuxi,浮郄,92.56,433.65,-79.74,Femur.l,20.5
+BL38_R,BL38,R,BL,38,Fuxi,浮郄,-94.72,440.68,-77.03,Femur.r,20.5
+BL39_L,BL39,L,BL,39,Weiyang,委阳,103.67,430.46,-78.24,Femur.l,18.0
+BL39_R,BL39,R,BL,39,Weiyang,委阳,-103.39,429.90,-78.47,Femur.r,18.0
+BL40_L,BL40,L,BL,40,Weizhong,委中,68.73,417.05,-84.40,Femur.l,28.4
+BL40_R,BL40,R,BL,40,Weizhong,委中,-81.67,424.39,-83.32,Femur.r,28.4
+BL41_L,BL41,L,BL,41,Fufen,附分,47.54,1305.59,-72.01,Scapula.l,32.5
+BL41_R,BL41,R,BL,41,Fufen,附分,-47.14,1305.46,-72.03,Scapula.r,32.5
+BL42_L,BL42,L,BL,42,Pohu,魄户,49.56,1278.77,-80.50,Scapula.l,28.5
+BL42_R,BL42,R,BL,42,Pohu,魄户,-49.63,1278.82,-80.51,Scapula.r,28.5
+BL43_L,BL43,L,BL,43,Gaohuang,膏肓,48.41,1251.51,-81.17,Scapula.l,31.1
+BL43_R,BL43,R,BL,43,Gaohuang,膏肓,-48.41,1251.50,-81.17,Scapula.r,31.1
+BL44_L,BL44,L,BL,44,Shentang,神堂,47.97,1226.90,-80.03,Scapula.l,25.2
+BL44_R,BL44,R,BL,44,Shentang,神堂,-47.97,1226.90,-80.03,Scapula.r,25.2
+BL45_L,BL45,L,BL,45,Yixi,譩譆,44.87,1194.50,-74.24,Scapula.l,22.9
+BL45_R,BL45,R,BL,45,Yixi,譩譆,-44.88,1194.52,-74.25,Scapula.r,22.9
+BL46_L,BL46,L,BL,46,Geguan,膈关,44.16,1159.17,-63.40,Scapula.l,31.8
+BL46_R,BL46,R,BL,46,Geguan,膈关,-44.11,1159.17,-63.39,Scapula.r,31.8
+BL47_L,BL47,L,BL,47,Hunmen,魂门,40.28,1103.30,-46.24,Ninth rib.l,37.2
+BL47_R,BL47,R,BL,47,Hunmen,魂门,-40.31,1103.32,-46.25,Ninth rib.r,37.2
+BL48_L,BL48,L,BL,48,Yanggang,阳纲,37.41,1080.26,-42.61,Tenth rib.l,37.5
+BL48_R,BL48,R,BL,48,Yanggang,阳纲,-37.46,1080.40,-42.63,Tenth rib.r,37.5
+BL49_L,BL49,L,BL,49,Yishe,意舍,33.32,1053.98,-40.18,Eleventh rib.l,33.9
+BL49_R,BL49,R,BL,49,Yishe,意舍,-32.97,1053.98,-40.13,Eleventh rib.r,33.9
+BL50_L,BL50,L,BL,50,Weicang,胃仓,27.46,1019.39,-37.98,Twelfth rib.l,31.8
+BL50_R,BL50,R,BL,50,Weicang,胃仓,-27.43,1019.67,-37.99,Twelfth rib.r,31.8
+BL51_L,BL51,L,BL,51,Huangmen,肓门,33.07,976.18,-43.74,Twelfth rib.l,35.5
+BL51_R,BL51,R,BL,51,Huangmen,肓门,-33.36,975.64,-43.84,Twelfth rib.r,35.5
+BL52_L,BL52,L,BL,52,Zhishi,志室,39.63,954.66,-48.44,Twelfth rib.l,46.5
+BL52_R,BL52,R,BL,52,Zhishi,志室,-39.87,953.38,-48.74,Twelfth rib.r,46.5
+BL53_L,BL53,L,BL,53,Baohuang,胞肓,55.12,864.89,-101.14,Hip bone.l,62.4
+BL53_R,BL53,R,BL,53,Baohuang,胞肓,-55.37,864.04,-101.55,Hip bone.r,62.4
+BL54_L,BL54,L,BL,54,Zhibian,秩边,45.90,834.72,-109.90,Sacrum,78.1
+BL54_R,BL54,R,BL,54,Zhibian,秩边,-45.18,835.18,-109.93,Sacrum,78.1
+BL55_L,BL55,L,BL,55,Heyang,合阳,73.87,380.18,-96.67,Tibia.l,45.7
+BL55_R,BL55,R,BL,55,Heyang,合阳,-75.12,373.98,-98.44,Tibia.r,45.7
+BL56_L,BL56,L,BL,56,Chengjin,承筋,81.39,309.13,-104.81,Fibula.l,69.8
+BL56_R,BL56,R,BL,56,Chengjin,承筋,-81.49,308.63,-104.83,Fibula.r,69.8
+BL57_L,BL57,L,BL,57,Chengshan,承山,88.86,246.37,-98.05,Fibula.l,62.3
+BL57_R,BL57,R,BL,57,Chengshan,承山,-88.12,245.91,-97.91,Fibula.r,62.3
+BL58_L,BL58,L,BL,58,Feiyang,飞扬,109.35,223.22,-92.06,Fibula.l,47.8
+BL58_R,BL58,R,BL,58,Feiyang,飞扬,-108.25,222.78,-92.15,Fibula.r,47.8
+BL59_L,BL59,L,BL,59,Fuyang,跗阳,94.81,140.57,-70.50,Fibula.l,26.6
+BL59_R,BL59,R,BL,59,Fuyang,跗阳,-94.83,140.25,-70.41,Fibula.r,26.6
+BL60_L,BL60,L,BL,60,Kunlun,昆仑,92.42,73.32,-59.70,Calcaneus.l,15.5
+BL60_R,BL60,R,BL,60,Kunlun,昆仑,-92.45,73.33,-59.66,Calcaneus.r,15.5
+BL61_L,BL61,L,BL,61,"Pucan, Pushen",仆参,100.09,35.21,-56.93,Calcaneus.l,11.0
+BL61_R,BL61,R,BL,61,"Pucan, Pushen",仆参,-100.09,35.55,-56.75,Calcaneus.r,11.0
+BL62_L,BL62,L,BL,62,Shenmai,申脉,107.30,64.28,-31.65,Fibula.l,9.0
+BL62_R,BL62,R,BL,62,Shenmai,申脉,-107.35,64.09,-31.42,Fibula.r,9.0
+BL63_L,BL63,L,BL,63,Jinmen,金门,113.27,30.24,3.49,Fifth metatarsal bone.l,11.5
+BL63_R,BL63,R,BL,63,Jinmen,金门,-113.31,30.37,5.97,Fifth metatarsal bone.r,11.5
+BL64_L,BL64,L,BL,64,Jinggu,京骨,118.24,24.34,22.75,Fifth metatarsal bone.l,15.3
+BL64_R,BL64,R,BL,64,Jinggu,京骨,-117.50,25.46,24.66,Fifth metatarsal bone.r,15.3
+BL65_L,BL65,L,BL,65,Shugu,束骨,119.31,21.77,54.99,Fifth metatarsal bone.l,13.3
+BL65_R,BL65,R,BL,65,Shugu,束骨,-119.22,21.86,55.02,Fifth metatarsal bone.r,13.3
+BL66_L,BL66,L,BL,66,Zutonggu,足通谷,119.93,18.02,72.44,Proximal phalanx of fifth finger of foot.l,7.5
+BL66_R,BL66,R,BL,66,Zutonggu,足通谷,-119.91,18.08,72.38,Proximal phalanx of fifth finger of foot.r,7.5
+BL67_L,BL67,L,BL,67,Zhiyin,至阴,119.58,17.21,86.61,Distal phalanx of fifth finger of foot.l,2.8
+BL67_R,BL67,R,BL,67,Zhiyin,至阴,-119.58,17.21,86.62,Distal phalanx of fifth finger of foot.r,2.8
+KI1_L,KI1,L,KI,1,Yongquan,涌泉,87.87,5.85,65.93,Fourth metatarsal bone.l,27.4
+KI1_R,KI1,R,KI,1,Yongquan,涌泉,-87.60,5.86,65.71,Fourth metatarsal bone.r,27.4
+KI2_L,KI2,L,KI,2,Rangu,然谷,55.70,56.47,5.06,Navicular bone.l,16.0
+KI2_R,KI2,R,KI,2,Rangu,然谷,-55.65,56.16,5.20,Navicular bone.r,16.0
+KI3_L,KI3,L,KI,3,Taixi,太溪,67.66,87.78,-56.48,Tibia.l,21.2
+KI3_R,KI3,R,KI,3,Taixi,太溪,-67.63,87.93,-56.45,Tibia.r,21.2
+KI4_L,KI4,L,KI,4,Dazhong,大钟,69.48,58.98,-55.35,Calcaneus.l,17.6
+KI4_R,KI4,R,KI,4,Dazhong,大钟,-69.60,59.16,-55.46,Calcaneus.r,17.6
+KI5_L,KI5,L,KI,5,Shuiquan,水泉,63.87,57.73,-45.95,Calcaneus.l,14.9
+KI5_R,KI5,R,KI,5,Shuiquan,水泉,-63.86,57.62,-45.92,Calcaneus.r,14.9
+KI6_L,KI6,L,KI,6,Zhaohai,照海,56.82,66.78,-27.93,Talus.l,12.6
+KI6_R,KI6,R,KI,6,Zhaohai,照海,-56.81,66.69,-27.89,Talus.r,12.6
+KI7_L,KI7,L,KI,7,Fuliu,复溜,63.08,134.51,-50.43,Tibia.l,19.5
+KI7_R,KI7,R,KI,7,Fuliu,复溜,-63.24,134.71,-50.82,Tibia.r,19.5
+KI8_L,KI8,L,KI,8,Jiaoxin,交信,61.88,131.48,-40.01,Tibia.l,12.9
+KI8_R,KI8,R,KI,8,Jiaoxin,交信,-61.97,131.67,-40.75,Tibia.r,12.9
+KI9_L,KI9,L,KI,9,Zhubin,筑宾,57.98,192.53,-56.20,Tibia.l,34.1
+KI9_R,KI9,R,KI,9,Zhubin,筑宾,-57.44,192.62,-54.24,Tibia.r,34.1
+KI10_L,KI10,L,KI,10,Yingu,阴谷,50.15,391.82,-78.01,Femur.l,16.7
+KI10_R,KI10,R,KI,10,Yingu,阴谷,-50.93,391.28,-78.91,Femur.r,16.7
+KI11_L,KI11,L,KI,11,Henggu,横骨,9.98,804.25,93.69,Hip bone.l,20.0
+KI11_R,KI11,R,KI,11,Henggu,横骨,-9.65,804.24,93.71,Hip bone.r,20.0
+KI12_L,KI12,L,KI,12,Dahe,大赫,9.02,834.81,102.46,Hip bone.l,47.2
+KI12_R,KI12,R,KI,12,Dahe,大赫,-13.56,834.84,103.02,Hip bone.r,47.2
+KI13_L,KI13,L,KI,13,Qixue,气穴,6.61,869.56,108.57,Hip bone.l,81.6
+KI13_R,KI13,R,KI,13,Qixue,气穴,-15.05,869.50,109.29,Hip bone.r,81.6
+KI14_L,KI14,L,KI,14,Siman,四满,7.89,899.54,118.43,Vertebra L5,110.3
+KI14_R,KI14,R,KI,14,Siman,四满,-13.43,899.59,118.49,Vertebra L5,110.3
+KI15_L,KI15,L,KI,15,Zhongzhu,中注,9.06,923.05,122.25,Vertebra L4,109.2
+KI15_R,KI15,R,KI,15,Zhongzhu,中注,-12.22,924.58,122.33,Vertebra L4,109.2
+KI16_L,KI16,L,KI,16,Huangshu,肓俞,10.21,960.56,120.19,Vertebra L3,100.3
+KI16_R,KI16,R,KI,16,Huangshu,肓俞,-10.02,960.86,120.07,Vertebra L3,100.3
+KI17_L,KI17,L,KI,17,Shangqu,商曲,8.40,1006.95,121.07,Vertebra L3,105.2
+KI17_R,KI17,R,KI,17,Shangqu,商曲,-8.60,1006.81,121.04,Vertebra L3,105.2
+KI18_L,KI18,L,KI,18,Shiguan,石关,7.76,1029.28,123.50,Vertebra L2,111.1
+KI18_R,KI18,R,KI,18,Shiguan,石关,-7.78,1029.13,123.49,Vertebra L2,111.1
+KI19_L,KI19,L,KI,19,Yindu,阴都,7.27,1057.13,124.36,Xiphoid process,94.4
+KI19_R,KI19,R,KI,19,Yindu,阴都,-7.24,1056.90,124.35,Xiphoid process,94.4
+KI20_L,KI20,L,KI,20,Futonggu,腹通谷,7.37,1083.02,124.73,Xiphoid process,70.0
+KI20_R,KI20,R,KI,20,Futonggu,腹通谷,-7.29,1082.97,124.72,Xiphoid process,70.0
+KI21_L,KI21,L,KI,21,Youmen,幽门,9.25,1110.60,124.46,Xiphoid process,42.4
+KI21_R,KI21,R,KI,21,Youmen,幽门,-9.28,1110.53,124.47,Xiphoid process,42.4
+KI22_L,KI22,L,KI,22,Bulang,步廊,58.79,1145.63,130.82,Body of sternum,39.3
+KI22_R,KI22,R,KI,22,Bulang,步廊,-59.45,1148.01,132.23,Body of sternum,39.3
+KI23_L,KI23,L,KI,23,Shengfeng,神封,54.13,1191.26,124.56,Body of sternum,38.1
+KI23_R,KI23,R,KI,23,Shengfeng,神封,-54.17,1194.02,122.65,Body of sternum,38.1
+KI24_L,KI24,L,KI,24,Lingxu,灵墟,45.63,1225.63,104.08,Fourth rib.l,37.1
+KI24_R,KI24,R,KI,24,Lingxu,灵墟,-44.89,1226.67,103.40,Fourth rib.r,37.1
+KI25_L,KI25,L,KI,25,Shencang,神藏,46.44,1253.38,90.85,Third rib.l,33.4
+KI25_R,KI25,R,KI,25,Shencang,神藏,-45.89,1253.74,90.64,Third rib.r,33.4
+KI26_L,KI26,L,KI,26,Yuzhong,彧中,40.37,1272.84,78.28,Second rib.l,26.0
+KI26_R,KI26,R,KI,26,Yuzhong,彧中,-40.12,1273.02,78.19,Second rib.r,26.0
+KI27_L,KI27,L,KI,27,Shufu,俞府,29.49,1305.20,57.94,Clavicle.l,18.6
+KI27_R,KI27,R,KI,27,Shufu,俞府,-29.46,1305.22,57.93,Clavicle.r,18.6
+PC1_L,PC1,L,PC,1,Tianchi,天池,111.66,1187.50,117.86,Fifth rib.l,41.8
+PC1_R,PC1,R,PC,1,Tianchi,天池,-112.04,1188.68,116.74,Fifth rib.r,41.8
+PC2_L,PC2,L,PC,2,Tianquan,天泉,188.38,1176.27,33.50,Humerus.l,29.8
+PC2_R,PC2,R,PC,2,Tianquan,天泉,-189.02,1173.06,32.64,Humerus.r,29.8
+PC3_L,PC3,L,PC,3,Quze,曲泽,180.35,1035.20,23.20,Humerus.l,17.4
+PC3_R,PC3,R,PC,3,Quze,曲泽,-180.35,1035.18,23.20,Humerus.r,17.4
+PC4_L,PC4,L,PC,4,Ximen,郄门,200.50,923.53,38.40,Ulna.l,31.1
+PC4_R,PC4,R,PC,4,Ximen,郄门,-200.65,923.51,38.44,Ulna.r,31.1
+PC5_L,PC5,L,PC,5,Jianshi,间使,209.67,887.55,45.29,Ulna.l,24.0
+PC5_R,PC5,R,PC,5,Jianshi,间使,-209.68,887.55,45.30,Ulna.r,24.0
+PC6_L,PC6,L,PC,6,Neiguan,内关,216.27,862.40,50.36,Ulna.l,21.5
+PC6_R,PC6,R,PC,6,Neiguan,内关,-216.25,862.41,50.35,Ulna.r,21.5
+PC7_L,PC7,L,PC,7,Daling,大陵,220.70,838.92,55.02,Radius.l,13.9
+PC7_R,PC7,R,PC,7,Daling,大陵,-220.70,838.92,55.02,Radius.r,13.9
+PC8_L,PC8,L,PC,8,Laogong,劳宫,222.32,795.37,86.73,Third metacarpal bone.l,15.6
+PC8_R,PC8,R,PC,8,Laogong,劳宫,-222.32,795.37,86.73,Third metacarpal bone.r,15.6
+PC9_L,PC9,L,PC,9,Zhongchong,中冲,215.92,673.32,68.71,Distal phalanx of third finger of hand.l,1.0
+PC9_R,PC9,R,PC,9,Zhongchong,中冲,-215.92,673.32,68.71,Distal phalanx of third finger of hand.r,1.0
+TE1_L,TE1,L,TE,1,Guanchong,关冲,210.53,720.10,93.81,Distal phalanx of fourth finger of hand.l,5.0
+TE1_R,TE1,R,TE,1,Guanchong,关冲,-210.53,720.09,93.81,Distal phalanx of fourth finger of hand.r,5.0
+TE2_L,TE2,L,TE,2,Yemen,液门,216.80,759.24,34.86,Proximal phalanx of fourth finger of hand.l,7.0
+TE2_R,TE2,R,TE,2,Yemen,液门,-216.80,759.18,34.78,Proximal phalanx of fourth finger of hand.r,7.0
+TE3_L,TE3,L,TE,3,Zhongzhu,中渚,215.94,766.66,19.86,Fourth metacarpal bone.l,7.3
+TE3_R,TE3,R,TE,3,Zhongzhu,中渚,-215.97,766.52,19.78,Fourth metacarpal bone.r,7.3
+TE4_L,TE4,L,TE,4,Yangchi,阳池,223.94,831.04,14.22,Lunate bone.l,10.3
+TE4_R,TE4,R,TE,4,Yangchi,阳池,-223.94,831.04,14.22,Lunate bone.r,10.3
+TE5_L,TE5,L,TE,5,Waiguan,外关,220.65,867.07,4.43,Radius.l,17.0
+TE5_R,TE5,R,TE,5,Waiguan,外关,-220.65,867.09,4.43,Radius.r,17.0
+TE6_L,TE6,L,TE,6,Zhigou,支沟,222.39,878.93,0.84,Radius.l,17.7
+TE6_R,TE6,R,TE,6,Zhigou,支沟,-222.39,878.95,0.83,Radius.r,17.7
+TE7_L,TE7,L,TE,7,Huizong,会宗,217.99,877.98,0.69,Radius.l,20.9
+TE7_R,TE7,R,TE,7,Huizong,会宗,-217.98,878.00,0.68,Radius.r,20.9
+TE8_L,TE8,L,TE,8,Sanyangluo,三阳络,223.61,894.89,-4.35,Radius.l,18.8
+TE8_R,TE8,R,TE,8,Sanyangluo,三阳络,-223.61,894.92,-4.36,Radius.r,18.8
+TE9_L,TE9,L,TE,9,Sidu,四渎,215.93,946.72,-20.88,Ulna.l,28.1
+TE9_R,TE9,R,TE,9,Sidu,四渎,-215.92,946.70,-20.88,Ulna.r,28.1
+TE10_L,TE10,L,TE,10,Tianjing,天井,181.51,1048.88,-41.39,Ulna.l,28.3
+TE10_R,TE10,R,TE,10,Tianjing,天井,-181.37,1048.84,-41.37,Ulna.r,28.3
+TE11_L,TE11,L,TE,11,Qinglengyuan,清冷渊,180.04,1064.68,-41.13,Humerus.l,33.6
+TE11_R,TE11,R,TE,11,Qinglengyuan,清冷渊,-179.75,1065.22,-41.30,Humerus.r,33.6
+TE12_L,TE12,L,TE,12,Xiaoluo,消泺,175.35,1123.22,-46.44,Humerus.l,45.1
+TE12_R,TE12,R,TE,12,Xiaoluo,消泺,-175.34,1123.22,-46.44,Humerus.r,45.1
+TE13_L,TE13,L,TE,13,Naohui,臑会,167.28,1183.27,-43.97,Humerus.l,59.5
+TE13_R,TE13,R,TE,13,Naohui,臑会,-167.39,1183.17,-43.97,Humerus.r,59.5
+TE14_L,TE14,L,TE,14,Jianliao,肩髎,161.26,1286.82,-56.29,Scapula.l,21.3
+TE14_R,TE14,R,TE,14,Jianliao,肩髎,-161.23,1286.65,-56.40,Scapula.r,21.3
+TE15_L,TE15,L,TE,15,Tianliao,天髎,68.57,1321.43,-64.70,Scapula.l,33.0
+TE15_R,TE15,R,TE,15,Tianliao,天髎,-68.01,1321.05,-64.91,Scapula.r,33.0
+TE16_L,TE16,L,TE,16,Tianyou,天牖,39.63,1427.08,-6.22,Atlas (C1),18.8
+TE16_R,TE16,R,TE,16,Tianyou,天牖,-39.65,1427.09,-6.19,Atlas (C1),18.8
+TE17_L,TE17,L,TE,17,Yifeng,翳风,50.27,1442.68,6.67,Temporal bone.l,13.5
+TE17_R,TE17,R,TE,17,Yifeng,翳风,-50.27,1442.72,6.63,Temporal bone.r,13.5
+TE18_L,TE18,L,TE,18,"Chimai, Qimai",瘈脉,53.04,1457.29,-5.65,Temporal bone.l,4.1
+TE18_R,TE18,R,TE,18,"Chimai, Qimai",瘈脉,-53.03,1457.27,-5.64,Temporal bone.r,4.1
+TE19_L,TE19,L,TE,19,Luxi,颅息,62.97,1482.22,-8.84,Temporal bone.l,5.4
+TE19_R,TE19,R,TE,19,Luxi,颅息,-62.96,1482.17,-8.85,Temporal bone.r,5.4
+TE20_L,TE20,L,TE,20,Jiaosun,角孙,67.22,1491.94,4.08,Temporal bone.l,8.0
+TE20_R,TE20,R,TE,20,Jiaosun,角孙,-67.22,1491.94,4.09,Temporal bone.r,8.0
+TE21_L,TE21,L,TE,21,Ermen,耳门,76.78,1464.00,14.16,Temporal bone.l,10.2
+TE21_R,TE21,R,TE,21,Ermen,耳门,-76.76,1463.99,14.06,Temporal bone.r,10.2
+TE22_L,TE22,L,TE,22,Erheliao,耳和髎,76.53,1475.80,12.82,Temporal bone.l,11.1
+TE22_R,TE22,R,TE,22,Erheliao,耳和髎,-76.53,1475.81,12.82,Temporal bone.r,11.1
+TE23_L,TE23,L,TE,23,Sizhukong,丝竹空,59.64,1490.05,76.33,Frontal bone,6.8
+TE23_R,TE23,R,TE,23,Sizhukong,丝竹空,-59.63,1490.06,76.35,Frontal bone,6.8
+GB1_L,GB1,L,GB,1,Tongziliao,瞳子髎,60.83,1478.49,74.48,Zygomatic bone.l,5.5
+GB1_R,GB1,R,GB,1,Tongziliao,瞳子髎,-60.83,1478.52,74.50,Zygomatic bone.r,5.5
+GB2_L,GB2,L,GB,2,Tinghui,听会,63.21,1452.63,21.44,Temporal bone.l,13.1
+GB2_R,GB2,R,GB,2,Tinghui,听会,-63.13,1452.46,21.60,Temporal bone.r,13.1
+GB3_L,GB3,L,GB,3,Shangguan,上关,64.64,1468.49,25.33,Temporal bone.l,12.2
+GB3_R,GB3,R,GB,3,Shangguan,上关,-64.72,1468.71,25.23,Temporal bone.r,12.2
+GB4_L,GB4,L,GB,4,Hanyan,颔厌,66.78,1523.76,37.44,Parietal bone.l,6.4
+GB4_R,GB4,R,GB,4,Hanyan,颔厌,-66.78,1523.77,37.45,Parietal bone.r,6.4
+GB5_L,GB5,L,GB,5,Xuanlu,悬颅,68.51,1503.04,28.80,Parietal bone.l,9.3
+GB5_R,GB5,R,GB,5,Xuanlu,悬颅,-68.51,1503.04,28.80,Parietal bone.r,9.3
+GB6_L,GB6,L,GB,6,Xuanli,悬厘,77.24,1487.89,20.76,Temporal bone.l,11.8
+GB6_R,GB6,R,GB,6,Xuanli,悬厘,-77.24,1487.89,20.76,Temporal bone.r,11.8
+GB7_L,GB7,L,GB,7,Qubin,曲鬓,76.24,1477.90,12.34,Temporal bone.l,10.5
+GB7_R,GB7,R,GB,7,Qubin,曲鬓,-76.23,1477.91,12.35,Temporal bone.r,10.5
+GB8_L,GB8,L,GB,8,Shuaigu,率谷,66.88,1517.64,-2.05,Parietal bone.l,7.8
+GB8_R,GB8,R,GB,8,Shuaigu,率谷,-66.88,1517.65,-2.05,Parietal bone.r,7.6
+GB9_L,GB9,L,GB,9,Tianchong,天冲,65.39,1514.53,-10.04,Parietal bone.l,6.6
+GB9_R,GB9,R,GB,9,Tianchong,天冲,-65.39,1514.53,-10.04,Parietal bone.r,6.5
+GB10_L,GB10,L,GB,10,Fubai,浮白,61.44,1492.41,-20.87,Parietal bone.l,4.9
+GB10_R,GB10,R,GB,10,Fubai,浮白,-61.44,1492.42,-20.87,Parietal bone.r,4.9
+GB11_L,GB11,L,GB,11,Touqiaoyin,头窍阴,52.43,1463.18,-16.77,Temporal bone.l,5.7
+GB11_R,GB11,R,GB,11,Touqiaoyin,头窍阴,-52.43,1463.18,-16.78,Temporal bone.r,5.7
+GB12_L,GB12,L,GB,12,Wangu,完骨,46.37,1448.05,-7.15,Temporal bone.l,10.4
+GB12_R,GB12,R,GB,12,Wangu,完骨,-46.37,1448.04,-7.14,Temporal bone.r,10.4
+GB13_L,GB13,L,GB,13,Benshen,本神,42.46,1567.65,69.91,Frontal bone,4.4
+GB13_R,GB13,R,GB,13,Benshen,本神,-42.45,1567.66,69.91,Frontal bone,4.4
+GB14_L,GB14,L,GB,14,Yangbai,阳白,34.74,1525.15,104.51,Frontal bone,4.5
+GB14_R,GB14,R,GB,14,Yangbai,阳白,-34.77,1525.13,104.50,Frontal bone,4.5
+GB15_L,GB15,L,GB,15,Toulinqi,头临泣,27.58,1571.62,79.37,Frontal bone,4.0
+GB15_R,GB15,R,GB,15,Toulinqi,头临泣,-27.58,1571.62,79.37,Frontal bone,4.0
+GB16_L,GB16,L,GB,16,Muchuang,目窗,26.44,1582.40,62.94,Frontal bone,4.5
+GB16_R,GB16,R,GB,16,Muchuang,目窗,-26.46,1582.38,62.95,Frontal bone,4.5
+GB17_L,GB17,L,GB,17,Zhengying,正营,31.71,1586.91,36.82,Parietal bone.l,4.7
+GB17_R,GB17,R,GB,17,Zhengying,正营,-31.72,1586.91,36.82,Parietal bone.r,4.6
+GB18_L,GB18,L,GB,18,Chengling,承灵,33.68,1585.40,9.05,Parietal bone.l,4.2
+GB18_R,GB18,R,GB,18,Chengling,承灵,-33.68,1585.41,9.05,Parietal bone.r,3.9
+GB19_L,GB19,L,GB,19,Naokong,脑空,34.45,1466.35,-41.16,Occipital bone,5.6
+GB19_R,GB19,R,GB,19,Naokong,脑空,-34.45,1466.35,-41.16,Occipital bone,5.6
+GB20_L,GB20,L,GB,20,Fengchi,风池,27.33,1446.18,-26.23,Occipital bone,7.3
+GB20_R,GB20,R,GB,20,Fengchi,风池,-27.33,1446.18,-26.23,Occipital bone,7.3
+GB21_L,GB21,L,GB,21,Jianjing,肩井,75.21,1344.43,-39.51,Scapula.l,48.6
+GB21_R,GB21,R,GB,21,Jianjing,肩井,-75.46,1344.38,-39.27,Scapula.r,48.6
+GB22_L,GB22,L,GB,22,Yuanye,渊腋,129.94,1190.81,36.07,Fifth rib.l,30.8
+GB22_R,GB22,R,GB,22,Yuanye,渊腋,-131.17,1195.06,30.64,Fifth rib.r,30.8
+GB23_L,GB23,L,GB,23,Zhejin,辄筋,126.71,1181.87,60.68,Fifth rib.l,34.1
+GB23_R,GB23,R,GB,23,Zhejin,辄筋,-127.03,1183.88,58.10,Fifth rib.r,34.1
+GB24_L,GB24,L,GB,24,Riyue,日月,93.52,1102.55,96.41,Seventh rib.l,16.3
+GB24_R,GB24,R,GB,24,Riyue,日月,-93.51,1102.49,96.42,Seventh rib.r,16.3
+GB25_L,GB25,L,GB,25,Jingmen,京门,93.42,1013.14,-26.65,Eleventh rib.l,25.0
+GB25_R,GB25,R,GB,25,Jingmen,京门,-93.46,1012.13,-26.77,Eleventh rib.r,25.0
+GB26_L,GB26,L,GB,26,Daimai,带脉,131.16,971.34,20.47,Hip bone.l,29.2
+GB26_R,GB26,R,GB,26,Daimai,带脉,-129.06,978.23,19.43,Hip bone.r,29.2
+GB27_L,GB27,L,GB,27,Wushu,五枢,92.06,882.54,97.76,Hip bone.l,34.1
+GB27_R,GB27,R,GB,27,Wushu,五枢,-94.27,887.67,98.01,Hip bone.r,34.1
+GB28_L,GB28,L,GB,28,Weidao,维道,75.15,857.14,97.11,Hip bone.l,49.2
+GB28_R,GB28,R,GB,28,Weidao,维道,-75.57,857.27,97.04,Hip bone.r,49.2
+GB29_L,GB29,L,GB,29,Juliao,居髎,151.42,832.24,58.20,Femur.l,47.5
+GB29_R,GB29,R,GB,29,Juliao,居髎,-151.68,830.98,58.21,Femur.r,47.5
+GB30_L,GB30,L,GB,30,Huantiao,环跳,159.57,790.22,-41.76,Femur.l,45.6
+GB30_R,GB30,R,GB,30,Huantiao,环跳,-160.15,789.27,-40.80,Femur.r,45.6
+GB31_L,GB31,L,GB,31,Fengshi,风市,139.84,565.93,-8.90,Femur.l,55.8
+GB31_R,GB31,R,GB,31,Fengshi,风市,-141.17,571.70,-7.01,Femur.r,55.8
+GB32_L,GB32,L,GB,32,Zhongdu,中渎,129.69,510.23,-9.43,Femur.l,48.6
+GB32_R,GB32,R,GB,32,Zhongdu,中渎,-129.56,510.47,-8.88,Femur.r,48.6
+GB33_L,GB33,L,GB,33,Xiyangguan,膝阳关,121.80,431.29,-66.31,Femur.l,29.1
+GB33_R,GB33,R,GB,33,Xiyangguan,膝阳关,-122.15,431.22,-66.00,Femur.r,29.1
+GB34_L,GB34,L,GB,34,Yanglingquan,阳陵泉,136.07,345.47,-21.42,Fibula.l,20.7
+GB34_R,GB34,R,GB,34,Yanglingquan,阳陵泉,-136.34,344.57,-21.90,Fibula.r,20.7
+GB35_L,GB35,L,GB,35,Yangjiao,阳交,131.21,226.12,-46.83,Fibula.l,28.3
+GB35_R,GB35,R,GB,35,Yangjiao,阳交,-131.28,225.89,-46.02,Fibula.r,28.3
+GB36_L,GB36,L,GB,36,Waiqiu,外丘,128.89,226.05,-31.13,Fibula.l,26.8
+GB36_R,GB36,R,GB,36,Waiqiu,外丘,-128.49,225.80,-29.72,Fibula.r,26.8
+GB37_L,GB37,L,GB,37,Guangming,光明,121.48,185.05,-32.10,Fibula.l,22.2
+GB37_R,GB37,R,GB,37,Guangming,光明,-121.62,184.92,-30.41,Fibula.r,22.2
+GB38_L,GB38,L,GB,38,Yangfu,阳辅,117.51,164.14,-30.55,Fibula.l,18.6
+GB38_R,GB38,R,GB,38,Yangfu,阳辅,-117.41,164.27,-29.00,Fibula.r,18.6
+GB39_L,GB39,L,GB,39,Xuanzhong,悬钟,114.01,143.62,-31.09,Fibula.l,13.2
+GB39_R,GB39,R,GB,39,Xuanzhong,悬钟,-113.91,143.72,-29.47,Fibula.r,13.2
+GB40_L,GB40,L,GB,40,Qiuxu,丘墟,101.23,74.70,-7.13,Calcaneus.l,11.6
+GB40_R,GB40,R,GB,40,Qiuxu,丘墟,-101.22,74.53,-7.02,Calcaneus.r,11.6
+GB41_L,GB41,L,GB,41,Zulinqi,足临泣,105.75,38.82,34.69,Fourth metatarsal bone.l,7.8
+GB41_R,GB41,R,GB,41,Zulinqi,足临泣,-105.78,38.63,35.03,Fourth metatarsal bone.r,7.8
+GB42_L,GB42,L,GB,42,Diwuhui,地五会,104.99,30.13,67.88,Fourth metatarsal bone.l,8.6
+GB42_R,GB42,R,GB,42,Diwuhui,地五会,-105.09,29.80,68.73,Fourth metatarsal bone.r,8.6
+GB43_L,GB43,L,GB,43,Xiaxi,侠溪,108.68,25.82,77.95,Proximal phalanx of fourth finger of foot.l,8.3
+GB43_R,GB43,R,GB,43,Xiaxi,侠溪,-109.44,25.51,79.36,Proximal phalanx of fourth finger of foot.r,8.3
+GB44_L,GB44,L,GB,44,Zuqiaoyin,足窍阴,117.74,16.38,95.98,Distal phalanx of fourth finger of foot.l,5.3
+GB44_R,GB44,R,GB,44,Zuqiaoyin,足窍阴,-117.74,16.38,96.00,Distal phalanx of fourth finger of foot.r,5.3
+LR1_L,LR1,L,LR,1,Dadun,大敦,82.69,19.16,122.25,Middle phalanx of second finger of foot.l,3.0
+LR1_R,LR1,R,LR,1,Dadun,大敦,-82.69,19.17,122.25,Middle phalanx of second finger of foot.r,3.0
+LR2_L,LR2,L,LR,2,Xingjian,行间,78.28,25.50,96.24,Proximal phalanx of second finger of foot.l,7.8
+LR2_R,LR2,R,LR,2,Xingjian,行间,-78.28,25.49,96.24,Proximal phalanx of second finger of foot.r,7.8
+LR3_L,LR3,L,LR,3,Taichong,太冲,76.08,41.64,67.20,Second metatarsal bone.l,7.5
+LR3_R,LR3,R,LR,3,Taichong,太冲,-76.24,41.60,67.18,Second metatarsal bone.r,7.5
+LR4_L,LR4,L,LR,4,Zhongfeng,中封,66.56,95.72,-1.94,Talus.l,15.3
+LR4_R,LR4,R,LR,4,Zhongfeng,中封,-66.82,95.39,-1.57,Talus.r,15.3
+LR5_L,LR5,L,LR,5,Ligou,蠡沟,64.92,189.68,-16.99,Tibia.l,9.2
+LR5_R,LR5,R,LR,5,Ligou,蠡沟,-65.49,189.79,-16.44,Tibia.r,9.2
+LR6_L,LR6,L,LR,6,Zhongdu,中都,57.43,229.87,-19.11,Tibia.l,14.4
+LR6_R,LR6,R,LR,6,Zhongdu,中都,-58.66,229.95,-17.75,Tibia.r,14.4
+LR7_L,LR7,L,LR,7,Xiguan,膝关,45.77,361.13,-72.24,Tibia.l,19.5
+LR7_R,LR7,R,LR,7,Xiguan,膝关,-43.93,366.43,-68.57,Tibia.r,19.5
+LR8_L,LR8,L,LR,8,Ququan,曲泉,43.44,392.42,-66.71,Femur.l,11.4
+LR8_R,LR8,R,LR,8,Ququan,曲泉,-43.73,392.55,-67.21,Femur.r,11.4
+LR9_L,LR9,L,LR,9,Yinbao,阴包,22.21,484.06,-29.14,Femur.l,58.3
+LR9_R,LR9,R,LR,9,Yinbao,阴包,-22.20,484.14,-28.98,Femur.r,58.3
+LR10_L,LR10,L,LR,10,Zuwuli,足五里,20.56,760.70,57.79,Hip bone.l,54.7
+LR10_R,LR10,R,LR,10,Zuwuli,足五里,-20.59,762.05,57.52,Hip bone.r,54.7
+LR11_L,LR11,L,LR,11,Yinlian,阴廉,26.53,772.37,66.08,Hip bone.l,38.2
+LR11_R,LR11,R,LR,11,Yinlian,阴廉,-26.53,772.37,66.08,Hip bone.r,38.2
+LR12_L,LR12,L,LR,12,Jimai,急脉,48.55,806.75,92.60,Hip bone.l,29.8
+LR12_R,LR12,R,LR,12,Jimai,急脉,-47.82,806.67,92.57,Hip bone.r,29.8
+LR13_L,LR13,L,LR,13,Zhangmen,章门,115.61,1019.71,9.85,Tenth rib.l,19.6
+LR13_R,LR13,R,LR,13,Zhangmen,章门,-115.71,1019.48,9.92,Tenth rib.r,19.6
+LR14_L,LR14,L,LR,14,Qimen,期门,96.05,1124.85,97.51,Sixth rib.l,14.0
+LR14_R,LR14,R,LR,14,Qimen,期门,-95.94,1124.81,97.57,Sixth rib.r,14.0
+GV1_M,GV1,M,GV,1,Changqiang,长强,0.15,807.33,-78.05,Coccyx,46.2
+GV2_M,GV2,M,GV,2,Yaoshu,腰俞,0.00,848.79,-82.78,Sacrum,31.0
+GV3_M,GV3,M,GV,3,Yaoyangguan,腰阳关,3.34,913.43,-68.71,Vertebra L5,26.8
+GV4_M,GV4,M,GV,4,Mingmen,命门,3.10,952.17,-50.32,Vertebra L2,23.1
+GV5_M,GV5,M,GV,5,Xuanshu,悬枢,0.93,977.48,-41.95,Vertebra L1,19.4
+GV6_M,GV6,M,GV,6,Jizhong,脊中,0.00,1041.23,-33.96,Vertebra T11,14.2
+GV7_M,GV7,M,GV,7,Zhongshu,中枢,0.00,1070.11,-35.37,Vertebra T10,9.6
+GV8_M,GV8,M,GV,8,Jinsuo,筋缩,0.00,1096.66,-37.99,Vertebra T9,12.6
+GV9_M,GV9,M,GV,9,Zhiyang,至阳,0.00,1152.26,-53.06,Vertebra T8,21.1
+GV10_M,GV10,M,GV,10,Lingtai,灵台,0.00,1189.38,-63.13,Vertebra T6,20.1
+GV11_M,GV11,M,GV,11,Shendao,神道,0.00,1222.08,-66.30,Vertebra T5,23.9
+GV12_M,GV12,M,GV,12,Shenzhu,身柱,0.00,1271.21,-65.21,Vertebra T3,14.4
+GV13_M,GV13,M,GV,13,Taodao,陶道,0.12,1313.90,-57.72,Vertebra T2,18.6
+GV14_M,GV14,M,GV,14,Dazhui,大椎,0.44,1334.03,-51.94,Vertebra C7,17.6
+GV15_M,GV15,M,GV,15,Yamen,哑门,-0.03,1429.89,-29.61,Occipital bone,20.0
+GV16_M,GV16,M,GV,16,Fengfu,风府,-0.31,1442.02,-32.93,Occipital bone,9.2
+GV17_M,GV17,M,GV,17,Naohu,脑户,-0.11,1468.02,-53.33,Occipital bone,2.9
+GV18_M,GV18,M,GV,18,Qiangjian,强间,-0.16,1528.28,-63.44,Parietal bone.l,4.7
+GV19_M,GV19,M,GV,19,Houding,后顶,0.63,1557.96,-51.94,Parietal bone.r,5.0
+GV20_M,GV20,M,GV,20,Baihui,百会,-0.55,1591.34,-2.56,Parietal bone.r,3.9
+GV21_M,GV21,M,GV,21,Qianding,前顶,2.41,1594.15,28.00,Parietal bone.l,4.0
+GV22_M,GV22,M,GV,22,Xinhui,囟会,0.46,1587.54,62.26,Frontal bone,4.8
+GV23_M,GV23,M,GV,23,Shangxing,上星,0.03,1575.37,83.18,Frontal bone,3.9
+GV24_M,GV24,M,GV,24,Shenting,神庭,0.04,1565.81,93.24,Frontal bone,4.3
+GV25_M,GV25,M,GV,25,Suliao,素髎,-0.01,1445.03,122.67,Nasal bone.l,27.2
+GV26_M,GV26,M,GV,26,"Shuigou, Renzhong",水沟,-0.02,1414.03,115.33,Upper medial incisor.l,9.0
+GV27_M,GV27,M,GV,27,Duiduan,兑端,-0.55,1410.27,114.53,Upper medial incisor.r,7.1
+GV28_M,GV28,M,GV,28,Yinjiao,龈交,-0.08,1413.53,115.05,Upper medial incisor.r,8.8
+CV1_M,CV1,M,CV,1,Huiyin,会阴,-3.27,737.82,-10.19,Hip bone.r,54.8
+CV2_M,CV2,M,CV,2,Qugu,曲骨,-0.19,814.66,97.70,Hip bone.r,27.4
+CV3_M,CV3,M,CV,3,Zhongji,中极,-2.48,836.73,102.98,Hip bone.l,53.0
+CV4_M,CV4,M,CV,4,Guanyuan,关元,-4.52,872.51,109.27,Hip bone.r,86.4
+CV5_M,CV5,M,CV,5,Shimen,石门,-3.69,900.69,118.76,Vertebra L5,109.7
+CV6_M,CV6,M,CV,6,Qihai,气海,-3.07,909.39,120.05,Vertebra L5,109.5
+CV7_M,CV7,M,CV,7,Yinjiao,阴交,-1.49,928.92,122.76,Vertebra L4,107.6
+CV8_M,CV8,M,CV,8,Shenque,神阙,0.00,956.67,118.96,Vertebra L4,92.1
+CV9_M,CV9,M,CV,9,Shuifen,水分,-0.10,983.32,117.88,Vertebra L3,99.3
+CV10_M,CV10,M,CV,10,Xiawan,下脘,-0.03,1008.02,121.27,Vertebra L3,104.3
+CV11_M,CV11,M,CV,11,Jianli,建里,0.03,1032.76,123.50,Vertebra L2,110.8
+CV12_M,CV12,M,CV,12,Zhongwan,中脘,0.00,1059.24,123.84,Xiphoid process,93.7
+CV13_M,CV13,M,CV,13,Shangwan,上脘,0.00,1085.77,123.63,Xiphoid process,68.1
+CV14_M,CV14,M,CV,14,Juque,巨阙,-0.19,1110.62,122.71,Xiphoid process,43.4
+CV15_M,CV15,M,CV,15,Jiuwei,鸠尾,-0.22,1127.83,122.54,Xiphoid process,20.0
+CV16_M,CV16,M,CV,16,Zhongting,中庭,-0.56,1152.39,120.35,Body of sternum,5.0
+CV17_M,CV17,M,CV,17,Tanzhong,膻中,0.00,1208.51,107.89,Body of sternum,7.4
+CV18_M,CV18,M,CV,18,Yutang,玉堂,-0.23,1222.41,102.60,Body of sternum,7.9
+CV19_M,CV19,M,CV,19,Zigong,紫宫,-0.17,1249.74,91.66,Body of sternum,6.3
+CV20_M,CV20,M,CV,20,Huagai,华盖,-0.08,1270.10,81.83,Body of sternum,3.0
+CV21_M,CV21,M,CV,21,Xuanji,璇玑,0.05,1289.66,69.31,Manubrium of sternum,2.5
+CV22_M,CV22,M,CV,22,Tiantu,天突,0.09,1313.38,50.40,Manubrium of sternum,5.0
+CV23_M,CV23,M,CV,23,Lianquan,廉泉,-0.84,1388.58,63.79,Mandible,16.7
+CV24_M,CV24,M,CV,24,Chengjiang,承浆,0.84,1395.12,109.64,Mandible,7.2

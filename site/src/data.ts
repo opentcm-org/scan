@@ -17,6 +17,12 @@ export interface Rulers { rulers: Ruler[]; landmarks: Record<string, { pos: Vec3
 export interface Lift { points: Record<string, Vec3>; lines: Record<string, Record<string, Record<string, [number, number, number, number][]>>> }
 export interface BodyIndex { layers: Record<string, { file: string; bytes: number; nodes: number }> }
 
+export interface CheckRow { id: string; code: string; status: string; rulers: number; primary_ruler?: string; corrected?: { from_cun: number; to_cun: number; ruler: string }; acusim?: { female_gap_mm: number; male_gap_mm: number } }
+/** Unverified display variant (?body=female). null = the panel-agreed Acu361 male body. */
+export const VARIANT: 'female' | null = typeof location !== 'undefined' && new URLSearchParams(location.search).get('body') === 'female' ? 'female' : null;
+/** Body switch is shown only to reviewers (?review or a variant in the URL). */
+export const REVIEW = typeof location !== 'undefined' && (VARIANT !== null || new URLSearchParams(location.search).has('review'));
+
 export interface Atlas {
   points: Point[];
   byId: Map<string, Point>;
@@ -25,6 +31,7 @@ export interface Atlas {
   rulers: Rulers;
   lift: Lift;
   body: BodyIndex;
+  check: Map<string, CheckRow> | null;
 }
 
 const base = import.meta.env.BASE_URL;
@@ -37,9 +44,11 @@ async function json<T>(p: string): Promise<T> {
 }
 
 export async function loadAtlas(): Promise<Atlas> {
-  const [pts, meridians, rulers, lift, body] = await Promise.all([
-    json<{ points: Point[] }>('data/points.json'), json<Meridians>('data/meridians.json'), json<Rulers>('data/rulers.json'),
-    json<Lift>('body/lift.json'), json<BodyIndex>('body/index.json'),
+  const v = VARIANT ? `${VARIANT}/` : '';
+  const [pts, meridians, rulers, lift, body, check] = await Promise.all([
+    json<{ points: Point[] }>(`${v}data/points.json`), json<Meridians>(`${v}data/meridians.json`), json<Rulers>(`${v}data/rulers.json`),
+    json<Lift>(`${v}body/lift.json`), json<BodyIndex>(`${v}body/index.json`),
+    VARIANT ? json<{ points: CheckRow[] }>(`${v}data/check.json`) : Promise.resolve(null),
   ]);
   const points = pts.points;
   const byId = new Map(points.map((p) => [p.id, p]));
@@ -49,7 +58,7 @@ export async function loadAtlas(): Promise<Atlas> {
     if (!c) codeMap.set(p.code, (c = { code: p.code, meridian: p.meridian, index: p.index, pinyin: p.name_pinyin, zh: p.name_zh, ids: [] }));
     c.ids.push(p.id);
   }
-  return { points, byId, codes: [...codeMap.values()], meridians, rulers, lift, body };
+  return { points, byId, codes: [...codeMap.values()], meridians, rulers, lift, body, check: check ? new Map(check.points.map((r) => [r.id, r])) : null };
 }
 
 // "Second rib.l" -> { name: "Second rib", side: "L" }

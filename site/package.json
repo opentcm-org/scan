@@ -6,9 +6,9 @@
   "license": "MIT",
   "type": "module",
   "scripts": {
-    "assets": "node scripts/prepare.mjs",
-    "dev": "node scripts/prepare.mjs --if-missing && vite",
-    "build": "node scripts/prepare.mjs --if-missing && tsc --noEmit && vite build",
+    "assets": "node scripts/prepare.mjs && node scripts/prepare.mjs --variant female",
+    "dev": "node scripts/prepare.mjs --if-missing && node scripts/prepare.mjs --if-missing --variant female && vite",
+    "build": "node scripts/prepare.mjs --if-missing && node scripts/prepare.mjs --if-missing --variant female && tsc --noEmit && vite build",
     "preview": "vite preview",
     "figures": "node scripts/make_figures.mjs",
     "typecheck": "tsc --noEmit"

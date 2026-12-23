@@ -20,7 +20,18 @@ const AMB: Record<string, string> = {
   '临泣': 'GB41 or GB15', '通谷': 'BL66 or KI20', '三里': 'ST36 or LI10', '百劳': 'EX-HN15 or GV14',
   '丹田': 'CV4, CV5 or CV6', '窍阴': 'GB44 or GB11', '五里': 'LI13 or LR10',
 };
-const PREG = new Set(['LI4', 'SP6', 'BL60', 'BL67', 'GB21']);
+// Cautions for women in the classics (quoted), plus the two that only later texts add.
+const WOMEN: Record<string, { tag: string; zh: string; en: string; src: string }[]> = {
+  LI4: [{ tag: 'pregnancy', zh: '孕妇不宜针', en: 'not to be needled in pregnancy', src: '针灸大成' },
+    { tag: 'pregnancy', zh: '妇人妊娠可泻不可补，补即堕胎', en: 'in pregnancy it may be drained, never tonified; tonifying causes miscarriage', src: '针灸大成' }],
+  SP6: [{ tag: 'pregnancy', zh: '故今言妊妇不可针此穴', en: 'so it is now said this point must not be needled in pregnancy (after the story of 徐文伯)', src: '针灸大成' }],
+  BL60: [{ tag: 'pregnancy', zh: '妊妇刺之落胎', en: 'needling it in pregnancy brings down the foetus', src: '针灸大成' }],
+  CV4: [{ tag: 'pregnancy', zh: '娠妇禁针，若针而落胎', en: 'no needling in pregnancy; needling can cause miscarriage', src: '针灸大成 (citing 明堂)' }],
+  CV5: [{ tag: 'women', zh: '女子禁不可刺灸中央，不幸使人绝子', en: 'in women, no needling or moxa at the centre; it can cause infertility', src: '针灸甲乙经' },
+    { tag: 'women', zh: '妇人禁针、禁灸，犯之绝子', en: 'women: no needling, no moxa; breaking this causes infertility', src: '针灸大成 (citing 素问注)' }],
+  GB21: [{ tag: 'pregnancy', zh: '', en: 'cautioned in pregnancy in modern teaching; 针灸大成 itself uses it after a miscarriage (堕胎后)', src: 'modern' }],
+  BL67: [{ tag: 'pregnancy', zh: '', en: 'cautioned in pregnancy in modern teaching; 针灸大成 uses it to hasten labour (催孕妊)', src: 'modern' }],
+};
 const STOP = new Set('i have a an the my with and or of for to been diagnosed am is it in on at me feel feeling really very some what which points point help helpful would be that this from since got get suffer suffering from illness condition problem problems issue issues bad'.split(' '));
 const EXAMPLES = ['low back pain', 'insomnia', 'I have a cold damp illness', "anxiety and can't sleep", 'headache on one side', 'diagnosed with IBS', 'period pain', 'cold stomach with diarrhoea'];
 const CN: Record<string, number> = { 一: 1, 二: 2, 三: 3, 四: 4, 五: 5, 六: 6, 七: 7, 八: 8, 九: 9, 十: 10, 百: 100 };
@@ -163,7 +174,7 @@ export class Classics {
     const m = this.method(code); const b: string[] = [];
     if (m.noNeedle) b.push('<em class="w">no needle</em>'); else if (m.needle) b.push(`<em>针 ${esc(cnNum(m.needle.slice(0, -1)))}${m.needle.endsWith('寸') ? ' cun' : ' fen'}</em>`);
     if (m.noMoxa) b.push('<em class="w">no moxa</em>'); else if (m.moxa) b.push(`<em>灸 ${esc(m.moxa === '随年壮' ? 'by age' : cnNum(m.moxa.replace('壮', '')))}</em>`);
-    if (PREG.has(code)) b.push('<em class="w">pregnancy</em>');
+    if (WOMEN[code]) b.push(`<em class="w">${WOMEN[code][0].tag === 'women' ? 'women' : 'pregnancy'}</em>`);
     if (!this.atlas.codes.some((x) => x.code === code)) b.push('<em>not on model</em>');
     return b.join(' ');
   }
@@ -192,7 +203,6 @@ export class Classics {
     this.cur = code;
     this.el.querySelectorAll<HTMLElement>('.cl-list li').forEach((li) => li.setAttribute('aria-current', String(li.dataset.c === code)));
     const warn: string[] = [];
-    if (PREG.has(code)) warn.push('Traditionally avoided in pregnancy.');
     const amb = [...new Set(h.cites.map((c) => AMB[c.name]).filter(Boolean))];
     if (amb.length) warn.push(`The books' name is ambiguous: ${amb.join('; ')}.`);
     if (!this.atlas.codes.some((x) => x.code === code)) warn.push('Extra point or tender spot: not on the 3D model yet.');
@@ -203,7 +213,8 @@ export class Classics {
       return `<details><summary><span lang="zh-Hans">${esc(b)}</span>${BOOK[b] ? ` (${esc(BOOK[b])})` : b === '甲乙经' ? ' (Jin, c. 259)' : ''}: ${parts || 'no instruction found'}</summary><p lang="zh-Hans">${esc(fixText(m.quote).slice(0, 260))}${m.quote.length > 260 ? '…' : ''}</p></details>`;
     }).join('')}<small>Prohibitions can be conditional (for example 妇人, women only): open each line to read the text.</small></div>` : '';
     const tag = (q: string) => [/灸/.test(q) ? '<em>moxa named</em>' : '', /(?<!针灸)针(?!灸大成)|刺(?!痛)/.test(q) ? '<em>needle named</em>' : ''].join(' ');
-    (this.el.querySelector('.cl-det') as HTMLElement).innerHTML = `${warn.length ? `<p class="cl-warn">${esc(warn.join(' '))}</p>` : ''}${how}<ul>${h.cites.map(({ g }) => {
+    const wm = WOMEN[code] ? `<div class="cl-women"><b>For women</b>${WOMEN[code].map((w) => `<p>${w.zh ? `<span lang="zh-Hans">${esc(w.zh)}</span> · ` : ''}${esc(w.en)} <small>${esc(w.src)}</small></p>`).join('')}</div>` : '';
+    (this.el.querySelector('.cl-det') as HTMLElement).innerHTML = `${wm}${warn.length ? `<p class="cl-warn">${esc(warn.join(' '))}</p>` : ''}${how}<ul>${h.cites.map(({ g }) => {
       const b = g.books[0];
       return `<li><span lang="zh-Hans">${esc(fixText(g.rx[2]))}</span> ${tag(g.rx[2])}<small>${esc(b)}${BOOK[b] ? ` · ${esc(BOOK[b])}` : ''}${g.books.length > 1 ? ` · also in ${esc(g.books.slice(1).join(', '))}` : ''}</small></li>`;
     }).join('')}</ul>`;

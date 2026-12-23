@@ -1,0 +1,10794 @@
+{
+ "dataset": "Acu361",
+ "version": "1.0.1",
+ "license": "CC-BY-SA-4.0",
+ "description": "FEMALE DISPLAY VARIANT, NOT VERIFIED. Point positions carried automatically from the Acu361 male body onto the MakeHuman female (CC0). Not reviewed by practitioners. nearest_bone and bone_distance_mm refer to the male skeleton. Positions of the 361 WHO standard acupoints (670 points: 309 bilateral codes x 2 sides + 52 midline codes) on the skin of the Z-Anatomy male standing body.",
+ "annotation": "Each of the 361 acupoints was located by consensus of a panel of seven acupuncturists, who went through the points one by one and agreed on a single position for each; the agreed position was marked on the skin surface in a 3D annotation tool. Bilateral points are left-right symmetric: each right-side point is the mirror image (x -> -x) of its left-side counterpart.",
+ "nomenclature": "Point codes, the set of 361 points and their order follow World Health Organization Regional Office for the Western Pacific, WHO Standard Acupuncture Point Locations in the Western Pacific Region (2008).",
+ "frame": {
+  "units": "mm",
+  "x": "toward the body's left",
+  "y": "up",
+  "z": "anterior (the body faces +z)",
+  "handedness": "right-handed (glTF convention)",
+  "origin": "Z-Anatomy original origin: x = 0 is the mid-sagittal plane of the model, y = 0 is at the soles",
+  "body": "Z-Anatomy male body, standing, undeformed (data/body/*.glb); height of the skin 1709.5 mm"
+ },
+ "counts": {
+  "codes": 361,
+  "points": 670,
+  "bilateral_codes": 309,
+  "midline_codes": 52,
+  "codes_per_meridian": {
+   "LU": 11,
+   "LI": 20,
+   "ST": 45,
+   "SP": 21,
+   "HT": 9,
+   "SI": 19,
+   "BL": 67,
+   "KI": 27,
+   "PC": 9,
+   "TE": 23,
+   "GB": 44,
+   "LR": 14,
+   "GV": 28,
+   "CV": 24
+  },
+  "points_per_meridian": {
+   "LU": 22,
+   "LI": 40,
+   "ST": 90,
+   "SP": 42,
+   "HT": 18,
+   "SI": 38,
+   "BL": 134,
+   "KI": 54,
+   "PC": 18,
+   "TE": 46,
+   "GB": 88,
+   "LR": 28,
+   "GV": 28,
+   "CV": 24
+  }
+ },
+ "fields": {
+  "id": "unique point id: <code>_<side>",
+  "code": "WHO 2008 point code, e.g. LU1",
+  "side": "L = body left, R = body right, M = midline (GV and CV points)",
+  "meridian": "WHO 2008 meridian code",
+  "index": "number of the point within its meridian",
+  "name_pinyin": "point name in Hanyu Pinyin without tone marks",
+  "name_zh": "point name in simplified Chinese characters",
+  "pos": "[x, y, z] in mm, frame above; the point lies on the skin surface of data/body/skin.glb",
+  "nearest_bone": "name of the node in data/body/bone.glb whose surface is closest to pos",
+  "bone_distance_mm": "straight-line distance in mm from pos to the closest point on the surface of any node of data/body/bone.glb (that node is nearest_bone), rounded to 0.1 mm; a geometric distance in this model, not a needling depth"
+ },
+ "points": [
+  {
+   "id": "LU1_L",
+   "code": "LU1",
+   "side": "L",
+   "meridian": "LU",
+   "index": 1,
+   "name_pinyin": "Zhongfu",
+   "name_zh": "中府",
+   "pos": [
+    96.05,
+    1305.3,
+    42.7
+   ],
+   "nearest_bone": "Second rib.l",
+   "bone_distance_mm": 36.4
+  },
+  {
+   "id": "LU1_R",
+   "code": "LU1",
+   "side": "R",
+   "meridian": "LU",
+   "index": 1,
+   "name_pinyin": "Zhongfu",
+   "name_zh": "中府",
+   "pos": [
+    -96.03,
+    1305.72,
+    42.28
+   ],
+   "nearest_bone": "Second rib.r",
+   "bone_distance_mm": 36.4
+  },
+  {
+   "id": "LU2_L",
+   "code": "LU2",
+   "side": "L",
+   "meridian": "LU",
+   "index": 2,
+   "name_pinyin": "Yunmen",
+   "name_zh": "云门",
+   "pos": [
+    79.11,
+    1318.7,
+    29.62
+   ],
+   "nearest_bone": "Clavicle.l",
+   "bone_distance_mm": 17.2
+  },
+  {
+   "id": "LU2_R",
+   "code": "LU2",
+   "side": "R",
+   "meridian": "LU",
+   "index": 2,
+   "name_pinyin": "Yunmen",
+   "name_zh": "云门",
+   "pos": [
+    -78.33,
+    1319.08,
+    29.22
+   ],
+   "nearest_bone": "Clavicle.r",
+   "bone_distance_mm": 17.2
+  },
+  {
+   "id": "LU3_L",
+   "code": "LU3",
+   "side": "L",
+   "meridian": "LU",
+   "index": 3,
+   "name_pinyin": "Tianfu",
+   "name_zh": "天府",
+   "pos": [
+    200.86,
+    1139.82,
+    23.25
+   ],
+   "nearest_bone": "Humerus.l",
+   "bone_distance_mm": 25.7
+  },
+  {
+   "id": "LU3_R",
+   "code": "LU3",
+   "side": "R",
+   "meridian": "LU",
+   "index": 3,
+   "name_pinyin": "Tianfu",
+   "name_zh": "天府",
+   "pos": [
+    -201.0,
+    1137.54,
+    23.51
+   ],
+   "nearest_bone": "Humerus.r",
+   "bone_distance_mm": 25.7
+  },
+  {
+   "id": "LU4_L",
+   "code": "LU4",
+   "side": "L",
+   "meridian": "LU",
+   "index": 4,
+   "name_pinyin": "Xiabai",
+   "name_zh": "侠白",
+   "pos": [
+    201.14,
+    1127.73,
+    25.17
+   ],
+   "nearest_bone": "Humerus.l",
+   "bone_distance_mm": 28.3
+  },
+  {
+   "id": "LU4_R",
+   "code": "LU4",
+   "side": "R",
+   "meridian": "LU",
+   "index": 4,
+   "name_pinyin": "Xiabai",
+   "name_zh": "侠白",
+   "pos": [
+    -201.33,
+    1125.74,
+    25.38
+   ],
+   "nearest_bone": "Humerus.r",
+   "bone_distance_mm": 28.3
+  },
+  {
+   "id": "LU5_L",
+   "code": "LU5",
+   "side": "L",
+   "meridian": "LU",
+   "index": 5,
+   "name_pinyin": "Chize",
+   "name_zh": "尺泽",
+   "pos": [
+    213.64,
+    1041.98,
+    21.0
+   ],
+   "nearest_bone": "Humerus.l",
+   "bone_distance_mm": 21.8
+  },
+  {
+   "id": "LU5_R",
+   "code": "LU5",
+   "side": "R",
+   "meridian": "LU",
+   "index": 5,
+   "name_pinyin": "Chize",
+   "name_zh": "尺泽",
+   "pos": [
+    -213.64,
+    1041.97,
+    21.0
+   ],
+   "nearest_bone": "Humerus.r",
+   "bone_distance_mm": 21.8
+  },
+  {
+   "id": "LU6_L",
+   "code": "LU6",
+   "side": "L",
+   "meridian": "LU",
+   "index": 6,
+   "name_pinyin": "Kongzui",
+   "name_zh": "孔最",
+   "pos": [
+    214.53,
+    957.61,
+    33.33
+   ],
+   "nearest_bone": "Radius.l",
+   "bone_distance_mm": 31.1
+  },
+  {
+   "id": "LU6_R",
+   "code": "LU6",
+   "side": "R",
+   "meridian": "LU",
+   "index": 6,
+   "name_pinyin": "Kongzui",
+   "name_zh": "孔最",
+   "pos": [
+    -214.56,
+    957.62,
+    33.32
+   ],
+   "nearest_bone": "Radius.r",
+   "bone_distance_mm": 31.1
+  },
+  {
+   "id": "LU7_L",
+   "code": "LU7",
+   "side": "L",
+   "meridian": "LU",
+   "index": 7,
+   "name_pinyin": "Lieque",
+   "name_zh": "列缺",
+   "pos": [
+    240.47,
+    859.72,
+    29.57
+   ],
+   "nearest_bone": "Radius.l",
+   "bone_distance_mm": 8.6
+  },
+  {
+   "id": "LU7_R",
+   "code": "LU7",
+   "side": "R",
+   "meridian": "LU",
+   "index": 7,
+   "name_pinyin": "Lieque",
+   "name_zh": "列缺",
+   "pos": [
+    -240.47,
+    859.72,
+    29.57
+   ],
+   "nearest_bone": "Radius.r",
+   "bone_distance_mm": 8.6
+  },
+  {
+   "id": "LU8_L",
+   "code": "LU8",
+   "side": "L",
+   "meridian": "LU",
+   "index": 8,
+   "name_pinyin": "Jingqu",
+   "name_zh": "经渠",
+   "pos": [
+    237.37,
+    855.56,
+    42.57
+   ],
+   "nearest_bone": "Radius.l",
+   "bone_distance_mm": 8.2
+  },
+  {
+   "id": "LU8_R",
+   "code": "LU8",
+   "side": "R",
+   "meridian": "LU",
+   "index": 8,
+   "name_pinyin": "Jingqu",
+   "name_zh": "经渠",
+   "pos": [
+    -237.37,
+    855.56,
+    42.57
+   ],
+   "nearest_bone": "Radius.r",
+   "bone_distance_mm": 8.2
+  },
+  {
+   "id": "LU9_L",
+   "code": "LU9",
+   "side": "L",
+   "meridian": "LU",
+   "index": 9,
+   "name_pinyin": "Taiyuan",
+   "name_zh": "太渊",
+   "pos": [
+    238.2,
+    843.61,
+    47.2
+   ],
+   "nearest_bone": "Trapezium bone.l",
+   "bone_distance_mm": 10.1
+  },
+  {
+   "id": "LU9_R",
+   "code": "LU9",
+   "side": "R",
+   "meridian": "LU",
+   "index": 9,
+   "name_pinyin": "Taiyuan",
+   "name_zh": "太渊",
+   "pos": [
+    -238.19,
+    843.64,
+    47.21
+   ],
+   "nearest_bone": "Trapezium bone.r",
+   "bone_distance_mm": 10.1
+  },
+  {
+   "id": "LU10_L",
+   "code": "LU10",
+   "side": "L",
+   "meridian": "LU",
+   "index": 10,
+   "name_pinyin": "Yuji",
+   "name_zh": "鱼际",
+   "pos": [
+    241.39,
+    824.18,
+    51.7
+   ],
+   "nearest_bone": "First metacarpal bone.l",
+   "bone_distance_mm": 8.5
+  },
+  {
+   "id": "LU10_R",
+   "code": "LU10",
+   "side": "R",
+   "meridian": "LU",
+   "index": 10,
+   "name_pinyin": "Yuji",
+   "name_zh": "鱼际",
+   "pos": [
+    -241.41,
+    824.09,
+    51.7
+   ],
+   "nearest_bone": "First metacarpal bone.r",
+   "bone_distance_mm": 8.5
+  },
+  {
+   "id": "LU11_L",
+   "code": "LU11",
+   "side": "L",
+   "meridian": "LU",
+   "index": 11,
+   "name_pinyin": "Shaoshang",
+   "name_zh": "少商",
+   "pos": [
+    241.44,
+    776.87,
+    59.0
+   ],
+   "nearest_bone": "Distal phalanx of first finger of hand.l",
+   "bone_distance_mm": 4.4
+  },
+  {
+   "id": "LU11_R",
+   "code": "LU11",
+   "side": "R",
+   "meridian": "LU",
+   "index": 11,
+   "name_pinyin": "Shaoshang",
+   "name_zh": "少商",
+   "pos": [
+    -241.45,
+    776.85,
+    59.0
+   ],
+   "nearest_bone": "Distal phalanx of first finger of hand.r",
+   "bone_distance_mm": 4.4
+  },
+  {
+   "id": "LI1_L",
+   "code": "LI1",
+   "side": "L",
+   "meridian": "LI",
+   "index": 1,
+   "name_pinyin": "Shangyang",
+   "name_zh": "商阳",
+   "pos": [
+    234.87,
+    725.57,
+    60.06
+   ],
+   "nearest_bone": "Distal phalanx of second finger of hand.l",
+   "bone_distance_mm": 4.3
+  },
+  {
+   "id": "LI1_R",
+   "code": "LI1",
+   "side": "R",
+   "meridian": "LI",
+   "index": 1,
+   "name_pinyin": "Shangyang",
+   "name_zh": "商阳",
+   "pos": [
+    -234.88,
+    725.62,
+    60.07
+   ],
+   "nearest_bone": "Distal phalanx of second finger of hand.r",
+   "bone_distance_mm": 4.3
+  },
+  {
+   "id": "LI2_L",
+   "code": "LI2",
+   "side": "L",
+   "meridian": "LI",
+   "index": 2,
+   "name_pinyin": "Erjian",
+   "name_zh": "二间",
+   "pos": [
+    240.26,
+    755.57,
+    35.77
+   ],
+   "nearest_bone": "Proximal phalanx of second finger of hand.l",
+   "bone_distance_mm": 6.0
+  },
+  {
+   "id": "LI2_R",
+   "code": "LI2",
+   "side": "R",
+   "meridian": "LI",
+   "index": 2,
+   "name_pinyin": "Erjian",
+   "name_zh": "二间",
+   "pos": [
+    -240.26,
+    755.56,
+    35.77
+   ],
+   "nearest_bone": "Proximal phalanx of second finger of hand.r",
+   "bone_distance_mm": 6.0
+  },
+  {
+   "id": "LI3_L",
+   "code": "LI3",
+   "side": "L",
+   "meridian": "LI",
+   "index": 3,
+   "name_pinyin": "Sanjian",
+   "name_zh": "三间",
+   "pos": [
+    239.72,
+    768.13,
+    30.43
+   ],
+   "nearest_bone": "Second metacarpal bone.l",
+   "bone_distance_mm": 10.9
+  },
+  {
+   "id": "LI3_R",
+   "code": "LI3",
+   "side": "R",
+   "meridian": "LI",
+   "index": 3,
+   "name_pinyin": "Sanjian",
+   "name_zh": "三间",
+   "pos": [
+    -239.72,
+    768.12,
+    30.44
+   ],
+   "nearest_bone": "Second metacarpal bone.r",
+   "bone_distance_mm": 10.9
+  },
+  {
+   "id": "LI4_L",
+   "code": "LI4",
+   "side": "L",
+   "meridian": "LI",
+   "index": 4,
+   "name_pinyin": "Hegu",
+   "name_zh": "合谷",
+   "pos": [
+    242.14,
+    798.94,
+    29.37
+   ],
+   "nearest_bone": "First metacarpal bone.l",
+   "bone_distance_mm": 12.9
+  },
+  {
+   "id": "LI4_R",
+   "code": "LI4",
+   "side": "R",
+   "meridian": "LI",
+   "index": 4,
+   "name_pinyin": "Hegu",
+   "name_zh": "合谷",
+   "pos": [
+    -242.14,
+    798.93,
+    29.36
+   ],
+   "nearest_bone": "First metacarpal bone.r",
+   "bone_distance_mm": 12.9
+  },
+  {
+   "id": "LI5_L",
+   "code": "LI5",
+   "side": "L",
+   "meridian": "LI",
+   "index": 5,
+   "name_pinyin": "Yangxi",
+   "name_zh": "阳溪",
+   "pos": [
+    241.22,
+    836.75,
+    31.2
+   ],
+   "nearest_bone": "Radius.l",
+   "bone_distance_mm": 6.9
+  },
+  {
+   "id": "LI5_R",
+   "code": "LI5",
+   "side": "R",
+   "meridian": "LI",
+   "index": 5,
+   "name_pinyin": "Yangxi",
+   "name_zh": "阳溪",
+   "pos": [
+    -241.22,
+    836.76,
+    31.19
+   ],
+   "nearest_bone": "Radius.r",
+   "bone_distance_mm": 6.9
+  },
+  {
+   "id": "LI6_L",
+   "code": "LI6",
+   "side": "L",
+   "meridian": "LI",
+   "index": 6,
+   "name_pinyin": "Pianli",
+   "name_zh": "偏历",
+   "pos": [
+    239.6,
+    884.76,
+    21.45
+   ],
+   "nearest_bone": "Radius.l",
+   "bone_distance_mm": 9.5
+  },
+  {
+   "id": "LI6_R",
+   "code": "LI6",
+   "side": "R",
+   "meridian": "LI",
+   "index": 6,
+   "name_pinyin": "Pianli",
+   "name_zh": "偏历",
+   "pos": [
+    -239.6,
+    884.78,
+    21.44
+   ],
+   "nearest_bone": "Radius.r",
+   "bone_distance_mm": 9.5
+  },
+  {
+   "id": "LI7_L",
+   "code": "LI7",
+   "side": "L",
+   "meridian": "LI",
+   "index": 7,
+   "name_pinyin": "Wenliu",
+   "name_zh": "温溜",
+   "pos": [
+    237.66,
+    921.26,
+    13.6
+   ],
+   "nearest_bone": "Radius.l",
+   "bone_distance_mm": 11.8
+  },
+  {
+   "id": "LI7_R",
+   "code": "LI7",
+   "side": "R",
+   "meridian": "LI",
+   "index": 7,
+   "name_pinyin": "Wenliu",
+   "name_zh": "温溜",
+   "pos": [
+    -237.66,
+    921.26,
+    13.6
+   ],
+   "nearest_bone": "Radius.r",
+   "bone_distance_mm": 11.8
+  },
+  {
+   "id": "LI8_L",
+   "code": "LI8",
+   "side": "L",
+   "meridian": "LI",
+   "index": 8,
+   "name_pinyin": "Xialian",
+   "name_zh": "下廉",
+   "pos": [
+    232.05,
+    969.84,
+    4.1
+   ],
+   "nearest_bone": "Radius.l",
+   "bone_distance_mm": 26.2
+  },
+  {
+   "id": "LI8_R",
+   "code": "LI8",
+   "side": "R",
+   "meridian": "LI",
+   "index": 8,
+   "name_pinyin": "Xialian",
+   "name_zh": "下廉",
+   "pos": [
+    -232.05,
+    969.84,
+    4.09
+   ],
+   "nearest_bone": "Radius.r",
+   "bone_distance_mm": 26.2
+  },
+  {
+   "id": "LI9_L",
+   "code": "LI9",
+   "side": "L",
+   "meridian": "LI",
+   "index": 9,
+   "name_pinyin": "Shanglian",
+   "name_zh": "上廉",
+   "pos": [
+    230.46,
+    982.97,
+    1.68
+   ],
+   "nearest_bone": "Radius.l",
+   "bone_distance_mm": 28.4
+  },
+  {
+   "id": "LI9_R",
+   "code": "LI9",
+   "side": "R",
+   "meridian": "LI",
+   "index": 9,
+   "name_pinyin": "Shanglian",
+   "name_zh": "上廉",
+   "pos": [
+    -230.46,
+    982.97,
+    1.69
+   ],
+   "nearest_bone": "Radius.r",
+   "bone_distance_mm": 28.4
+  },
+  {
+   "id": "LI10_L",
+   "code": "LI10",
+   "side": "L",
+   "meridian": "LI",
+   "index": 10,
+   "name_pinyin": "Shousanli",
+   "name_zh": "手三里",
+   "pos": [
+    227.73,
+    1004.62,
+    -1.14
+   ],
+   "nearest_bone": "Radius.l",
+   "bone_distance_mm": 29.3
+  },
+  {
+   "id": "LI10_R",
+   "code": "LI10",
+   "side": "R",
+   "meridian": "LI",
+   "index": 10,
+   "name_pinyin": "Shousanli",
+   "name_zh": "手三里",
+   "pos": [
+    -227.74,
+    1004.61,
+    -1.13
+   ],
+   "nearest_bone": "Radius.r",
+   "bone_distance_mm": 29.3
+  },
+  {
+   "id": "LI11_L",
+   "code": "LI11",
+   "side": "L",
+   "meridian": "LI",
+   "index": 11,
+   "name_pinyin": "Quchi",
+   "name_zh": "曲池",
+   "pos": [
+    219.16,
+    1037.76,
+    -6.66
+   ],
+   "nearest_bone": "Humerus.l",
+   "bone_distance_mm": 17.3
+  },
+  {
+   "id": "LI11_R",
+   "code": "LI11",
+   "side": "R",
+   "meridian": "LI",
+   "index": 11,
+   "name_pinyin": "Quchi",
+   "name_zh": "曲池",
+   "pos": [
+    -219.16,
+    1037.75,
+    -6.66
+   ],
+   "nearest_bone": "Humerus.r",
+   "bone_distance_mm": 17.3
+  },
+  {
+   "id": "LI12_L",
+   "code": "LI12",
+   "side": "L",
+   "meridian": "LI",
+   "index": 12,
+   "name_pinyin": "Zhouliao",
+   "name_zh": "肘髎",
+   "pos": [
+    216.27,
+    1052.6,
+    -5.65
+   ],
+   "nearest_bone": "Humerus.l",
+   "bone_distance_mm": 19.7
+  },
+  {
+   "id": "LI12_R",
+   "code": "LI12",
+   "side": "R",
+   "meridian": "LI",
+   "index": 12,
+   "name_pinyin": "Zhouliao",
+   "name_zh": "肘髎",
+   "pos": [
+    -216.36,
+    1052.25,
+    -5.62
+   ],
+   "nearest_bone": "Humerus.r",
+   "bone_distance_mm": 19.7
+  },
+  {
+   "id": "LI13_L",
+   "code": "LI13",
+   "side": "L",
+   "meridian": "LI",
+   "index": 13,
+   "name_pinyin": "Shouwuli",
+   "name_zh": "手五里",
+   "pos": [
+    212.04,
+    1092.79,
+    3.35
+   ],
+   "nearest_bone": "Humerus.l",
+   "bone_distance_mm": 30.5
+  },
+  {
+   "id": "LI13_R",
+   "code": "LI13",
+   "side": "R",
+   "meridian": "LI",
+   "index": 13,
+   "name_pinyin": "Shouwuli",
+   "name_zh": "手五里",
+   "pos": [
+    -212.04,
+    1092.8,
+    3.32
+   ],
+   "nearest_bone": "Humerus.r",
+   "bone_distance_mm": 30.5
+  },
+  {
+   "id": "LI14_L",
+   "code": "LI14",
+   "side": "L",
+   "meridian": "LI",
+   "index": 14,
+   "name_pinyin": "Binao",
+   "name_zh": "臂臑",
+   "pos": [
+    208.08,
+    1166.63,
+    2.53
+   ],
+   "nearest_bone": "Humerus.l",
+   "bone_distance_mm": 25.0
+  },
+  {
+   "id": "LI14_R",
+   "code": "LI14",
+   "side": "R",
+   "meridian": "LI",
+   "index": 14,
+   "name_pinyin": "Binao",
+   "name_zh": "臂臑",
+   "pos": [
+    -208.01,
+    1163.98,
+    2.9
+   ],
+   "nearest_bone": "Humerus.r",
+   "bone_distance_mm": 25.0
+  },
+  {
+   "id": "LI15_L",
+   "code": "LI15",
+   "side": "L",
+   "meridian": "LI",
+   "index": 15,
+   "name_pinyin": "Jianyu",
+   "name_zh": "肩髃",
+   "pos": [
+    154.09,
+    1321.56,
+    2.57
+   ],
+   "nearest_bone": "Scapula.l",
+   "bone_distance_mm": 11.8
+  },
+  {
+   "id": "LI15_R",
+   "code": "LI15",
+   "side": "R",
+   "meridian": "LI",
+   "index": 15,
+   "name_pinyin": "Jianyu",
+   "name_zh": "肩髃",
+   "pos": [
+    -154.05,
+    1321.58,
+    2.55
+   ],
+   "nearest_bone": "Scapula.r",
+   "bone_distance_mm": 11.8
+  },
+  {
+   "id": "LI16_L",
+   "code": "LI16",
+   "side": "L",
+   "meridian": "LI",
+   "index": 16,
+   "name_pinyin": "Jugu",
+   "name_zh": "巨骨",
+   "pos": [
+    119.89,
+    1329.49,
+    -45.42
+   ],
+   "nearest_bone": "Clavicle.l",
+   "bone_distance_mm": 23.4
+  },
+  {
+   "id": "LI16_R",
+   "code": "LI16",
+   "side": "R",
+   "meridian": "LI",
+   "index": 16,
+   "name_pinyin": "Jugu",
+   "name_zh": "巨骨",
+   "pos": [
+    -120.01,
+    1329.49,
+    -45.35
+   ],
+   "nearest_bone": "Clavicle.r",
+   "bone_distance_mm": 23.4
+  },
+  {
+   "id": "LI17_L",
+   "code": "LI17",
+   "side": "L",
+   "meridian": "LI",
+   "index": 17,
+   "name_pinyin": "Tianding",
+   "name_zh": "天鼎",
+   "pos": [
+    42.55,
+    1374.68,
+    20.16
+   ],
+   "nearest_bone": "Vertebra C5",
+   "bone_distance_mm": 35.9
+  },
+  {
+   "id": "LI17_R",
+   "code": "LI17",
+   "side": "R",
+   "meridian": "LI",
+   "index": 17,
+   "name_pinyin": "Tianding",
+   "name_zh": "天鼎",
+   "pos": [
+    -42.29,
+    1375.47,
+    21.08
+   ],
+   "nearest_bone": "Vertebra C5",
+   "bone_distance_mm": 35.9
+  },
+  {
+   "id": "LI18_L",
+   "code": "LI18",
+   "side": "L",
+   "meridian": "LI",
+   "index": 18,
+   "name_pinyin": "Futu",
+   "name_zh": "扶突",
+   "pos": [
+    41.67,
+    1391.21,
+    25.88
+   ],
+   "nearest_bone": "Mandible",
+   "bone_distance_mm": 32.3
+  },
+  {
+   "id": "LI18_R",
+   "code": "LI18",
+   "side": "R",
+   "meridian": "LI",
+   "index": 18,
+   "name_pinyin": "Futu",
+   "name_zh": "扶突",
+   "pos": [
+    -41.7,
+    1391.22,
+    25.76
+   ],
+   "nearest_bone": "Mandible",
+   "bone_distance_mm": 32.3
+  },
+  {
+   "id": "LI19_L",
+   "code": "LI19",
+   "side": "L",
+   "meridian": "LI",
+   "index": 19,
+   "name_pinyin": "Kouheliao",
+   "name_zh": "口禾髎",
+   "pos": [
+    30.44,
+    1433.93,
+    107.94
+   ],
+   "nearest_bone": "Maxilla.l",
+   "bone_distance_mm": 8.6
+  },
+  {
+   "id": "LI19_R",
+   "code": "LI19",
+   "side": "R",
+   "meridian": "LI",
+   "index": 19,
+   "name_pinyin": "Kouheliao",
+   "name_zh": "口禾髎",
+   "pos": [
+    -30.39,
+    1434.43,
+    107.96
+   ],
+   "nearest_bone": "Maxilla.r",
+   "bone_distance_mm": 8.6
+  },
+  {
+   "id": "LI20_L",
+   "code": "LI20",
+   "side": "L",
+   "meridian": "LI",
+   "index": 20,
+   "name_pinyin": "Yingxiang",
+   "name_zh": "迎香",
+   "pos": [
+    -32.16,
+    1443.64,
+    106.82
+   ],
+   "nearest_bone": "Maxilla.r",
+   "bone_distance_mm": 8.6
+  },
+  {
+   "id": "LI20_R",
+   "code": "LI20",
+   "side": "R",
+   "meridian": "LI",
+   "index": 20,
+   "name_pinyin": "Yingxiang",
+   "name_zh": "迎香",
+   "pos": [
+    32.11,
+    1443.55,
+    106.86
+   ],
+   "nearest_bone": "Maxilla.l",
+   "bone_distance_mm": 8.6
+  },
+  {
+   "id": "ST1_L",
+   "code": "ST1",
+   "side": "L",
+   "meridian": "ST",
+   "index": 1,
+   "name_pinyin": "Chengqi",
+   "name_zh": "承泣",
+   "pos": [
+    44.89,
+    1462.39,
+    100.68
+   ],
+   "nearest_bone": "Zygomatic bone.l",
+   "bone_distance_mm": 9.6
+  },
+  {
+   "id": "ST1_R",
+   "code": "ST1",
+   "side": "R",
+   "meridian": "ST",
+   "index": 1,
+   "name_pinyin": "Chengqi",
+   "name_zh": "承泣",
+   "pos": [
+    -44.94,
+    1462.47,
+    100.66
+   ],
+   "nearest_bone": "Zygomatic bone.r",
+   "bone_distance_mm": 9.6
+  },
+  {
+   "id": "ST2_L",
+   "code": "ST2",
+   "side": "L",
+   "meridian": "ST",
+   "index": 2,
+   "name_pinyin": "Sibai",
+   "name_zh": "四白",
+   "pos": [
+    43.22,
+    1453.55,
+    100.43
+   ],
+   "nearest_bone": "Maxilla.l",
+   "bone_distance_mm": 11.7
+  },
+  {
+   "id": "ST2_R",
+   "code": "ST2",
+   "side": "R",
+   "meridian": "ST",
+   "index": 2,
+   "name_pinyin": "Sibai",
+   "name_zh": "四白",
+   "pos": [
+    -43.18,
+    1453.54,
+    100.45
+   ],
+   "nearest_bone": "Maxilla.r",
+   "bone_distance_mm": 11.7
+  },
+  {
+   "id": "ST3_L",
+   "code": "ST3",
+   "side": "L",
+   "meridian": "ST",
+   "index": 3,
+   "name_pinyin": "Juliao",
+   "name_zh": "巨髎",
+   "pos": [
+    43.02,
+    1442.63,
+    97.35
+   ],
+   "nearest_bone": "Maxilla.l",
+   "bone_distance_mm": 12.8
+  },
+  {
+   "id": "ST3_R",
+   "code": "ST3",
+   "side": "R",
+   "meridian": "ST",
+   "index": 3,
+   "name_pinyin": "Juliao",
+   "name_zh": "巨髎",
+   "pos": [
+    -43.06,
+    1442.38,
+    97.21
+   ],
+   "nearest_bone": "Maxilla.r",
+   "bone_distance_mm": 12.8
+  },
+  {
+   "id": "ST4_L",
+   "code": "ST4",
+   "side": "L",
+   "meridian": "ST",
+   "index": 4,
+   "name_pinyin": "Dicang",
+   "name_zh": "地仓",
+   "pos": [
+    41.02,
+    1423.82,
+    92.34
+   ],
+   "nearest_bone": "Upper first premolar.l",
+   "bone_distance_mm": 11.5
+  },
+  {
+   "id": "ST4_R",
+   "code": "ST4",
+   "side": "R",
+   "meridian": "ST",
+   "index": 4,
+   "name_pinyin": "Dicang",
+   "name_zh": "地仓",
+   "pos": [
+    -41.41,
+    1423.75,
+    91.69
+   ],
+   "nearest_bone": "Upper first premolar.r",
+   "bone_distance_mm": 11.5
+  },
+  {
+   "id": "ST5_L",
+   "code": "ST5",
+   "side": "L",
+   "meridian": "ST",
+   "index": 5,
+   "name_pinyin": "Daying",
+   "name_zh": "大迎",
+   "pos": [
+    47.26,
+    1414.54,
+    51.28
+   ],
+   "nearest_bone": "Mandible",
+   "bone_distance_mm": 13.8
+  },
+  {
+   "id": "ST5_R",
+   "code": "ST5",
+   "side": "R",
+   "meridian": "ST",
+   "index": 5,
+   "name_pinyin": "Daying",
+   "name_zh": "大迎",
+   "pos": [
+    -47.37,
+    1414.73,
+    51.11
+   ],
+   "nearest_bone": "Mandible",
+   "bone_distance_mm": 13.8
+  },
+  {
+   "id": "ST6_L",
+   "code": "ST6",
+   "side": "L",
+   "meridian": "ST",
+   "index": 6,
+   "name_pinyin": "Jiache",
+   "name_zh": "颊车",
+   "pos": [
+    53.5,
+    1434.17,
+    31.69
+   ],
+   "nearest_bone": "Mandible",
+   "bone_distance_mm": 17.2
+  },
+  {
+   "id": "ST6_R",
+   "code": "ST6",
+   "side": "R",
+   "meridian": "ST",
+   "index": 6,
+   "name_pinyin": "Jiache",
+   "name_zh": "颊车",
+   "pos": [
+    -53.46,
+    1433.8,
+    32.26
+   ],
+   "nearest_bone": "Mandible",
+   "bone_distance_mm": 17.2
+  },
+  {
+   "id": "ST7_L",
+   "code": "ST7",
+   "side": "L",
+   "meridian": "ST",
+   "index": 7,
+   "name_pinyin": "Xiaguan",
+   "name_zh": "下关",
+   "pos": [
+    75.65,
+    1454.07,
+    21.65
+   ],
+   "nearest_bone": "Temporal bone.l",
+   "bone_distance_mm": 7.8
+  },
+  {
+   "id": "ST7_R",
+   "code": "ST7",
+   "side": "R",
+   "meridian": "ST",
+   "index": 7,
+   "name_pinyin": "Xiaguan",
+   "name_zh": "下关",
+   "pos": [
+    -75.72,
+    1454.08,
+    21.57
+   ],
+   "nearest_bone": "Temporal bone.r",
+   "bone_distance_mm": 7.8
+  },
+  {
+   "id": "ST8_L",
+   "code": "ST8",
+   "side": "L",
+   "meridian": "ST",
+   "index": 8,
+   "name_pinyin": "Touwei",
+   "name_zh": "头维",
+   "pos": [
+    61.93,
+    1543.12,
+    48.63
+   ],
+   "nearest_bone": "Frontal bone",
+   "bone_distance_mm": 5.9
+  },
+  {
+   "id": "ST8_R",
+   "code": "ST8",
+   "side": "R",
+   "meridian": "ST",
+   "index": 8,
+   "name_pinyin": "Touwei",
+   "name_zh": "头维",
+   "pos": [
+    -61.92,
+    1543.12,
+    48.63
+   ],
+   "nearest_bone": "Frontal bone",
+   "bone_distance_mm": 5.9
+  },
+  {
+   "id": "ST9_L",
+   "code": "ST9",
+   "side": "L",
+   "meridian": "ST",
+   "index": 9,
+   "name_pinyin": "Renying",
+   "name_zh": "人迎",
+   "pos": [
+    31.19,
+    1376.99,
+    38.41
+   ],
+   "nearest_bone": "Hyoid bone",
+   "bone_distance_mm": 25.1
+  },
+  {
+   "id": "ST9_R",
+   "code": "ST9",
+   "side": "R",
+   "meridian": "ST",
+   "index": 9,
+   "name_pinyin": "Renying",
+   "name_zh": "人迎",
+   "pos": [
+    -31.06,
+    1376.88,
+    38.5
+   ],
+   "nearest_bone": "Hyoid bone",
+   "bone_distance_mm": 25.1
+  },
+  {
+   "id": "ST10_L",
+   "code": "ST10",
+   "side": "L",
+   "meridian": "ST",
+   "index": 10,
+   "name_pinyin": "Shuitu",
+   "name_zh": "水突",
+   "pos": [
+    25.45,
+    1356.77,
+    39.69
+   ],
+   "nearest_bone": "Clavicle.l",
+   "bone_distance_mm": 36.6
+  },
+  {
+   "id": "ST10_R",
+   "code": "ST10",
+   "side": "R",
+   "meridian": "ST",
+   "index": 10,
+   "name_pinyin": "Shuitu",
+   "name_zh": "水突",
+   "pos": [
+    -25.77,
+    1356.83,
+    39.49
+   ],
+   "nearest_bone": "Clavicle.r",
+   "bone_distance_mm": 36.6
+  },
+  {
+   "id": "ST11_L",
+   "code": "ST11",
+   "side": "L",
+   "meridian": "ST",
+   "index": 11,
+   "name_pinyin": "Qishe",
+   "name_zh": "气舍",
+   "pos": [
+    18.69,
+    1330.89,
+    42.47
+   ],
+   "nearest_bone": "Clavicle.l",
+   "bone_distance_mm": 11.8
+  },
+  {
+   "id": "ST11_R",
+   "code": "ST11",
+   "side": "R",
+   "meridian": "ST",
+   "index": 11,
+   "name_pinyin": "Qishe",
+   "name_zh": "气舍",
+   "pos": [
+    -18.59,
+    1330.94,
+    42.48
+   ],
+   "nearest_bone": "Clavicle.r",
+   "bone_distance_mm": 11.8
+  },
+  {
+   "id": "ST12_L",
+   "code": "ST12",
+   "side": "L",
+   "meridian": "ST",
+   "index": 12,
+   "name_pinyin": "Quepen",
+   "name_zh": "缺盆",
+   "pos": [
+    48.04,
+    1329.22,
+    30.05
+   ],
+   "nearest_bone": "Clavicle.l",
+   "bone_distance_mm": 15.1
+  },
+  {
+   "id": "ST12_R",
+   "code": "ST12",
+   "side": "R",
+   "meridian": "ST",
+   "index": 12,
+   "name_pinyin": "Quepen",
+   "name_zh": "缺盆",
+   "pos": [
+    -47.93,
+    1329.28,
+    30.04
+   ],
+   "nearest_bone": "Clavicle.r",
+   "bone_distance_mm": 15.1
+  },
+  {
+   "id": "ST13_L",
+   "code": "ST13",
+   "side": "L",
+   "meridian": "ST",
+   "index": 13,
+   "name_pinyin": "Qihu",
+   "name_zh": "气户",
+   "pos": [
+    55.23,
+    1312.73,
+    45.0
+   ],
+   "nearest_bone": "Clavicle.l",
+   "bone_distance_mm": 16.3
+  },
+  {
+   "id": "ST13_R",
+   "code": "ST13",
+   "side": "R",
+   "meridian": "ST",
+   "index": 13,
+   "name_pinyin": "Qihu",
+   "name_zh": "气户",
+   "pos": [
+    -55.28,
+    1312.65,
+    45.07
+   ],
+   "nearest_bone": "Clavicle.r",
+   "bone_distance_mm": 16.3
+  },
+  {
+   "id": "ST14_L",
+   "code": "ST14",
+   "side": "L",
+   "meridian": "ST",
+   "index": 14,
+   "name_pinyin": "Kufang",
+   "name_zh": "库房",
+   "pos": [
+    69.74,
+    1290.03,
+    58.58
+   ],
+   "nearest_bone": "Second rib.l",
+   "bone_distance_mm": 31.2
+  },
+  {
+   "id": "ST14_R",
+   "code": "ST14",
+   "side": "R",
+   "meridian": "ST",
+   "index": 14,
+   "name_pinyin": "Kufang",
+   "name_zh": "库房",
+   "pos": [
+    -70.35,
+    1290.12,
+    58.36
+   ],
+   "nearest_bone": "Second rib.r",
+   "bone_distance_mm": 31.2
+  },
+  {
+   "id": "ST15_L",
+   "code": "ST15",
+   "side": "L",
+   "meridian": "ST",
+   "index": 15,
+   "name_pinyin": "Wuyi",
+   "name_zh": "屋翳",
+   "pos": [
+    81.58,
+    1258.29,
+    84.83
+   ],
+   "nearest_bone": "Third rib.l",
+   "bone_distance_mm": 38.4
+  },
+  {
+   "id": "ST15_R",
+   "code": "ST15",
+   "side": "R",
+   "meridian": "ST",
+   "index": 15,
+   "name_pinyin": "Wuyi",
+   "name_zh": "屋翳",
+   "pos": [
+    -81.37,
+    1259.9,
+    83.65
+   ],
+   "nearest_bone": "Third rib.r",
+   "bone_distance_mm": 38.4
+  },
+  {
+   "id": "ST16_L",
+   "code": "ST16",
+   "side": "L",
+   "meridian": "ST",
+   "index": 16,
+   "name_pinyin": "Yingchuang",
+   "name_zh": "膺窗",
+   "pos": [
+    94.34,
+    1230.09,
+    100.58
+   ],
+   "nearest_bone": "Fourth rib.l",
+   "bone_distance_mm": 34.8
+  },
+  {
+   "id": "ST16_R",
+   "code": "ST16",
+   "side": "R",
+   "meridian": "ST",
+   "index": 16,
+   "name_pinyin": "Yingchuang",
+   "name_zh": "膺窗",
+   "pos": [
+    -92.73,
+    1231.76,
+    100.12
+   ],
+   "nearest_bone": "Fourth rib.r",
+   "bone_distance_mm": 34.8
+  },
+  {
+   "id": "ST17_L",
+   "code": "ST17",
+   "side": "L",
+   "meridian": "ST",
+   "index": 17,
+   "name_pinyin": "Ruzhong",
+   "name_zh": "乳中",
+   "pos": [
+    111.75,
+    1186.7,
+    118.26
+   ],
+   "nearest_bone": "Fifth rib.l",
+   "bone_distance_mm": 41.4
+  },
+  {
+   "id": "ST17_R",
+   "code": "ST17",
+   "side": "R",
+   "meridian": "ST",
+   "index": 17,
+   "name_pinyin": "Ruzhong",
+   "name_zh": "乳中",
+   "pos": [
+    -112.0,
+    1188.58,
+    116.84
+   ],
+   "nearest_bone": "Fifth rib.r",
+   "bone_distance_mm": 41.4
+  },
+  {
+   "id": "ST18_L",
+   "code": "ST18",
+   "side": "L",
+   "meridian": "ST",
+   "index": 18,
+   "name_pinyin": "Rugen",
+   "name_zh": "乳根",
+   "pos": [
+    104.51,
+    1132.25,
+    105.88
+   ],
+   "nearest_bone": "Sixth rib.l",
+   "bone_distance_mm": 18.2
+  },
+  {
+   "id": "ST18_R",
+   "code": "ST18",
+   "side": "R",
+   "meridian": "ST",
+   "index": 18,
+   "name_pinyin": "Rugen",
+   "name_zh": "乳根",
+   "pos": [
+    -104.41,
+    1132.17,
+    105.78
+   ],
+   "nearest_bone": "Sixth rib.r",
+   "bone_distance_mm": 18.2
+  },
+  {
+   "id": "ST19_L",
+   "code": "ST19",
+   "side": "L",
+   "meridian": "ST",
+   "index": 19,
+   "name_pinyin": "Burong",
+   "name_zh": "不容",
+   "pos": [
+    42.18,
+    1096.63,
+    124.64
+   ],
+   "nearest_bone": "Sixth rib.l",
+   "bone_distance_mm": 61.6
+  },
+  {
+   "id": "ST19_R",
+   "code": "ST19",
+   "side": "R",
+   "meridian": "ST",
+   "index": 19,
+   "name_pinyin": "Burong",
+   "name_zh": "不容",
+   "pos": [
+    -42.05,
+    1096.51,
+    124.68
+   ],
+   "nearest_bone": "Sixth rib.r",
+   "bone_distance_mm": 61.6
+  },
+  {
+   "id": "ST20_L",
+   "code": "ST20",
+   "side": "L",
+   "meridian": "ST",
+   "index": 20,
+   "name_pinyin": "Chengman",
+   "name_zh": "承满",
+   "pos": [
+    41.89,
+    1073.93,
+    125.66
+   ],
+   "nearest_bone": "Sixth rib.l",
+   "bone_distance_mm": 75.2
+  },
+  {
+   "id": "ST20_R",
+   "code": "ST20",
+   "side": "R",
+   "meridian": "ST",
+   "index": 20,
+   "name_pinyin": "Chengman",
+   "name_zh": "承满",
+   "pos": [
+    -42.22,
+    1073.77,
+    125.64
+   ],
+   "nearest_bone": "Sixth rib.r",
+   "bone_distance_mm": 75.2
+  },
+  {
+   "id": "ST21_L",
+   "code": "ST21",
+   "side": "L",
+   "meridian": "ST",
+   "index": 21,
+   "name_pinyin": "Liangmen",
+   "name_zh": "梁门",
+   "pos": [
+    39.66,
+    1047.71,
+    122.98
+   ],
+   "nearest_bone": "Seventh rib.l",
+   "bone_distance_mm": 87.1
+  },
+  {
+   "id": "ST21_R",
+   "code": "ST21",
+   "side": "R",
+   "meridian": "ST",
+   "index": 21,
+   "name_pinyin": "Liangmen",
+   "name_zh": "梁门",
+   "pos": [
+    -40.32,
+    1047.51,
+    122.87
+   ],
+   "nearest_bone": "Seventh rib.r",
+   "bone_distance_mm": 87.1
+  },
+  {
+   "id": "ST22_L",
+   "code": "ST22",
+   "side": "L",
+   "meridian": "ST",
+   "index": 22,
+   "name_pinyin": "Guanmen",
+   "name_zh": "关门",
+   "pos": [
+    36.58,
+    1025.21,
+    120.71
+   ],
+   "nearest_bone": "Eighth rib.l",
+   "bone_distance_mm": 94.0
+  },
+  {
+   "id": "ST22_R",
+   "code": "ST22",
+   "side": "R",
+   "meridian": "ST",
+   "index": 22,
+   "name_pinyin": "Guanmen",
+   "name_zh": "关门",
+   "pos": [
+    -37.87,
+    1025.25,
+    120.44
+   ],
+   "nearest_bone": "Eighth rib.r",
+   "bone_distance_mm": 94.0
+  },
+  {
+   "id": "ST23_L",
+   "code": "ST23",
+   "side": "L",
+   "meridian": "ST",
+   "index": 23,
+   "name_pinyin": "Taiyi",
+   "name_zh": "太乙",
+   "pos": [
+    37.54,
+    1001.95,
+    117.65
+   ],
+   "nearest_bone": "Eighth rib.l",
+   "bone_distance_mm": 107.9
+  },
+  {
+   "id": "ST23_R",
+   "code": "ST23",
+   "side": "R",
+   "meridian": "ST",
+   "index": 23,
+   "name_pinyin": "Taiyi",
+   "name_zh": "太乙",
+   "pos": [
+    -37.98,
+    1001.79,
+    117.53
+   ],
+   "nearest_bone": "Eighth rib.r",
+   "bone_distance_mm": 107.9
+  },
+  {
+   "id": "ST24_L",
+   "code": "ST24",
+   "side": "L",
+   "meridian": "ST",
+   "index": 24,
+   "name_pinyin": "Huaroumen",
+   "name_zh": "滑肉门",
+   "pos": [
+    40.67,
+    979.82,
+    117.4
+   ],
+   "nearest_bone": "Vertebra L3",
+   "bone_distance_mm": 105.2
+  },
+  {
+   "id": "ST24_R",
+   "code": "ST24",
+   "side": "R",
+   "meridian": "ST",
+   "index": 24,
+   "name_pinyin": "Huaroumen",
+   "name_zh": "滑肉门",
+   "pos": [
+    -40.65,
+    979.8,
+    117.41
+   ],
+   "nearest_bone": "Vertebra L3",
+   "bone_distance_mm": 105.2
+  },
+  {
+   "id": "ST25_L",
+   "code": "ST25",
+   "side": "L",
+   "meridian": "ST",
+   "index": 25,
+   "name_pinyin": "Tianshu",
+   "name_zh": "天枢",
+   "pos": [
+    43.24,
+    958.55,
+    119.48
+   ],
+   "nearest_bone": "Vertebra L3",
+   "bone_distance_mm": 106.0
+  },
+  {
+   "id": "ST25_R",
+   "code": "ST25",
+   "side": "R",
+   "meridian": "ST",
+   "index": 25,
+   "name_pinyin": "Tianshu",
+   "name_zh": "天枢",
+   "pos": [
+    -43.42,
+    958.78,
+    119.4
+   ],
+   "nearest_bone": "Vertebra L3",
+   "bone_distance_mm": 106.1
+  },
+  {
+   "id": "ST26_L",
+   "code": "ST26",
+   "side": "L",
+   "meridian": "ST",
+   "index": 26,
+   "name_pinyin": "Wailing",
+   "name_zh": "外陵",
+   "pos": [
+    43.03,
+    928.67,
+    120.39
+   ],
+   "nearest_bone": "Hip bone.l",
+   "bone_distance_mm": 95.9
+  },
+  {
+   "id": "ST26_R",
+   "code": "ST26",
+   "side": "R",
+   "meridian": "ST",
+   "index": 26,
+   "name_pinyin": "Wailing",
+   "name_zh": "外陵",
+   "pos": [
+    -45.59,
+    927.09,
+    118.81
+   ],
+   "nearest_bone": "Hip bone.r",
+   "bone_distance_mm": 95.9
+  },
+  {
+   "id": "ST27_L",
+   "code": "ST27",
+   "side": "L",
+   "meridian": "ST",
+   "index": 27,
+   "name_pinyin": "Daju",
+   "name_zh": "大巨",
+   "pos": [
+    41.85,
+    890.77,
+    112.88
+   ],
+   "nearest_bone": "Hip bone.l",
+   "bone_distance_mm": 84.2
+  },
+  {
+   "id": "ST27_R",
+   "code": "ST27",
+   "side": "R",
+   "meridian": "ST",
+   "index": 27,
+   "name_pinyin": "Daju",
+   "name_zh": "大巨",
+   "pos": [
+    -45.39,
+    892.13,
+    112.43
+   ],
+   "nearest_bone": "Hip bone.r",
+   "bone_distance_mm": 84.2
+  },
+  {
+   "id": "ST28_L",
+   "code": "ST28",
+   "side": "L",
+   "meridian": "ST",
+   "index": 28,
+   "name_pinyin": "Shuidao",
+   "name_zh": "水道",
+   "pos": [
+    38.28,
+    865.56,
+    107.29
+   ],
+   "nearest_bone": "Hip bone.l",
+   "bone_distance_mm": 84.0
+  },
+  {
+   "id": "ST28_R",
+   "code": "ST28",
+   "side": "R",
+   "meridian": "ST",
+   "index": 28,
+   "name_pinyin": "Shuidao",
+   "name_zh": "水道",
+   "pos": [
+    -43.54,
+    867.53,
+    106.95
+   ],
+   "nearest_bone": "Hip bone.r",
+   "bone_distance_mm": 84.0
+  },
+  {
+   "id": "ST29_L",
+   "code": "ST29",
+   "side": "L",
+   "meridian": "ST",
+   "index": 29,
+   "name_pinyin": "Guilai",
+   "name_zh": "归来",
+   "pos": [
+    41.03,
+    837.38,
+    101.37
+   ],
+   "nearest_bone": "Hip bone.l",
+   "bone_distance_mm": 52.5
+  },
+  {
+   "id": "ST29_R",
+   "code": "ST29",
+   "side": "R",
+   "meridian": "ST",
+   "index": 29,
+   "name_pinyin": "Guilai",
+   "name_zh": "归来",
+   "pos": [
+    -40.99,
+    837.91,
+    101.46
+   ],
+   "nearest_bone": "Hip bone.r",
+   "bone_distance_mm": 52.5
+  },
+  {
+   "id": "ST30_L",
+   "code": "ST30",
+   "side": "L",
+   "meridian": "ST",
+   "index": 30,
+   "name_pinyin": "Qichong",
+   "name_zh": "气冲",
+   "pos": [
+    42.67,
+    806.12,
+    92.36
+   ],
+   "nearest_bone": "Hip bone.l",
+   "bone_distance_mm": 24.7
+  },
+  {
+   "id": "ST30_R",
+   "code": "ST30",
+   "side": "R",
+   "meridian": "ST",
+   "index": 30,
+   "name_pinyin": "Qichong",
+   "name_zh": "气冲",
+   "pos": [
+    -41.48,
+    805.99,
+    92.31
+   ],
+   "nearest_bone": "Hip bone.r",
+   "bone_distance_mm": 24.7
+  },
+  {
+   "id": "ST31_L",
+   "code": "ST31",
+   "side": "L",
+   "meridian": "ST",
+   "index": 31,
+   "name_pinyin": "Biguan",
+   "name_zh": "髀关",
+   "pos": [
+    104.88,
+    743.95,
+    94.88
+   ],
+   "nearest_bone": "Femur.l",
+   "bone_distance_mm": 69.9
+  },
+  {
+   "id": "ST31_R",
+   "code": "ST31",
+   "side": "R",
+   "meridian": "ST",
+   "index": 31,
+   "name_pinyin": "Biguan",
+   "name_zh": "髀关",
+   "pos": [
+    -104.84,
+    743.95,
+    94.89
+   ],
+   "nearest_bone": "Femur.r",
+   "bone_distance_mm": 69.9
+  },
+  {
+   "id": "ST32_L",
+   "code": "ST32",
+   "side": "L",
+   "meridian": "ST",
+   "index": 32,
+   "name_pinyin": "Futu",
+   "name_zh": "伏兔",
+   "pos": [
+    93.61,
+    533.99,
+    59.53
+   ],
+   "nearest_bone": "Femur.l",
+   "bone_distance_mm": 52.1
+  },
+  {
+   "id": "ST32_R",
+   "code": "ST32",
+   "side": "R",
+   "meridian": "ST",
+   "index": 32,
+   "name_pinyin": "Futu",
+   "name_zh": "伏兔",
+   "pos": [
+    -93.61,
+    534.01,
+    59.54
+   ],
+   "nearest_bone": "Femur.r",
+   "bone_distance_mm": 52.1
+  },
+  {
+   "id": "ST33_L",
+   "code": "ST33",
+   "side": "L",
+   "meridian": "ST",
+   "index": 33,
+   "name_pinyin": "Yinshi",
+   "name_zh": "阴市",
+   "pos": [
+    82.8,
+    484.52,
+    42.62
+   ],
+   "nearest_bone": "Femur.l",
+   "bone_distance_mm": 49.3
+  },
+  {
+   "id": "ST33_R",
+   "code": "ST33",
+   "side": "R",
+   "meridian": "ST",
+   "index": 33,
+   "name_pinyin": "Yinshi",
+   "name_zh": "阴市",
+   "pos": [
+    -82.75,
+    484.25,
+    42.54
+   ],
+   "nearest_bone": "Femur.r",
+   "bone_distance_mm": 49.3
+  },
+  {
+   "id": "ST34_L",
+   "code": "ST34",
+   "side": "L",
+   "meridian": "ST",
+   "index": 34,
+   "name_pinyin": "Liangqiu",
+   "name_zh": "梁丘",
+   "pos": [
+    83.27,
+    460.54,
+    34.91
+   ],
+   "nearest_bone": "Femur.l",
+   "bone_distance_mm": 48.7
+  },
+  {
+   "id": "ST34_R",
+   "code": "ST34",
+   "side": "R",
+   "meridian": "ST",
+   "index": 34,
+   "name_pinyin": "Liangqiu",
+   "name_zh": "梁丘",
+   "pos": [
+    -83.26,
+    460.43,
+    34.87
+   ],
+   "nearest_bone": "Femur.r",
+   "bone_distance_mm": 48.7
+  },
+  {
+   "id": "ST35_L",
+   "code": "ST35",
+   "side": "L",
+   "meridian": "ST",
+   "index": 35,
+   "name_pinyin": "Dubi",
+   "name_zh": "犊鼻",
+   "pos": [
+    90.0,
+    395.99,
+    5.13
+   ],
+   "nearest_bone": "Patella.l",
+   "bone_distance_mm": 29.8
+  },
+  {
+   "id": "ST35_R",
+   "code": "ST35",
+   "side": "R",
+   "meridian": "ST",
+   "index": 35,
+   "name_pinyin": "Dubi",
+   "name_zh": "犊鼻",
+   "pos": [
+    -90.5,
+    396.53,
+    5.18
+   ],
+   "nearest_bone": "Patella.r",
+   "bone_distance_mm": 29.8
+  },
+  {
+   "id": "ST36_L",
+   "code": "ST36",
+   "side": "L",
+   "meridian": "ST",
+   "index": 36,
+   "name_pinyin": "Zusanli",
+   "name_zh": "足三里",
+   "pos": [
+    97.37,
+    337.07,
+    5.18
+   ],
+   "nearest_bone": "Tibia.l",
+   "bone_distance_mm": 27.8
+  },
+  {
+   "id": "ST36_R",
+   "code": "ST36",
+   "side": "R",
+   "meridian": "ST",
+   "index": 36,
+   "name_pinyin": "Zusanli",
+   "name_zh": "足三里",
+   "pos": [
+    -98.08,
+    338.44,
+    5.14
+   ],
+   "nearest_bone": "Tibia.r",
+   "bone_distance_mm": 27.8
+  },
+  {
+   "id": "ST37_L",
+   "code": "ST37",
+   "side": "L",
+   "meridian": "ST",
+   "index": 37,
+   "name_pinyin": "Shangjuxu",
+   "name_zh": "上巨虚",
+   "pos": [
+    102.72,
+    276.73,
+    1.37
+   ],
+   "nearest_bone": "Tibia.l",
+   "bone_distance_mm": 30.1
+  },
+  {
+   "id": "ST37_R",
+   "code": "ST37",
+   "side": "R",
+   "meridian": "ST",
+   "index": 37,
+   "name_pinyin": "Shangjuxu",
+   "name_zh": "上巨虚",
+   "pos": [
+    -102.88,
+    278.89,
+    1.56
+   ],
+   "nearest_bone": "Tibia.r",
+   "bone_distance_mm": 30.1
+  },
+  {
+   "id": "ST38_L",
+   "code": "ST38",
+   "side": "L",
+   "meridian": "ST",
+   "index": 38,
+   "name_pinyin": "Tiaokou",
+   "name_zh": "条口",
+   "pos": [
+    97.16,
+    243.68,
+    -1.15
+   ],
+   "nearest_bone": "Tibia.l",
+   "bone_distance_mm": 23.5
+  },
+  {
+   "id": "ST38_R",
+   "code": "ST38",
+   "side": "R",
+   "meridian": "ST",
+   "index": 38,
+   "name_pinyin": "Tiaokou",
+   "name_zh": "条口",
+   "pos": [
+    -97.1,
+    246.13,
+    -0.99
+   ],
+   "nearest_bone": "Tibia.r",
+   "bone_distance_mm": 23.5
+  },
+  {
+   "id": "ST39_L",
+   "code": "ST39",
+   "side": "L",
+   "meridian": "ST",
+   "index": 39,
+   "name_pinyin": "Xiajuxu",
+   "name_zh": "下巨虚",
+   "pos": [
+    100.78,
+    222.12,
+    -3.03
+   ],
+   "nearest_bone": "Tibia.l",
+   "bone_distance_mm": 22.8
+  },
+  {
+   "id": "ST39_R",
+   "code": "ST39",
+   "side": "R",
+   "meridian": "ST",
+   "index": 39,
+   "name_pinyin": "Xiajuxu",
+   "name_zh": "下巨虚",
+   "pos": [
+    -100.56,
+    224.05,
+    -2.81
+   ],
+   "nearest_bone": "Tibia.r",
+   "bone_distance_mm": 22.8
+  },
+  {
+   "id": "ST40_L",
+   "code": "ST40",
+   "side": "L",
+   "meridian": "ST",
+   "index": 40,
+   "name_pinyin": "Fenglong",
+   "name_zh": "丰隆",
+   "pos": [
+    117.24,
+    238.62,
+    -8.97
+   ],
+   "nearest_bone": "Fibula.l",
+   "bone_distance_mm": 33.9
+  },
+  {
+   "id": "ST40_R",
+   "code": "ST40",
+   "side": "R",
+   "meridian": "ST",
+   "index": 40,
+   "name_pinyin": "Fenglong",
+   "name_zh": "丰隆",
+   "pos": [
+    -116.24,
+    244.96,
+    -7.6
+   ],
+   "nearest_bone": "Fibula.r",
+   "bone_distance_mm": 33.9
+  },
+  {
+   "id": "ST41_L",
+   "code": "ST41",
+   "side": "L",
+   "meridian": "ST",
+   "index": 41,
+   "name_pinyin": "Jiexi",
+   "name_zh": "解溪",
+   "pos": [
+    86.04,
+    88.32,
+    3.61
+   ],
+   "nearest_bone": "Navicular bone.l",
+   "bone_distance_mm": 13.3
+  },
+  {
+   "id": "ST41_R",
+   "code": "ST41",
+   "side": "R",
+   "meridian": "ST",
+   "index": 41,
+   "name_pinyin": "Jiexi",
+   "name_zh": "解溪",
+   "pos": [
+    -85.2,
+    92.87,
+    0.84
+   ],
+   "nearest_bone": "Navicular bone.r",
+   "bone_distance_mm": 13.4
+  },
+  {
+   "id": "ST42_L",
+   "code": "ST42",
+   "side": "L",
+   "meridian": "ST",
+   "index": 42,
+   "name_pinyin": "Chongyang",
+   "name_zh": "冲阳",
+   "pos": [
+    82.55,
+    60.48,
+    30.96
+   ],
+   "nearest_bone": "Second metatarsal bone.l",
+   "bone_distance_mm": 9.4
+  },
+  {
+   "id": "ST42_R",
+   "code": "ST42",
+   "side": "R",
+   "meridian": "ST",
+   "index": 42,
+   "name_pinyin": "Chongyang",
+   "name_zh": "冲阳",
+   "pos": [
+    -82.98,
+    59.69,
+    31.68
+   ],
+   "nearest_bone": "Second metatarsal bone.r",
+   "bone_distance_mm": 9.4
+  },
+  {
+   "id": "ST43_L",
+   "code": "ST43",
+   "side": "L",
+   "meridian": "ST",
+   "index": 43,
+   "name_pinyin": "Xiangu",
+   "name_zh": "陷谷",
+   "pos": [
+    91.07,
+    30.55,
+    80.27
+   ],
+   "nearest_bone": "Third metatarsal bone.l",
+   "bone_distance_mm": 7.6
+  },
+  {
+   "id": "ST43_R",
+   "code": "ST43",
+   "side": "R",
+   "meridian": "ST",
+   "index": 43,
+   "name_pinyin": "Xiangu",
+   "name_zh": "陷谷",
+   "pos": [
+    -90.84,
+    30.61,
+    80.29
+   ],
+   "nearest_bone": "Third metatarsal bone.r",
+   "bone_distance_mm": 7.6
+  },
+  {
+   "id": "ST44_L",
+   "code": "ST44",
+   "side": "L",
+   "meridian": "ST",
+   "index": 44,
+   "name_pinyin": "Neiting",
+   "name_zh": "内庭",
+   "pos": [
+    91.47,
+    22.67,
+    95.47
+   ],
+   "nearest_bone": "Proximal phalanx of third finger of foot.l",
+   "bone_distance_mm": 6.3
+  },
+  {
+   "id": "ST44_R",
+   "code": "ST44",
+   "side": "R",
+   "meridian": "ST",
+   "index": 44,
+   "name_pinyin": "Neiting",
+   "name_zh": "内庭",
+   "pos": [
+    -91.48,
+    22.51,
+    94.87
+   ],
+   "nearest_bone": "Proximal phalanx of third finger of foot.r",
+   "bone_distance_mm": 6.3
+  },
+  {
+   "id": "ST45_L",
+   "code": "ST45",
+   "side": "L",
+   "meridian": "ST",
+   "index": 45,
+   "name_pinyin": "Lidui",
+   "name_zh": "厉兑",
+   "pos": [
+    91.39,
+    17.41,
+    125.12
+   ],
+   "nearest_bone": "Distal phalanx of third finger of foot.l",
+   "bone_distance_mm": 6.3
+  },
+  {
+   "id": "ST45_R",
+   "code": "ST45",
+   "side": "R",
+   "meridian": "ST",
+   "index": 45,
+   "name_pinyin": "Lidui",
+   "name_zh": "厉兑",
+   "pos": [
+    -91.38,
+    17.41,
+    125.12
+   ],
+   "nearest_bone": "Distal phalanx of third finger of foot.r",
+   "bone_distance_mm": 6.3
+  },
+  {
+   "id": "SP1_L",
+   "code": "SP1",
+   "side": "L",
+   "meridian": "SP",
+   "index": 1,
+   "name_pinyin": "Yinbai",
+   "name_zh": "隐白",
+   "pos": [
+    67.54,
+    19.57,
+    128.87
+   ],
+   "nearest_bone": "Distal phalanx of first finger of foot.l",
+   "bone_distance_mm": 6.0
+  },
+  {
+   "id": "SP1_R",
+   "code": "SP1",
+   "side": "R",
+   "meridian": "SP",
+   "index": 1,
+   "name_pinyin": "Yinbai",
+   "name_zh": "隐白",
+   "pos": [
+    -67.54,
+    19.57,
+    128.88
+   ],
+   "nearest_bone": "Distal phalanx of first finger of foot.r",
+   "bone_distance_mm": 6.0
+  },
+  {
+   "id": "SP2_L",
+   "code": "SP2",
+   "side": "L",
+   "meridian": "SP",
+   "index": 2,
+   "name_pinyin": "Dadu",
+   "name_zh": "大都",
+   "pos": [
+    42.95,
+    23.74,
+    111.14
+   ],
+   "nearest_bone": "Proximal phalanx of first finger of foot.l",
+   "bone_distance_mm": 2.0
+  },
+  {
+   "id": "SP2_R",
+   "code": "SP2",
+   "side": "R",
+   "meridian": "SP",
+   "index": 2,
+   "name_pinyin": "Dadu",
+   "name_zh": "大都",
+   "pos": [
+    -42.96,
+    23.75,
+    111.22
+   ],
+   "nearest_bone": "Proximal phalanx of first finger of foot.r",
+   "bone_distance_mm": 2.0
+  },
+  {
+   "id": "SP3_L",
+   "code": "SP3",
+   "side": "L",
+   "meridian": "SP",
+   "index": 3,
+   "name_pinyin": "Taibai",
+   "name_zh": "太白",
+   "pos": [
+    39.05,
+    22.56,
+    89.46
+   ],
+   "nearest_bone": "First metatarsal bone.l",
+   "bone_distance_mm": 8.4
+  },
+  {
+   "id": "SP3_R",
+   "code": "SP3",
+   "side": "R",
+   "meridian": "SP",
+   "index": 3,
+   "name_pinyin": "Taibai",
+   "name_zh": "太白",
+   "pos": [
+    -38.98,
+    22.42,
+    89.29
+   ],
+   "nearest_bone": "First metatarsal bone.r",
+   "bone_distance_mm": 8.4
+  },
+  {
+   "id": "SP4_L",
+   "code": "SP4",
+   "side": "L",
+   "meridian": "SP",
+   "index": 4,
+   "name_pinyin": "Gongsun",
+   "name_zh": "公孙",
+   "pos": [
+    39.31,
+    27.9,
+    65.83
+   ],
+   "nearest_bone": "First metatarsal bone.l",
+   "bone_distance_mm": 13.0
+  },
+  {
+   "id": "SP4_R",
+   "code": "SP4",
+   "side": "R",
+   "meridian": "SP",
+   "index": 4,
+   "name_pinyin": "Gongsun",
+   "name_zh": "公孙",
+   "pos": [
+    -39.3,
+    27.89,
+    65.88
+   ],
+   "nearest_bone": "First metatarsal bone.r",
+   "bone_distance_mm": 13.0
+  },
+  {
+   "id": "SP5_L",
+   "code": "SP5",
+   "side": "L",
+   "meridian": "SP",
+   "index": 5,
+   "name_pinyin": "Shangqiu",
+   "name_zh": "商丘",
+   "pos": [
+    59.02,
+    75.85,
+    -6.39
+   ],
+   "nearest_bone": "Talus.l",
+   "bone_distance_mm": 11.2
+  },
+  {
+   "id": "SP5_R",
+   "code": "SP5",
+   "side": "R",
+   "meridian": "SP",
+   "index": 5,
+   "name_pinyin": "Shangqiu",
+   "name_zh": "商丘",
+   "pos": [
+    -59.02,
+    75.63,
+    -6.1
+   ],
+   "nearest_bone": "Talus.r",
+   "bone_distance_mm": 11.2
+  },
+  {
+   "id": "SP6_L",
+   "code": "SP6",
+   "side": "L",
+   "meridian": "SP",
+   "index": 6,
+   "name_pinyin": "Sanyinjiao",
+   "name_zh": "三阴交",
+   "pos": [
+    60.56,
+    157.51,
+    -35.92
+   ],
+   "nearest_bone": "Tibia.l",
+   "bone_distance_mm": 17.6
+  },
+  {
+   "id": "SP6_R",
+   "code": "SP6",
+   "side": "R",
+   "meridian": "SP",
+   "index": 6,
+   "name_pinyin": "Sanyinjiao",
+   "name_zh": "三阴交",
+   "pos": [
+    -60.49,
+    157.71,
+    -36.41
+   ],
+   "nearest_bone": "Tibia.r",
+   "bone_distance_mm": 17.6
+  },
+  {
+   "id": "SP7_L",
+   "code": "SP7",
+   "side": "L",
+   "meridian": "SP",
+   "index": 7,
+   "name_pinyin": "Lougu",
+   "name_zh": "漏谷",
+   "pos": [
+    53.7,
+    212.11,
+    -30.13
+   ],
+   "nearest_bone": "Tibia.l",
+   "bone_distance_mm": 25.5
+  },
+  {
+   "id": "SP7_R",
+   "code": "SP7",
+   "side": "R",
+   "meridian": "SP",
+   "index": 7,
+   "name_pinyin": "Lougu",
+   "name_zh": "漏谷",
+   "pos": [
+    -53.87,
+    212.34,
+    -29.67
+   ],
+   "nearest_bone": "Tibia.r",
+   "bone_distance_mm": 25.6
+  },
+  {
+   "id": "SP8_L",
+   "code": "SP8",
+   "side": "L",
+   "meridian": "SP",
+   "index": 8,
+   "name_pinyin": "Diji",
+   "name_zh": "地机",
+   "pos": [
+    39.84,
+    287.9,
+    -39.93
+   ],
+   "nearest_bone": "Tibia.l",
+   "bone_distance_mm": 37.4
+  },
+  {
+   "id": "SP8_R",
+   "code": "SP8",
+   "side": "R",
+   "meridian": "SP",
+   "index": 8,
+   "name_pinyin": "Diji",
+   "name_zh": "地机",
+   "pos": [
+    -39.96,
+    287.09,
+    -39.23
+   ],
+   "nearest_bone": "Tibia.r",
+   "bone_distance_mm": 37.4
+  },
+  {
+   "id": "SP9_L",
+   "code": "SP9",
+   "side": "L",
+   "meridian": "SP",
+   "index": 9,
+   "name_pinyin": "Yinlingquan",
+   "name_zh": "阴陵泉",
+   "pos": [
+    37.73,
+    353.01,
+    -51.93
+   ],
+   "nearest_bone": "Tibia.l",
+   "bone_distance_mm": 10.8
+  },
+  {
+   "id": "SP9_R",
+   "code": "SP9",
+   "side": "R",
+   "meridian": "SP",
+   "index": 9,
+   "name_pinyin": "Yinlingquan",
+   "name_zh": "阴陵泉",
+   "pos": [
+    -37.73,
+    353.28,
+    -52.07
+   ],
+   "nearest_bone": "Tibia.r",
+   "bone_distance_mm": 10.8
+  },
+  {
+   "id": "SP10_L",
+   "code": "SP10",
+   "side": "L",
+   "meridian": "SP",
+   "index": 10,
+   "name_pinyin": "Xuehai",
+   "name_zh": "血海",
+   "pos": [
+    40.59,
+    465.23,
+    20.06
+   ],
+   "nearest_bone": "Femur.l",
+   "bone_distance_mm": 45.4
+  },
+  {
+   "id": "SP10_R",
+   "code": "SP10",
+   "side": "R",
+   "meridian": "SP",
+   "index": 10,
+   "name_pinyin": "Xuehai",
+   "name_zh": "血海",
+   "pos": [
+    -40.48,
+    465.13,
+    19.86
+   ],
+   "nearest_bone": "Femur.r",
+   "bone_distance_mm": 45.4
+  },
+  {
+   "id": "SP11_L",
+   "code": "SP11",
+   "side": "L",
+   "meridian": "SP",
+   "index": 11,
+   "name_pinyin": "Jimen",
+   "name_zh": "箕门",
+   "pos": [
+    54.85,
+    626.63,
+    83.95
+   ],
+   "nearest_bone": "Femur.l",
+   "bone_distance_mm": 52.6
+  },
+  {
+   "id": "SP11_R",
+   "code": "SP11",
+   "side": "R",
+   "meridian": "SP",
+   "index": 11,
+   "name_pinyin": "Jimen",
+   "name_zh": "箕门",
+   "pos": [
+    -54.84,
+    626.58,
+    83.94
+   ],
+   "nearest_bone": "Femur.r",
+   "bone_distance_mm": 52.6
+  },
+  {
+   "id": "SP12_L",
+   "code": "SP12",
+   "side": "L",
+   "meridian": "SP",
+   "index": 12,
+   "name_pinyin": "Chongmen",
+   "name_zh": "冲门",
+   "pos": [
+    63.31,
+    807.49,
+    93.83
+   ],
+   "nearest_bone": "Hip bone.l",
+   "bone_distance_mm": 46.9
+  },
+  {
+   "id": "SP12_R",
+   "code": "SP12",
+   "side": "R",
+   "meridian": "SP",
+   "index": 12,
+   "name_pinyin": "Chongmen",
+   "name_zh": "冲门",
+   "pos": [
+    -63.06,
+    807.49,
+    93.79
+   ],
+   "nearest_bone": "Hip bone.r",
+   "bone_distance_mm": 46.9
+  },
+  {
+   "id": "SP13_L",
+   "code": "SP13",
+   "side": "L",
+   "meridian": "SP",
+   "index": 13,
+   "name_pinyin": "Fushe",
+   "name_zh": "府舍",
+   "pos": [
+    73.37,
+    833.31,
+    93.29
+   ],
+   "nearest_bone": "Hip bone.l",
+   "bone_distance_mm": 54.4
+  },
+  {
+   "id": "SP13_R",
+   "code": "SP13",
+   "side": "R",
+   "meridian": "SP",
+   "index": 13,
+   "name_pinyin": "Fushe",
+   "name_zh": "府舍",
+   "pos": [
+    -74.48,
+    838.39,
+    94.16
+   ],
+   "nearest_bone": "Hip bone.r",
+   "bone_distance_mm": 54.4
+  },
+  {
+   "id": "SP14_L",
+   "code": "SP14",
+   "side": "L",
+   "meridian": "SP",
+   "index": 14,
+   "name_pinyin": "Fujie",
+   "name_zh": "腹结",
+   "pos": [
+    90.48,
+    925.79,
+    101.72
+   ],
+   "nearest_bone": "Hip bone.l",
+   "bone_distance_mm": 49.1
+  },
+  {
+   "id": "SP14_R",
+   "code": "SP14",
+   "side": "R",
+   "meridian": "SP",
+   "index": 14,
+   "name_pinyin": "Fujie",
+   "name_zh": "腹结",
+   "pos": [
+    -90.67,
+    926.84,
+    100.82
+   ],
+   "nearest_bone": "Hip bone.r",
+   "bone_distance_mm": 49.1
+  },
+  {
+   "id": "SP15_L",
+   "code": "SP15",
+   "side": "L",
+   "meridian": "SP",
+   "index": 15,
+   "name_pinyin": "Daheng",
+   "name_zh": "大横",
+   "pos": [
+    91.84,
+    952.71,
+    97.59
+   ],
+   "nearest_bone": "Hip bone.l",
+   "bone_distance_mm": 71.8
+  },
+  {
+   "id": "SP15_R",
+   "code": "SP15",
+   "side": "R",
+   "meridian": "SP",
+   "index": 15,
+   "name_pinyin": "Daheng",
+   "name_zh": "大横",
+   "pos": [
+    -91.32,
+    953.91,
+    97.76
+   ],
+   "nearest_bone": "Hip bone.r",
+   "bone_distance_mm": 71.8
+  },
+  {
+   "id": "SP16_L",
+   "code": "SP16",
+   "side": "L",
+   "meridian": "SP",
+   "index": 16,
+   "name_pinyin": "Fuai",
+   "name_zh": "腹哀",
+   "pos": [
+    89.78,
+    1026.02,
+    94.82
+   ],
+   "nearest_bone": "Eighth rib.l",
+   "bone_distance_mm": 57.1
+  },
+  {
+   "id": "SP16_R",
+   "code": "SP16",
+   "side": "R",
+   "meridian": "SP",
+   "index": 16,
+   "name_pinyin": "Fuai",
+   "name_zh": "腹哀",
+   "pos": [
+    -89.85,
+    1026.09,
+    94.75
+   ],
+   "nearest_bone": "Eighth rib.r",
+   "bone_distance_mm": 57.1
+  },
+  {
+   "id": "SP17_L",
+   "code": "SP17",
+   "side": "L",
+   "meridian": "SP",
+   "index": 17,
+   "name_pinyin": "Shidou",
+   "name_zh": "食窦",
+   "pos": [
+    118.49,
+    1143.92,
+    77.39
+   ],
+   "nearest_bone": "Sixth rib.l",
+   "bone_distance_mm": 20.8
+  },
+  {
+   "id": "SP17_R",
+   "code": "SP17",
+   "side": "R",
+   "meridian": "SP",
+   "index": 17,
+   "name_pinyin": "Shidou",
+   "name_zh": "食窦",
+   "pos": [
+    -118.65,
+    1144.58,
+    76.58
+   ],
+   "nearest_bone": "Sixth rib.r",
+   "bone_distance_mm": 20.8
+  },
+  {
+   "id": "SP18_L",
+   "code": "SP18",
+   "side": "L",
+   "meridian": "SP",
+   "index": 18,
+   "name_pinyin": "Tianxi",
+   "name_zh": "天溪",
+   "pos": [
+    121.47,
+    1185.17,
+    89.02
+   ],
+   "nearest_bone": "Fifth rib.l",
+   "bone_distance_mm": 39.6
+  },
+  {
+   "id": "SP18_R",
+   "code": "SP18",
+   "side": "R",
+   "meridian": "SP",
+   "index": 18,
+   "name_pinyin": "Tianxi",
+   "name_zh": "天溪",
+   "pos": [
+    -121.5,
+    1184.91,
+    89.55
+   ],
+   "nearest_bone": "Fifth rib.r",
+   "bone_distance_mm": 39.6
+  },
+  {
+   "id": "SP19_L",
+   "code": "SP19",
+   "side": "L",
+   "meridian": "SP",
+   "index": 19,
+   "name_pinyin": "Xiongxiang",
+   "name_zh": "胸乡",
+   "pos": [
+    116.17,
+    1213.11,
+    92.58
+   ],
+   "nearest_bone": "Fourth rib.l",
+   "bone_distance_mm": 40.3
+  },
+  {
+   "id": "SP19_R",
+   "code": "SP19",
+   "side": "R",
+   "meridian": "SP",
+   "index": 19,
+   "name_pinyin": "Xiongxiang",
+   "name_zh": "胸乡",
+   "pos": [
+    -116.12,
+    1213.71,
+    92.36
+   ],
+   "nearest_bone": "Fourth rib.r",
+   "bone_distance_mm": 40.3
+  },
+  {
+   "id": "SP20_L",
+   "code": "SP20",
+   "side": "L",
+   "meridian": "SP",
+   "index": 20,
+   "name_pinyin": "Zhourong",
+   "name_zh": "周荣",
+   "pos": [
+    106.69,
+    1245.24,
+    85.94
+   ],
+   "nearest_bone": "Third rib.l",
+   "bone_distance_mm": 45.6
+  },
+  {
+   "id": "SP20_R",
+   "code": "SP20",
+   "side": "R",
+   "meridian": "SP",
+   "index": 20,
+   "name_pinyin": "Zhourong",
+   "name_zh": "周荣",
+   "pos": [
+    -112.76,
+    1279.35,
+    60.56
+   ],
+   "nearest_bone": "Third rib.r",
+   "bone_distance_mm": 45.6
+  },
+  {
+   "id": "SP21_L",
+   "code": "SP21",
+   "side": "L",
+   "meridian": "SP",
+   "index": 21,
+   "name_pinyin": "Dabao",
+   "name_zh": "大包",
+   "pos": [
+    131.34,
+    1155.14,
+    28.24
+   ],
+   "nearest_bone": "Seventh rib.l",
+   "bone_distance_mm": 16.2
+  },
+  {
+   "id": "SP21_R",
+   "code": "SP21",
+   "side": "R",
+   "meridian": "SP",
+   "index": 21,
+   "name_pinyin": "Dabao",
+   "name_zh": "大包",
+   "pos": [
+    -131.61,
+    1155.25,
+    26.49
+   ],
+   "nearest_bone": "Seventh rib.r",
+   "bone_distance_mm": 16.2
+  },
+  {
+   "id": "HT1_L",
+   "code": "HT1",
+   "side": "L",
+   "meridian": "HT",
+   "index": 1,
+   "name_pinyin": "Jiquan",
+   "name_zh": "极泉",
+   "pos": [
+    133.84,
+    1205.06,
+    8.08
+   ],
+   "nearest_bone": "Sixth rib.l",
+   "bone_distance_mm": 25.9
+  },
+  {
+   "id": "HT1_R",
+   "code": "HT1",
+   "side": "R",
+   "meridian": "HT",
+   "index": 1,
+   "name_pinyin": "Jiquan",
+   "name_zh": "极泉",
+   "pos": [
+    -133.59,
+    1202.35,
+    7.24
+   ],
+   "nearest_bone": "Sixth rib.r",
+   "bone_distance_mm": 25.9
+  },
+  {
+   "id": "HT2_L",
+   "code": "HT2",
+   "side": "L",
+   "meridian": "HT",
+   "index": 2,
+   "name_pinyin": "Qingling",
+   "name_zh": "青灵",
+   "pos": [
+    146.86,
+    1089.73,
+    -31.83
+   ],
+   "nearest_bone": "Humerus.l",
+   "bone_distance_mm": 34.5
+  },
+  {
+   "id": "HT2_R",
+   "code": "HT2",
+   "side": "R",
+   "meridian": "HT",
+   "index": 2,
+   "name_pinyin": "Qingling",
+   "name_zh": "青灵",
+   "pos": [
+    -146.86,
+    1089.77,
+    -31.85
+   ],
+   "nearest_bone": "Humerus.r",
+   "bone_distance_mm": 34.5
+  },
+  {
+   "id": "HT3_L",
+   "code": "HT3",
+   "side": "L",
+   "meridian": "HT",
+   "index": 3,
+   "name_pinyin": "Shaohai",
+   "name_zh": "少海",
+   "pos": [
+    162.48,
+    1035.87,
+    11.18
+   ],
+   "nearest_bone": "Humerus.l",
+   "bone_distance_mm": 16.7
+  },
+  {
+   "id": "HT3_R",
+   "code": "HT3",
+   "side": "R",
+   "meridian": "HT",
+   "index": 3,
+   "name_pinyin": "Shaohai",
+   "name_zh": "少海",
+   "pos": [
+    -162.45,
+    1035.93,
+    11.16
+   ],
+   "nearest_bone": "Humerus.r",
+   "bone_distance_mm": 16.7
+  },
+  {
+   "id": "HT4_L",
+   "code": "HT4",
+   "side": "L",
+   "meridian": "HT",
+   "index": 4,
+   "name_pinyin": "Lingdao",
+   "name_zh": "灵道",
+   "pos": [
+    207.25,
+    855.35,
+    38.02
+   ],
+   "nearest_bone": "Ulna.l",
+   "bone_distance_mm": 13.2
+  },
+  {
+   "id": "HT4_R",
+   "code": "HT4",
+   "side": "R",
+   "meridian": "HT",
+   "index": 4,
+   "name_pinyin": "Lingdao",
+   "name_zh": "灵道",
+   "pos": [
+    -207.24,
+    855.35,
+    38.0
+   ],
+   "nearest_bone": "Ulna.r",
+   "bone_distance_mm": 13.2
+  },
+  {
+   "id": "HT5_L",
+   "code": "HT5",
+   "side": "L",
+   "meridian": "HT",
+   "index": 5,
+   "name_pinyin": "Tongli",
+   "name_zh": "通里",
+   "pos": [
+    209.2,
+    846.92,
+    38.99
+   ],
+   "nearest_bone": "Ulna.l",
+   "bone_distance_mm": 10.4
+  },
+  {
+   "id": "HT5_R",
+   "code": "HT5",
+   "side": "R",
+   "meridian": "HT",
+   "index": 5,
+   "name_pinyin": "Tongli",
+   "name_zh": "通里",
+   "pos": [
+    -209.19,
+    846.92,
+    38.98
+   ],
+   "nearest_bone": "Ulna.r",
+   "bone_distance_mm": 10.4
+  },
+  {
+   "id": "HT6_L",
+   "code": "HT6",
+   "side": "L",
+   "meridian": "HT",
+   "index": 6,
+   "name_pinyin": "Yinxi",
+   "name_zh": "阴郄",
+   "pos": [
+    210.05,
+    840.07,
+    39.43
+   ],
+   "nearest_bone": "Ulna.l",
+   "bone_distance_mm": 9.1
+  },
+  {
+   "id": "HT6_R",
+   "code": "HT6",
+   "side": "R",
+   "meridian": "HT",
+   "index": 6,
+   "name_pinyin": "Yinxi",
+   "name_zh": "阴郄",
+   "pos": [
+    -210.06,
+    840.07,
+    39.44
+   ],
+   "nearest_bone": "Ulna.r",
+   "bone_distance_mm": 9.1
+  },
+  {
+   "id": "HT7_L",
+   "code": "HT7",
+   "side": "L",
+   "meridian": "HT",
+   "index": 7,
+   "name_pinyin": "Shenmen",
+   "name_zh": "神门",
+   "pos": [
+    211.32,
+    833.46,
+    41.7
+   ],
+   "nearest_bone": "Pisiform bone.l",
+   "bone_distance_mm": 7.0
+  },
+  {
+   "id": "HT7_R",
+   "code": "HT7",
+   "side": "R",
+   "meridian": "HT",
+   "index": 7,
+   "name_pinyin": "Shenmen",
+   "name_zh": "神门",
+   "pos": [
+    -211.32,
+    833.46,
+    41.69
+   ],
+   "nearest_bone": "Pisiform bone.r",
+   "bone_distance_mm": 7.0
+  },
+  {
+   "id": "HT8_L",
+   "code": "HT8",
+   "side": "L",
+   "meridian": "HT",
+   "index": 8,
+   "name_pinyin": "Shaofu",
+   "name_zh": "少府",
+   "pos": [
+    201.7,
+    788.95,
+    75.38
+   ],
+   "nearest_bone": "Fifth metacarpal bone.l",
+   "bone_distance_mm": 13.8
+  },
+  {
+   "id": "HT8_R",
+   "code": "HT8",
+   "side": "R",
+   "meridian": "HT",
+   "index": 8,
+   "name_pinyin": "Shaofu",
+   "name_zh": "少府",
+   "pos": [
+    -201.7,
+    788.94,
+    75.38
+   ],
+   "nearest_bone": "Fifth metacarpal bone.r",
+   "bone_distance_mm": 13.8
+  },
+  {
+   "id": "HT9_L",
+   "code": "HT9",
+   "side": "L",
+   "meridian": "HT",
+   "index": 9,
+   "name_pinyin": "Shaochong",
+   "name_zh": "少冲",
+   "pos": [
+    215.9,
+    742.11,
+    81.44
+   ],
+   "nearest_bone": "Distal phalanx of fifth finger of hand.l",
+   "bone_distance_mm": 3.3
+  },
+  {
+   "id": "HT9_R",
+   "code": "HT9",
+   "side": "R",
+   "meridian": "HT",
+   "index": 9,
+   "name_pinyin": "Shaochong",
+   "name_zh": "少冲",
+   "pos": [
+    -216.01,
+    742.43,
+    81.29
+   ],
+   "nearest_bone": "Distal phalanx of fifth finger of hand.r",
+   "bone_distance_mm": 3.3
+  },
+  {
+   "id": "SI1_L",
+   "code": "SI1",
+   "side": "L",
+   "meridian": "SI",
+   "index": 1,
+   "name_pinyin": "Shaoze",
+   "name_zh": "少泽",
+   "pos": [
+    177.97,
+    764.26,
+    108.71
+   ],
+   "nearest_bone": "Middle phalanx of fifth finger of hand.l",
+   "bone_distance_mm": 3.3
+  },
+  {
+   "id": "SI1_R",
+   "code": "SI1",
+   "side": "R",
+   "meridian": "SI",
+   "index": 1,
+   "name_pinyin": "Shaoze",
+   "name_zh": "少泽",
+   "pos": [
+    -179.88,
+    763.8,
+    107.56
+   ],
+   "nearest_bone": "Middle phalanx of fifth finger of hand.r",
+   "bone_distance_mm": 3.3
+  },
+  {
+   "id": "SI2_L",
+   "code": "SI2",
+   "side": "L",
+   "meridian": "SI",
+   "index": 2,
+   "name_pinyin": "Qiangu",
+   "name_zh": "前谷",
+   "pos": [
+    215.82,
+    769.45,
+    60.74
+   ],
+   "nearest_bone": "Proximal phalanx of fifth finger of hand.l",
+   "bone_distance_mm": 5.7
+  },
+  {
+   "id": "SI2_R",
+   "code": "SI2",
+   "side": "R",
+   "meridian": "SI",
+   "index": 2,
+   "name_pinyin": "Qiangu",
+   "name_zh": "前谷",
+   "pos": [
+    -215.81,
+    769.45,
+    60.77
+   ],
+   "nearest_bone": "Proximal phalanx of fifth finger of hand.r",
+   "bone_distance_mm": 5.7
+  },
+  {
+   "id": "SI3_L",
+   "code": "SI3",
+   "side": "L",
+   "meridian": "SI",
+   "index": 3,
+   "name_pinyin": "Houxi",
+   "name_zh": "后溪",
+   "pos": [
+    213.97,
+    786.0,
+    50.94
+   ],
+   "nearest_bone": "Fifth metacarpal bone.l",
+   "bone_distance_mm": 8.9
+  },
+  {
+   "id": "SI3_R",
+   "code": "SI3",
+   "side": "R",
+   "meridian": "SI",
+   "index": 3,
+   "name_pinyin": "Houxi",
+   "name_zh": "后溪",
+   "pos": [
+    -213.88,
+    786.14,
+    50.98
+   ],
+   "nearest_bone": "Fifth metacarpal bone.r",
+   "bone_distance_mm": 8.9
+  },
+  {
+   "id": "SI4_L",
+   "code": "SI4",
+   "side": "L",
+   "meridian": "SI",
+   "index": 4,
+   "name_pinyin": "Wangu",
+   "name_zh": "腕骨",
+   "pos": [
+    205.68,
+    814.49,
+    52.2
+   ],
+   "nearest_bone": "Fifth metacarpal bone.l",
+   "bone_distance_mm": 15.2
+  },
+  {
+   "id": "SI4_R",
+   "code": "SI4",
+   "side": "R",
+   "meridian": "SI",
+   "index": 4,
+   "name_pinyin": "Wangu",
+   "name_zh": "腕骨",
+   "pos": [
+    -205.67,
+    814.49,
+    52.22
+   ],
+   "nearest_bone": "Fifth metacarpal bone.r",
+   "bone_distance_mm": 15.2
+  },
+  {
+   "id": "SI5_L",
+   "code": "SI5",
+   "side": "L",
+   "meridian": "SI",
+   "index": 5,
+   "name_pinyin": "Yanggu",
+   "name_zh": "阳谷",
+   "pos": [
+    211.92,
+    830.09,
+    44.13
+   ],
+   "nearest_bone": "Pisiform bone.l",
+   "bone_distance_mm": 4.0
+  },
+  {
+   "id": "SI5_R",
+   "code": "SI5",
+   "side": "R",
+   "meridian": "SI",
+   "index": 5,
+   "name_pinyin": "Yanggu",
+   "name_zh": "阳谷",
+   "pos": [
+    -211.92,
+    830.09,
+    44.12
+   ],
+   "nearest_bone": "Pisiform bone.r",
+   "bone_distance_mm": 4.0
+  },
+  {
+   "id": "SI6_L",
+   "code": "SI6",
+   "side": "L",
+   "meridian": "SI",
+   "index": 6,
+   "name_pinyin": "Yanglao",
+   "name_zh": "养老",
+   "pos": [
+    212.05,
+    844.17,
+    15.33
+   ],
+   "nearest_bone": "Ulna.l",
+   "bone_distance_mm": 7.7
+  },
+  {
+   "id": "SI6_R",
+   "code": "SI6",
+   "side": "R",
+   "meridian": "SI",
+   "index": 6,
+   "name_pinyin": "Yanglao",
+   "name_zh": "养老",
+   "pos": [
+    -212.05,
+    844.17,
+    15.33
+   ],
+   "nearest_bone": "Ulna.r",
+   "bone_distance_mm": 7.7
+  },
+  {
+   "id": "SI7_L",
+   "code": "SI7",
+   "side": "L",
+   "meridian": "SI",
+   "index": 7,
+   "name_pinyin": "Zhizheng",
+   "name_zh": "支正",
+   "pos": [
+    187.0,
+    910.51,
+    7.61
+   ],
+   "nearest_bone": "Ulna.l",
+   "bone_distance_mm": 17.5
+  },
+  {
+   "id": "SI7_R",
+   "code": "SI7",
+   "side": "R",
+   "meridian": "SI",
+   "index": 7,
+   "name_pinyin": "Zhizheng",
+   "name_zh": "支正",
+   "pos": [
+    -187.0,
+    910.53,
+    7.6
+   ],
+   "nearest_bone": "Ulna.r",
+   "bone_distance_mm": 17.5
+  },
+  {
+   "id": "SI8_L",
+   "code": "SI8",
+   "side": "L",
+   "meridian": "SI",
+   "index": 8,
+   "name_pinyin": "Xiaohai",
+   "name_zh": "小海",
+   "pos": [
+    157.93,
+    1030.3,
+    -18.62
+   ],
+   "nearest_bone": "Humerus.l",
+   "bone_distance_mm": 10.6
+  },
+  {
+   "id": "SI8_R",
+   "code": "SI8",
+   "side": "R",
+   "meridian": "SI",
+   "index": 8,
+   "name_pinyin": "Xiaohai",
+   "name_zh": "小海",
+   "pos": [
+    -157.98,
+    1030.35,
+    -18.75
+   ],
+   "nearest_bone": "Humerus.r",
+   "bone_distance_mm": 10.6
+  },
+  {
+   "id": "SI9_L",
+   "code": "SI9",
+   "side": "L",
+   "meridian": "SI",
+   "index": 9,
+   "name_pinyin": "Jianzhen",
+   "name_zh": "肩贞",
+   "pos": [
+    123.97,
+    1234.58,
+    -60.75
+   ],
+   "nearest_bone": "Scapula.l",
+   "bone_distance_mm": 49.2
+  },
+  {
+   "id": "SI9_R",
+   "code": "SI9",
+   "side": "R",
+   "meridian": "SI",
+   "index": 9,
+   "name_pinyin": "Jianzhen",
+   "name_zh": "肩贞",
+   "pos": [
+    -123.97,
+    1234.58,
+    -60.74
+   ],
+   "nearest_bone": "Scapula.r",
+   "bone_distance_mm": 49.2
+  },
+  {
+   "id": "SI10_L",
+   "code": "SI10",
+   "side": "L",
+   "meridian": "SI",
+   "index": 10,
+   "name_pinyin": "Naoshu",
+   "name_zh": "臑俞",
+   "pos": [
+    126.59,
+    1281.8,
+    -66.85
+   ],
+   "nearest_bone": "Scapula.l",
+   "bone_distance_mm": 31.6
+  },
+  {
+   "id": "SI10_R",
+   "code": "SI10",
+   "side": "R",
+   "meridian": "SI",
+   "index": 10,
+   "name_pinyin": "Naoshu",
+   "name_zh": "臑俞",
+   "pos": [
+    -126.64,
+    1281.85,
+    -66.82
+   ],
+   "nearest_bone": "Scapula.r",
+   "bone_distance_mm": 31.6
+  },
+  {
+   "id": "SI11_L",
+   "code": "SI11",
+   "side": "L",
+   "meridian": "SI",
+   "index": 11,
+   "name_pinyin": "Tianzong",
+   "name_zh": "天宗",
+   "pos": [
+    91.5,
+    1265.83,
+    -79.28
+   ],
+   "nearest_bone": "Scapula.l",
+   "bone_distance_mm": 33.0
+  },
+  {
+   "id": "SI11_R",
+   "code": "SI11",
+   "side": "R",
+   "meridian": "SI",
+   "index": 11,
+   "name_pinyin": "Tianzong",
+   "name_zh": "天宗",
+   "pos": [
+    -91.48,
+    1265.82,
+    -79.28
+   ],
+   "nearest_bone": "Scapula.r",
+   "bone_distance_mm": 33.0
+  },
+  {
+   "id": "SI12_L",
+   "code": "SI12",
+   "side": "L",
+   "meridian": "SI",
+   "index": 12,
+   "name_pinyin": "Bingfeng",
+   "name_zh": "秉风",
+   "pos": [
+    99.22,
+    1299.61,
+    -72.75
+   ],
+   "nearest_bone": "Scapula.l",
+   "bone_distance_mm": 22.8
+  },
+  {
+   "id": "SI12_R",
+   "code": "SI12",
+   "side": "R",
+   "meridian": "SI",
+   "index": 12,
+   "name_pinyin": "Bingfeng",
+   "name_zh": "秉风",
+   "pos": [
+    -99.31,
+    1299.9,
+    -72.64
+   ],
+   "nearest_bone": "Scapula.r",
+   "bone_distance_mm": 22.8
+  },
+  {
+   "id": "SI13_L",
+   "code": "SI13",
+   "side": "L",
+   "meridian": "SI",
+   "index": 13,
+   "name_pinyin": "Quyuan",
+   "name_zh": "曲垣",
+   "pos": [
+    54.76,
+    1289.55,
+    -78.88
+   ],
+   "nearest_bone": "Scapula.l",
+   "bone_distance_mm": 30.0
+  },
+  {
+   "id": "SI13_R",
+   "code": "SI13",
+   "side": "R",
+   "meridian": "SI",
+   "index": 13,
+   "name_pinyin": "Quyuan",
+   "name_zh": "曲垣",
+   "pos": [
+    -54.8,
+    1289.5,
+    -78.9
+   ],
+   "nearest_bone": "Scapula.r",
+   "bone_distance_mm": 30.0
+  },
+  {
+   "id": "SI14_L",
+   "code": "SI14",
+   "side": "L",
+   "meridian": "SI",
+   "index": 14,
+   "name_pinyin": "Jianwaishu",
+   "name_zh": "肩外俞",
+   "pos": [
+    55.93,
+    1328.88,
+    -60.4
+   ],
+   "nearest_bone": "Scapula.l",
+   "bone_distance_mm": 37.2
+  },
+  {
+   "id": "SI14_R",
+   "code": "SI14",
+   "side": "R",
+   "meridian": "SI",
+   "index": 14,
+   "name_pinyin": "Jianwaishu",
+   "name_zh": "肩外俞",
+   "pos": [
+    -54.79,
+    1328.12,
+    -60.84
+   ],
+   "nearest_bone": "Scapula.r",
+   "bone_distance_mm": 37.2
+  },
+  {
+   "id": "SI15_L",
+   "code": "SI15",
+   "side": "L",
+   "meridian": "SI",
+   "index": 15,
+   "name_pinyin": "Jianzhongshu",
+   "name_zh": "肩中俞",
+   "pos": [
+    35.87,
+    1343.48,
+    -50.26
+   ],
+   "nearest_bone": "Vertebra T2",
+   "bone_distance_mm": 38.7
+  },
+  {
+   "id": "SI15_R",
+   "code": "SI15",
+   "side": "R",
+   "meridian": "SI",
+   "index": 15,
+   "name_pinyin": "Jianzhongshu",
+   "name_zh": "肩中俞",
+   "pos": [
+    -35.68,
+    1343.05,
+    -50.47
+   ],
+   "nearest_bone": "Vertebra T2",
+   "bone_distance_mm": 38.7
+  },
+  {
+   "id": "SI16_L",
+   "code": "SI16",
+   "side": "L",
+   "meridian": "SI",
+   "index": 16,
+   "name_pinyin": "Tianchuang",
+   "name_zh": "天窗",
+   "pos": [
+    44.35,
+    1393.33,
+    13.48
+   ],
+   "nearest_bone": "Vertebra C4",
+   "bone_distance_mm": 28.4
+  },
+  {
+   "id": "SI16_R",
+   "code": "SI16",
+   "side": "R",
+   "meridian": "SI",
+   "index": 16,
+   "name_pinyin": "Tianchuang",
+   "name_zh": "天窗",
+   "pos": [
+    -44.36,
+    1393.68,
+    13.63
+   ],
+   "nearest_bone": "Vertebra C4",
+   "bone_distance_mm": 28.6
+  },
+  {
+   "id": "SI17_L",
+   "code": "SI17",
+   "side": "L",
+   "meridian": "SI",
+   "index": 17,
+   "name_pinyin": "Tianrong",
+   "name_zh": "天容",
+   "pos": [
+    45.86,
+    1413.45,
+    27.75
+   ],
+   "nearest_bone": "Mandible",
+   "bone_distance_mm": 13.9
+  },
+  {
+   "id": "SI17_R",
+   "code": "SI17",
+   "side": "R",
+   "meridian": "SI",
+   "index": 17,
+   "name_pinyin": "Tianrong",
+   "name_zh": "天容",
+   "pos": [
+    -45.79,
+    1412.83,
+    26.94
+   ],
+   "nearest_bone": "Mandible",
+   "bone_distance_mm": 13.9
+  },
+  {
+   "id": "SI18_L",
+   "code": "SI18",
+   "side": "L",
+   "meridian": "SI",
+   "index": 18,
+   "name_pinyin": "Quanliao",
+   "name_zh": "颧髎",
+   "pos": [
+    54.49,
+    1443.89,
+    79.69
+   ],
+   "nearest_bone": "Zygomatic bone.l",
+   "bone_distance_mm": 12.5
+  },
+  {
+   "id": "SI18_R",
+   "code": "SI18",
+   "side": "R",
+   "meridian": "SI",
+   "index": 18,
+   "name_pinyin": "Quanliao",
+   "name_zh": "颧髎",
+   "pos": [
+    -54.45,
+    1443.89,
+    79.83
+   ],
+   "nearest_bone": "Zygomatic bone.r",
+   "bone_distance_mm": 12.5
+  },
+  {
+   "id": "SI19_L",
+   "code": "SI19",
+   "side": "L",
+   "meridian": "SI",
+   "index": 19,
+   "name_pinyin": "Tinggong",
+   "name_zh": "听宫",
+   "pos": [
+    74.24,
+    1453.79,
+    18.45
+   ],
+   "nearest_bone": "Temporal bone.l",
+   "bone_distance_mm": 9.1
+  },
+  {
+   "id": "SI19_R",
+   "code": "SI19",
+   "side": "R",
+   "meridian": "SI",
+   "index": 19,
+   "name_pinyin": "Tinggong",
+   "name_zh": "听宫",
+   "pos": [
+    -74.06,
+    1453.75,
+    18.52
+   ],
+   "nearest_bone": "Temporal bone.r",
+   "bone_distance_mm": 9.1
+  },
+  {
+   "id": "BL1_L",
+   "code": "BL1",
+   "side": "L",
+   "meridian": "BL",
+   "index": 1,
+   "name_pinyin": "Jingming",
+   "name_zh": "睛明",
+   "pos": [
+    22.52,
+    1475.87,
+    105.41
+   ],
+   "nearest_bone": "Maxilla.l",
+   "bone_distance_mm": 2.7
+  },
+  {
+   "id": "BL1_R",
+   "code": "BL1",
+   "side": "R",
+   "meridian": "BL",
+   "index": 1,
+   "name_pinyin": "Jingming",
+   "name_zh": "睛明",
+   "pos": [
+    -22.55,
+    1475.89,
+    105.4
+   ],
+   "nearest_bone": "Maxilla.r",
+   "bone_distance_mm": 2.7
+  },
+  {
+   "id": "BL2_L",
+   "code": "BL2",
+   "side": "L",
+   "meridian": "BL",
+   "index": 2,
+   "name_pinyin": "Zanzhu",
+   "name_zh": "攒竹",
+   "pos": [
+    12.95,
+    1493.5,
+    106.93
+   ],
+   "nearest_bone": "Frontal bone",
+   "bone_distance_mm": 8.3
+  },
+  {
+   "id": "BL2_R",
+   "code": "BL2",
+   "side": "R",
+   "meridian": "BL",
+   "index": 2,
+   "name_pinyin": "Zanzhu",
+   "name_zh": "攒竹",
+   "pos": [
+    -11.79,
+    1495.91,
+    109.55
+   ],
+   "nearest_bone": "Frontal bone",
+   "bone_distance_mm": 8.3
+  },
+  {
+   "id": "BL3_L",
+   "code": "BL3",
+   "side": "L",
+   "meridian": "BL",
+   "index": 3,
+   "name_pinyin": "Meichong",
+   "name_zh": "眉冲",
+   "pos": [
+    6.72,
+    1567.28,
+    91.24
+   ],
+   "nearest_bone": "Frontal bone",
+   "bone_distance_mm": 4.2
+  },
+  {
+   "id": "BL3_R",
+   "code": "BL3",
+   "side": "R",
+   "meridian": "BL",
+   "index": 3,
+   "name_pinyin": "Meichong",
+   "name_zh": "眉冲",
+   "pos": [
+    -6.71,
+    1567.28,
+    91.24
+   ],
+   "nearest_bone": "Frontal bone",
+   "bone_distance_mm": 4.2
+  },
+  {
+   "id": "BL4_L",
+   "code": "BL4",
+   "side": "L",
+   "meridian": "BL",
+   "index": 4,
+   "name_pinyin": "Qucha",
+   "name_zh": "曲差",
+   "pos": [
+    19.57,
+    1566.44,
+    89.12
+   ],
+   "nearest_bone": "Frontal bone",
+   "bone_distance_mm": 4.4
+  },
+  {
+   "id": "BL4_R",
+   "code": "BL4",
+   "side": "R",
+   "meridian": "BL",
+   "index": 4,
+   "name_pinyin": "Qucha",
+   "name_zh": "曲差",
+   "pos": [
+    -19.57,
+    1566.44,
+    89.12
+   ],
+   "nearest_bone": "Frontal bone",
+   "bone_distance_mm": 4.4
+  },
+  {
+   "id": "BL5_L",
+   "code": "BL5",
+   "side": "L",
+   "meridian": "BL",
+   "index": 5,
+   "name_pinyin": "Wuchu",
+   "name_zh": "五处",
+   "pos": [
+    17.18,
+    1577.26,
+    77.09
+   ],
+   "nearest_bone": "Frontal bone",
+   "bone_distance_mm": 4.1
+  },
+  {
+   "id": "BL5_R",
+   "code": "BL5",
+   "side": "R",
+   "meridian": "BL",
+   "index": 5,
+   "name_pinyin": "Wuchu",
+   "name_zh": "五处",
+   "pos": [
+    -17.18,
+    1577.26,
+    77.09
+   ],
+   "nearest_bone": "Frontal bone",
+   "bone_distance_mm": 4.1
+  },
+  {
+   "id": "BL6_L",
+   "code": "BL6",
+   "side": "L",
+   "meridian": "BL",
+   "index": 6,
+   "name_pinyin": "Chengguang",
+   "name_zh": "承光",
+   "pos": [
+    19.33,
+    1590.68,
+    44.76
+   ],
+   "nearest_bone": "Parietal bone.l",
+   "bone_distance_mm": 4.6
+  },
+  {
+   "id": "BL6_R",
+   "code": "BL6",
+   "side": "R",
+   "meridian": "BL",
+   "index": 6,
+   "name_pinyin": "Chengguang",
+   "name_zh": "承光",
+   "pos": [
+    -19.36,
+    1590.67,
+    44.76
+   ],
+   "nearest_bone": "Frontal bone",
+   "bone_distance_mm": 4.7
+  },
+  {
+   "id": "BL7_L",
+   "code": "BL7",
+   "side": "L",
+   "meridian": "BL",
+   "index": 7,
+   "name_pinyin": "Tongtian",
+   "name_zh": "通天",
+   "pos": [
+    23.82,
+    1589.85,
+    12.86
+   ],
+   "nearest_bone": "Parietal bone.l",
+   "bone_distance_mm": 4.3
+  },
+  {
+   "id": "BL7_R",
+   "code": "BL7",
+   "side": "R",
+   "meridian": "BL",
+   "index": 7,
+   "name_pinyin": "Tongtian",
+   "name_zh": "通天",
+   "pos": [
+    -23.83,
+    1589.85,
+    12.87
+   ],
+   "nearest_bone": "Parietal bone.r",
+   "bone_distance_mm": 4.1
+  },
+  {
+   "id": "BL8_L",
+   "code": "BL8",
+   "side": "L",
+   "meridian": "BL",
+   "index": 8,
+   "name_pinyin": "Luoque",
+   "name_zh": "络却",
+   "pos": [
+    24.72,
+    1577.66,
+    -24.78
+   ],
+   "nearest_bone": "Parietal bone.l",
+   "bone_distance_mm": 4.7
+  },
+  {
+   "id": "BL8_R",
+   "code": "BL8",
+   "side": "R",
+   "meridian": "BL",
+   "index": 8,
+   "name_pinyin": "Luoque",
+   "name_zh": "络却",
+   "pos": [
+    -24.72,
+    1577.66,
+    -24.78
+   ],
+   "nearest_bone": "Parietal bone.r",
+   "bone_distance_mm": 4.6
+  },
+  {
+   "id": "BL9_L",
+   "code": "BL9",
+   "side": "L",
+   "meridian": "BL",
+   "index": 9,
+   "name_pinyin": "Yuzhen",
+   "name_zh": "玉枕",
+   "pos": [
+    25.19,
+    1466.36,
+    -45.41
+   ],
+   "nearest_bone": "Occipital bone",
+   "bone_distance_mm": 5.7
+  },
+  {
+   "id": "BL9_R",
+   "code": "BL9",
+   "side": "R",
+   "meridian": "BL",
+   "index": 9,
+   "name_pinyin": "Yuzhen",
+   "name_zh": "玉枕",
+   "pos": [
+    -25.19,
+    1466.36,
+    -45.41
+   ],
+   "nearest_bone": "Occipital bone",
+   "bone_distance_mm": 5.7
+  },
+  {
+   "id": "BL10_L",
+   "code": "BL10",
+   "side": "L",
+   "meridian": "BL",
+   "index": 10,
+   "name_pinyin": "Tianzhu",
+   "name_zh": "天柱",
+   "pos": [
+    17.07,
+    1425.77,
+    -25.11
+   ],
+   "nearest_bone": "Occipital bone",
+   "bone_distance_mm": 24.6
+  },
+  {
+   "id": "BL10_R",
+   "code": "BL10",
+   "side": "R",
+   "meridian": "BL",
+   "index": 10,
+   "name_pinyin": "Tianzhu",
+   "name_zh": "天柱",
+   "pos": [
+    -17.06,
+    1425.77,
+    -25.11
+   ],
+   "nearest_bone": "Occipital bone",
+   "bone_distance_mm": 24.6
+  },
+  {
+   "id": "BL11_L",
+   "code": "BL11",
+   "side": "L",
+   "meridian": "BL",
+   "index": 11,
+   "name_pinyin": "Dazhu",
+   "name_zh": "大杼",
+   "pos": [
+    27.47,
+    1326.78,
+    -58.61
+   ],
+   "nearest_bone": "Vertebra T1",
+   "bone_distance_mm": 37.0
+  },
+  {
+   "id": "BL11_R",
+   "code": "BL11",
+   "side": "R",
+   "meridian": "BL",
+   "index": 11,
+   "name_pinyin": "Dazhu",
+   "name_zh": "大杼",
+   "pos": [
+    -25.53,
+    1325.83,
+    -58.83
+   ],
+   "nearest_bone": "Vertebra T1",
+   "bone_distance_mm": 37.0
+  },
+  {
+   "id": "BL12_L",
+   "code": "BL12",
+   "side": "L",
+   "meridian": "BL",
+   "index": 12,
+   "name_pinyin": "Fengmen",
+   "name_zh": "风门",
+   "pos": [
+    22.95,
+    1301.18,
+    -68.01
+   ],
+   "nearest_bone": "Vertebra T2",
+   "bone_distance_mm": 39.5
+  },
+  {
+   "id": "BL12_R",
+   "code": "BL12",
+   "side": "R",
+   "meridian": "BL",
+   "index": 12,
+   "name_pinyin": "Fengmen",
+   "name_zh": "风门",
+   "pos": [
+    -22.6,
+    1300.88,
+    -67.93
+   ],
+   "nearest_bone": "Vertebra T2",
+   "bone_distance_mm": 39.5
+  },
+  {
+   "id": "BL13_L",
+   "code": "BL13",
+   "side": "L",
+   "meridian": "BL",
+   "index": 13,
+   "name_pinyin": "Feishu",
+   "name_zh": "肺俞",
+   "pos": [
+    21.96,
+    1276.86,
+    -71.89
+   ],
+   "nearest_bone": "Vertebra T3",
+   "bone_distance_mm": 37.0
+  },
+  {
+   "id": "BL13_R",
+   "code": "BL13",
+   "side": "R",
+   "meridian": "BL",
+   "index": 13,
+   "name_pinyin": "Feishu",
+   "name_zh": "肺俞",
+   "pos": [
+    -21.97,
+    1276.89,
+    -71.89
+   ],
+   "nearest_bone": "Vertebra T3",
+   "bone_distance_mm": 37.0
+  },
+  {
+   "id": "BL14_L",
+   "code": "BL14",
+   "side": "L",
+   "meridian": "BL",
+   "index": 14,
+   "name_pinyin": "Jueyinshu",
+   "name_zh": "厥阴俞",
+   "pos": [
+    24.02,
+    1249.91,
+    -74.54
+   ],
+   "nearest_bone": "Scapula.l",
+   "bone_distance_mm": 38.2
+  },
+  {
+   "id": "BL14_R",
+   "code": "BL14",
+   "side": "R",
+   "meridian": "BL",
+   "index": 14,
+   "name_pinyin": "Jueyinshu",
+   "name_zh": "厥阴俞",
+   "pos": [
+    -24.02,
+    1249.91,
+    -74.54
+   ],
+   "nearest_bone": "Scapula.r",
+   "bone_distance_mm": 38.2
+  },
+  {
+   "id": "BL15_L",
+   "code": "BL15",
+   "side": "L",
+   "meridian": "BL",
+   "index": 15,
+   "name_pinyin": "Xinshu",
+   "name_zh": "心俞",
+   "pos": [
+    21.81,
+    1225.91,
+    -73.22
+   ],
+   "nearest_bone": "Scapula.l",
+   "bone_distance_mm": 40.1
+  },
+  {
+   "id": "BL15_R",
+   "code": "BL15",
+   "side": "R",
+   "meridian": "BL",
+   "index": 15,
+   "name_pinyin": "Xinshu",
+   "name_zh": "心俞",
+   "pos": [
+    -21.81,
+    1225.9,
+    -73.22
+   ],
+   "nearest_bone": "Scapula.r",
+   "bone_distance_mm": 40.1
+  },
+  {
+   "id": "BL16_L",
+   "code": "BL16",
+   "side": "L",
+   "meridian": "BL",
+   "index": 16,
+   "name_pinyin": "Dushu",
+   "name_zh": "督俞",
+   "pos": [
+    20.76,
+    1193.54,
+    -68.24
+   ],
+   "nearest_bone": "Vertebra T6",
+   "bone_distance_mm": 44.5
+  },
+  {
+   "id": "BL16_R",
+   "code": "BL16",
+   "side": "R",
+   "meridian": "BL",
+   "index": 16,
+   "name_pinyin": "Dushu",
+   "name_zh": "督俞",
+   "pos": [
+    -20.78,
+    1193.54,
+    -68.24
+   ],
+   "nearest_bone": "Vertebra T6",
+   "bone_distance_mm": 44.5
+  },
+  {
+   "id": "BL17_L",
+   "code": "BL17",
+   "side": "L",
+   "meridian": "BL",
+   "index": 17,
+   "name_pinyin": "Geshu",
+   "name_zh": "膈俞",
+   "pos": [
+    21.12,
+    1157.83,
+    -58.76
+   ],
+   "nearest_bone": "Eighth rib.l",
+   "bone_distance_mm": 45.2
+  },
+  {
+   "id": "BL17_R",
+   "code": "BL17",
+   "side": "R",
+   "meridian": "BL",
+   "index": 17,
+   "name_pinyin": "Geshu",
+   "name_zh": "膈俞",
+   "pos": [
+    -21.12,
+    1157.83,
+    -58.76
+   ],
+   "nearest_bone": "Eighth rib.r",
+   "bone_distance_mm": 45.2
+  },
+  {
+   "id": "BL18_L",
+   "code": "BL18",
+   "side": "L",
+   "meridian": "BL",
+   "index": 18,
+   "name_pinyin": "Ganshu",
+   "name_zh": "肝俞",
+   "pos": [
+    14.92,
+    1097.7,
+    -39.59
+   ],
+   "nearest_bone": "Vertebra T9",
+   "bone_distance_mm": 42.2
+  },
+  {
+   "id": "BL18_R",
+   "code": "BL18",
+   "side": "R",
+   "meridian": "BL",
+   "index": 18,
+   "name_pinyin": "Ganshu",
+   "name_zh": "肝俞",
+   "pos": [
+    -14.93,
+    1097.68,
+    -39.59
+   ],
+   "nearest_bone": "Vertebra T9",
+   "bone_distance_mm": 42.2
+  },
+  {
+   "id": "BL19_L",
+   "code": "BL19",
+   "side": "L",
+   "meridian": "BL",
+   "index": 19,
+   "name_pinyin": "Danshu",
+   "name_zh": "胆俞",
+   "pos": [
+    13.72,
+    1075.13,
+    -37.18
+   ],
+   "nearest_bone": "Vertebra T10",
+   "bone_distance_mm": 38.7
+  },
+  {
+   "id": "BL19_R",
+   "code": "BL19",
+   "side": "R",
+   "meridian": "BL",
+   "index": 19,
+   "name_pinyin": "Danshu",
+   "name_zh": "胆俞",
+   "pos": [
+    -13.74,
+    1075.12,
+    -37.19
+   ],
+   "nearest_bone": "Vertebra T10",
+   "bone_distance_mm": 38.8
+  },
+  {
+   "id": "BL20_L",
+   "code": "BL20",
+   "side": "L",
+   "meridian": "BL",
+   "index": 20,
+   "name_pinyin": "Pishu",
+   "name_zh": "脾俞",
+   "pos": [
+    12.48,
+    1047.38,
+    -35.42
+   ],
+   "nearest_bone": "Eleventh rib.l",
+   "bone_distance_mm": 39.6
+  },
+  {
+   "id": "BL20_R",
+   "code": "BL20",
+   "side": "R",
+   "meridian": "BL",
+   "index": 20,
+   "name_pinyin": "Pishu",
+   "name_zh": "脾俞",
+   "pos": [
+    -12.49,
+    1047.41,
+    -35.42
+   ],
+   "nearest_bone": "Eleventh rib.r",
+   "bone_distance_mm": 39.6
+  },
+  {
+   "id": "BL21_L",
+   "code": "BL21",
+   "side": "L",
+   "meridian": "BL",
+   "index": 21,
+   "name_pinyin": "Weishu",
+   "name_zh": "胃俞",
+   "pos": [
+    12.2,
+    1012.24,
+    -35.49
+   ],
+   "nearest_bone": "Twelfth rib.l",
+   "bone_distance_mm": 37.5
+  },
+  {
+   "id": "BL21_R",
+   "code": "BL21",
+   "side": "R",
+   "meridian": "BL",
+   "index": 21,
+   "name_pinyin": "Weishu",
+   "name_zh": "胃俞",
+   "pos": [
+    -12.25,
+    1011.89,
+    -35.51
+   ],
+   "nearest_bone": "Twelfth rib.r",
+   "bone_distance_mm": 37.5
+  },
+  {
+   "id": "BL22_L",
+   "code": "BL22",
+   "side": "L",
+   "meridian": "BL",
+   "index": 22,
+   "name_pinyin": "Sanjiaoshu",
+   "name_zh": "三焦俞",
+   "pos": [
+    16.09,
+    973.81,
+    -43.34
+   ],
+   "nearest_bone": "Vertebra L1",
+   "bone_distance_mm": 41.5
+  },
+  {
+   "id": "BL22_R",
+   "code": "BL22",
+   "side": "R",
+   "meridian": "BL",
+   "index": 22,
+   "name_pinyin": "Sanjiaoshu",
+   "name_zh": "三焦俞",
+   "pos": [
+    -15.84,
+    972.72,
+    -43.6
+   ],
+   "nearest_bone": "Vertebra L1",
+   "bone_distance_mm": 41.5
+  },
+  {
+   "id": "BL23_L",
+   "code": "BL23",
+   "side": "L",
+   "meridian": "BL",
+   "index": 23,
+   "name_pinyin": "Shenshu",
+   "name_zh": "肾俞",
+   "pos": [
+    21.08,
+    950.16,
+    -51.27
+   ],
+   "nearest_bone": "Vertebra L2",
+   "bone_distance_mm": 41.9
+  },
+  {
+   "id": "BL23_R",
+   "code": "BL23",
+   "side": "R",
+   "meridian": "BL",
+   "index": 23,
+   "name_pinyin": "Shenshu",
+   "name_zh": "肾俞",
+   "pos": [
+    -17.26,
+    949.55,
+    -51.54
+   ],
+   "nearest_bone": "Vertebra L2",
+   "bone_distance_mm": 41.9
+  },
+  {
+   "id": "BL24_L",
+   "code": "BL24",
+   "side": "L",
+   "meridian": "BL",
+   "index": 24,
+   "name_pinyin": "Qihaishu",
+   "name_zh": "气海俞",
+   "pos": [
+    22.66,
+    931.32,
+    -60.01
+   ],
+   "nearest_bone": "Vertebra L3",
+   "bone_distance_mm": 43.0
+  },
+  {
+   "id": "BL24_R",
+   "code": "BL24",
+   "side": "R",
+   "meridian": "BL",
+   "index": 24,
+   "name_pinyin": "Qihaishu",
+   "name_zh": "气海俞",
+   "pos": [
+    -18.09,
+    931.09,
+    -60.9
+   ],
+   "nearest_bone": "Vertebra L3",
+   "bone_distance_mm": 43.0
+  },
+  {
+   "id": "BL25_L",
+   "code": "BL25",
+   "side": "L",
+   "meridian": "BL",
+   "index": 25,
+   "name_pinyin": "Dachangshu",
+   "name_zh": "大肠俞",
+   "pos": [
+    24.0,
+    912.1,
+    -70.18
+   ],
+   "nearest_bone": "Hip bone.l",
+   "bone_distance_mm": 31.2
+  },
+  {
+   "id": "BL25_R",
+   "code": "BL25",
+   "side": "R",
+   "meridian": "BL",
+   "index": 25,
+   "name_pinyin": "Dachangshu",
+   "name_zh": "大肠俞",
+   "pos": [
+    -19.49,
+    911.17,
+    -70.45
+   ],
+   "nearest_bone": "Hip bone.r",
+   "bone_distance_mm": 31.2
+  },
+  {
+   "id": "BL26_L",
+   "code": "BL26",
+   "side": "L",
+   "meridian": "BL",
+   "index": 26,
+   "name_pinyin": "Guanyuanshu",
+   "name_zh": "关元俞",
+   "pos": [
+    24.96,
+    897.39,
+    -79.49
+   ],
+   "nearest_bone": "Hip bone.l",
+   "bone_distance_mm": 21.0
+  },
+  {
+   "id": "BL26_R",
+   "code": "BL26",
+   "side": "R",
+   "meridian": "BL",
+   "index": 26,
+   "name_pinyin": "Guanyuanshu",
+   "name_zh": "关元俞",
+   "pos": [
+    -20.84,
+    896.2,
+    -79.55
+   ],
+   "nearest_bone": "Hip bone.r",
+   "bone_distance_mm": 21.0
+  },
+  {
+   "id": "BL27_L",
+   "code": "BL27",
+   "side": "L",
+   "meridian": "BL",
+   "index": 27,
+   "name_pinyin": "Xiaochangshu",
+   "name_zh": "小肠俞",
+   "pos": [
+    25.77,
+    885.43,
+    -89.45
+   ],
+   "nearest_bone": "Hip bone.l",
+   "bone_distance_mm": 33.6
+  },
+  {
+   "id": "BL27_R",
+   "code": "BL27",
+   "side": "R",
+   "meridian": "BL",
+   "index": 27,
+   "name_pinyin": "Xiaochangshu",
+   "name_zh": "小肠俞",
+   "pos": [
+    -22.01,
+    882.6,
+    -90.56
+   ],
+   "nearest_bone": "Hip bone.r",
+   "bone_distance_mm": 33.6
+  },
+  {
+   "id": "BL28_L",
+   "code": "BL28",
+   "side": "L",
+   "meridian": "BL",
+   "index": 28,
+   "name_pinyin": "Pangguangshu",
+   "name_zh": "膀胱俞",
+   "pos": [
+    22.89,
+    870.92,
+    -95.15
+   ],
+   "nearest_bone": "Sacrum",
+   "bone_distance_mm": 42.0
+  },
+  {
+   "id": "BL28_R",
+   "code": "BL28",
+   "side": "R",
+   "meridian": "BL",
+   "index": 28,
+   "name_pinyin": "Pangguangshu",
+   "name_zh": "膀胱俞",
+   "pos": [
+    -21.75,
+    870.53,
+    -95.39
+   ],
+   "nearest_bone": "Sacrum",
+   "bone_distance_mm": 42.0
+  },
+  {
+   "id": "BL29_L",
+   "code": "BL29",
+   "side": "L",
+   "meridian": "BL",
+   "index": 29,
+   "name_pinyin": "Zhonglushu",
+   "name_zh": "中膂俞",
+   "pos": [
+    20.4,
+    856.16,
+    -100.23
+   ],
+   "nearest_bone": "Sacrum",
+   "bone_distance_mm": 49.1
+  },
+  {
+   "id": "BL29_R",
+   "code": "BL29",
+   "side": "R",
+   "meridian": "BL",
+   "index": 29,
+   "name_pinyin": "Zhonglushu",
+   "name_zh": "中膂俞",
+   "pos": [
+    -20.28,
+    856.68,
+    -100.08
+   ],
+   "nearest_bone": "Sacrum",
+   "bone_distance_mm": 49.1
+  },
+  {
+   "id": "BL30_L",
+   "code": "BL30",
+   "side": "L",
+   "meridian": "BL",
+   "index": 30,
+   "name_pinyin": "Baihuanshu",
+   "name_zh": "白环俞",
+   "pos": [
+    17.96,
+    838.3,
+    -102.05
+   ],
+   "nearest_bone": "Sacrum",
+   "bone_distance_mm": 57.8
+  },
+  {
+   "id": "BL30_R",
+   "code": "BL30",
+   "side": "R",
+   "meridian": "BL",
+   "index": 30,
+   "name_pinyin": "Baihuanshu",
+   "name_zh": "白环俞",
+   "pos": [
+    -18.13,
+    838.3,
+    -102.13
+   ],
+   "nearest_bone": "Sacrum",
+   "bone_distance_mm": 57.8
+  },
+  {
+   "id": "BL31_L",
+   "code": "BL31",
+   "side": "L",
+   "meridian": "BL",
+   "index": 31,
+   "name_pinyin": "Shangliao",
+   "name_zh": "上髎",
+   "pos": [
+    17.79,
+    881.63,
+    -89.97
+   ],
+   "nearest_bone": "Sacrum",
+   "bone_distance_mm": 33.8
+  },
+  {
+   "id": "BL31_R",
+   "code": "BL31",
+   "side": "R",
+   "meridian": "BL",
+   "index": 31,
+   "name_pinyin": "Shangliao",
+   "name_zh": "上髎",
+   "pos": [
+    -13.86,
+    880.73,
+    -89.42
+   ],
+   "nearest_bone": "Sacrum",
+   "bone_distance_mm": 33.8
+  },
+  {
+   "id": "BL32_L",
+   "code": "BL32",
+   "side": "L",
+   "meridian": "BL",
+   "index": 32,
+   "name_pinyin": "Chiliao",
+   "name_zh": "次髎",
+   "pos": [
+    15.64,
+    869.13,
+    -91.93
+   ],
+   "nearest_bone": "Sacrum",
+   "bone_distance_mm": 32.8
+  },
+  {
+   "id": "BL32_R",
+   "code": "BL32",
+   "side": "R",
+   "meridian": "BL",
+   "index": 32,
+   "name_pinyin": "Chiliao",
+   "name_zh": "次髎",
+   "pos": [
+    -12.07,
+    869.03,
+    -92.52
+   ],
+   "nearest_bone": "Sacrum",
+   "bone_distance_mm": 32.7
+  },
+  {
+   "id": "BL33_L",
+   "code": "BL33",
+   "side": "L",
+   "meridian": "BL",
+   "index": 33,
+   "name_pinyin": "Zhongliao",
+   "name_zh": "中髎",
+   "pos": [
+    11.32,
+    854.74,
+    -95.49
+   ],
+   "nearest_bone": "Sacrum",
+   "bone_distance_mm": 38.6
+  },
+  {
+   "id": "BL33_R",
+   "code": "BL33",
+   "side": "R",
+   "meridian": "BL",
+   "index": 33,
+   "name_pinyin": "Zhongliao",
+   "name_zh": "中髎",
+   "pos": [
+    -10.96,
+    855.12,
+    -95.21
+   ],
+   "nearest_bone": "Sacrum",
+   "bone_distance_mm": 38.6
+  },
+  {
+   "id": "BL34_L",
+   "code": "BL34",
+   "side": "L",
+   "meridian": "BL",
+   "index": 34,
+   "name_pinyin": "Xialiao",
+   "name_zh": "下髎",
+   "pos": [
+    7.7,
+    839.98,
+    -95.29
+   ],
+   "nearest_bone": "Sacrum",
+   "bone_distance_mm": 49.8
+  },
+  {
+   "id": "BL34_R",
+   "code": "BL34",
+   "side": "R",
+   "meridian": "BL",
+   "index": 34,
+   "name_pinyin": "Xialiao",
+   "name_zh": "下髎",
+   "pos": [
+    -7.67,
+    840.18,
+    -95.24
+   ],
+   "nearest_bone": "Sacrum",
+   "bone_distance_mm": 49.8
+  },
+  {
+   "id": "BL35_L",
+   "code": "BL35",
+   "side": "L",
+   "meridian": "BL",
+   "index": 35,
+   "name_pinyin": "Huiyang",
+   "name_zh": "会阳",
+   "pos": [
+    4.42,
+    820.11,
+    -92.38
+   ],
+   "nearest_bone": "Coccyx",
+   "bone_distance_mm": 55.4
+  },
+  {
+   "id": "BL35_R",
+   "code": "BL35",
+   "side": "R",
+   "meridian": "BL",
+   "index": 35,
+   "name_pinyin": "Huiyang",
+   "name_zh": "会阳",
+   "pos": [
+    -4.03,
+    820.29,
+    -92.06
+   ],
+   "nearest_bone": "Coccyx",
+   "bone_distance_mm": 55.4
+  },
+  {
+   "id": "BL36_L",
+   "code": "BL36",
+   "side": "L",
+   "meridian": "BL",
+   "index": 36,
+   "name_pinyin": "Chengfu",
+   "name_zh": "承扶",
+   "pos": [
+    26.21,
+    756.87,
+    -71.89
+   ],
+   "nearest_bone": "Hip bone.l",
+   "bone_distance_mm": 78.3
+  },
+  {
+   "id": "BL36_R",
+   "code": "BL36",
+   "side": "R",
+   "meridian": "BL",
+   "index": 36,
+   "name_pinyin": "Chengfu",
+   "name_zh": "承扶",
+   "pos": [
+    -25.07,
+    759.19,
+    -73.55
+   ],
+   "nearest_bone": "Hip bone.r",
+   "bone_distance_mm": 78.3
+  },
+  {
+   "id": "BL37_L",
+   "code": "BL37",
+   "side": "L",
+   "meridian": "BL",
+   "index": 37,
+   "name_pinyin": "Yinmen",
+   "name_zh": "殷门",
+   "pos": [
+    52.8,
+    608.5,
+    -60.12
+   ],
+   "nearest_bone": "Femur.l",
+   "bone_distance_mm": 80.5
+  },
+  {
+   "id": "BL37_R",
+   "code": "BL37",
+   "side": "R",
+   "meridian": "BL",
+   "index": 37,
+   "name_pinyin": "Yinmen",
+   "name_zh": "殷门",
+   "pos": [
+    -48.91,
+    611.99,
+    -58.36
+   ],
+   "nearest_bone": "Femur.r",
+   "bone_distance_mm": 80.5
+  },
+  {
+   "id": "BL38_L",
+   "code": "BL38",
+   "side": "L",
+   "meridian": "BL",
+   "index": 38,
+   "name_pinyin": "Fuxi",
+   "name_zh": "浮郄",
+   "pos": [
+    92.56,
+    433.65,
+    -79.74
+   ],
+   "nearest_bone": "Femur.l",
+   "bone_distance_mm": 20.5
+  },
+  {
+   "id": "BL38_R",
+   "code": "BL38",
+   "side": "R",
+   "meridian": "BL",
+   "index": 38,
+   "name_pinyin": "Fuxi",
+   "name_zh": "浮郄",
+   "pos": [
+    -94.72,
+    440.68,
+    -77.03
+   ],
+   "nearest_bone": "Femur.r",
+   "bone_distance_mm": 20.5
+  },
+  {
+   "id": "BL39_L",
+   "code": "BL39",
+   "side": "L",
+   "meridian": "BL",
+   "index": 39,
+   "name_pinyin": "Weiyang",
+   "name_zh": "委阳",
+   "pos": [
+    103.67,
+    430.46,
+    -78.24
+   ],
+   "nearest_bone": "Femur.l",
+   "bone_distance_mm": 18.0
+  },
+  {
+   "id": "BL39_R",
+   "code": "BL39",
+   "side": "R",
+   "meridian": "BL",
+   "index": 39,
+   "name_pinyin": "Weiyang",
+   "name_zh": "委阳",
+   "pos": [
+    -103.39,
+    429.9,
+    -78.47
+   ],
+   "nearest_bone": "Femur.r",
+   "bone_distance_mm": 18.0
+  },
+  {
+   "id": "BL40_L",
+   "code": "BL40",
+   "side": "L",
+   "meridian": "BL",
+   "index": 40,
+   "name_pinyin": "Weizhong",
+   "name_zh": "委中",
+   "pos": [
+    68.73,
+    417.05,
+    -84.4
+   ],
+   "nearest_bone": "Femur.l",
+   "bone_distance_mm": 28.4
+  },
+  {
+   "id": "BL40_R",
+   "code": "BL40",
+   "side": "R",
+   "meridian": "BL",
+   "index": 40,
+   "name_pinyin": "Weizhong",
+   "name_zh": "委中",
+   "pos": [
+    -81.67,
+    424.39,
+    -83.32
+   ],
+   "nearest_bone": "Femur.r",
+   "bone_distance_mm": 28.4
+  },
+  {
+   "id": "BL41_L",
+   "code": "BL41",
+   "side": "L",
+   "meridian": "BL",
+   "index": 41,
+   "name_pinyin": "Fufen",
+   "name_zh": "附分",
+   "pos": [
+    47.54,
+    1305.59,
+    -72.01
+   ],
+   "nearest_bone": "Scapula.l",
+   "bone_distance_mm": 32.5
+  },
+  {
+   "id": "BL41_R",
+   "code": "BL41",
+   "side": "R",
+   "meridian": "BL",
+   "index": 41,
+   "name_pinyin": "Fufen",
+   "name_zh": "附分",
+   "pos": [
+    -47.14,
+    1305.46,
+    -72.03
+   ],
+   "nearest_bone": "Scapula.r",
+   "bone_distance_mm": 32.5
+  },
+  {
+   "id": "BL42_L",
+   "code": "BL42",
+   "side": "L",
+   "meridian": "BL",
+   "index": 42,
+   "name_pinyin": "Pohu",
+   "name_zh": "魄户",
+   "pos": [
+    49.56,
+    1278.77,
+    -80.5
+   ],
+   "nearest_bone": "Scapula.l",
+   "bone_distance_mm": 28.5
+  },
+  {
+   "id": "BL42_R",
+   "code": "BL42",
+   "side": "R",
+   "meridian": "BL",
+   "index": 42,
+   "name_pinyin": "Pohu",
+   "name_zh": "魄户",
+   "pos": [
+    -49.63,
+    1278.82,
+    -80.51
+   ],
+   "nearest_bone": "Scapula.r",
+   "bone_distance_mm": 28.5
+  },
+  {
+   "id": "BL43_L",
+   "code": "BL43",
+   "side": "L",
+   "meridian": "BL",
+   "index": 43,
+   "name_pinyin": "Gaohuang",
+   "name_zh": "膏肓",
+   "pos": [
+    48.41,
+    1251.51,
+    -81.17
+   ],
+   "nearest_bone": "Scapula.l",
+   "bone_distance_mm": 31.1
+  },
+  {
+   "id": "BL43_R",
+   "code": "BL43",
+   "side": "R",
+   "meridian": "BL",
+   "index": 43,
+   "name_pinyin": "Gaohuang",
+   "name_zh": "膏肓",
+   "pos": [
+    -48.41,
+    1251.5,
+    -81.17
+   ],
+   "nearest_bone": "Scapula.r",
+   "bone_distance_mm": 31.1
+  },
+  {
+   "id": "BL44_L",
+   "code": "BL44",
+   "side": "L",
+   "meridian": "BL",
+   "index": 44,
+   "name_pinyin": "Shentang",
+   "name_zh": "神堂",
+   "pos": [
+    47.97,
+    1226.9,
+    -80.03
+   ],
+   "nearest_bone": "Scapula.l",
+   "bone_distance_mm": 25.2
+  },
+  {
+   "id": "BL44_R",
+   "code": "BL44",
+   "side": "R",
+   "meridian": "BL",
+   "index": 44,
+   "name_pinyin": "Shentang",
+   "name_zh": "神堂",
+   "pos": [
+    -47.97,
+    1226.9,
+    -80.03
+   ],
+   "nearest_bone": "Scapula.r",
+   "bone_distance_mm": 25.2
+  },
+  {
+   "id": "BL45_L",
+   "code": "BL45",
+   "side": "L",
+   "meridian": "BL",
+   "index": 45,
+   "name_pinyin": "Yixi",
+   "name_zh": "譩譆",
+   "pos": [
+    44.87,
+    1194.5,
+    -74.24
+   ],
+   "nearest_bone": "Scapula.l",
+   "bone_distance_mm": 22.9
+  },
+  {
+   "id": "BL45_R",
+   "code": "BL45",
+   "side": "R",
+   "meridian": "BL",
+   "index": 45,
+   "name_pinyin": "Yixi",
+   "name_zh": "譩譆",
+   "pos": [
+    -44.88,
+    1194.52,
+    -74.25
+   ],
+   "nearest_bone": "Scapula.r",
+   "bone_distance_mm": 22.9
+  },
+  {
+   "id": "BL46_L",
+   "code": "BL46",
+   "side": "L",
+   "meridian": "BL",
+   "index": 46,
+   "name_pinyin": "Geguan",
+   "name_zh": "膈关",
+   "pos": [
+    44.16,
+    1159.17,
+    -63.4
+   ],
+   "nearest_bone": "Scapula.l",
+   "bone_distance_mm": 31.8
+  },
+  {
+   "id": "BL46_R",
+   "code": "BL46",
+   "side": "R",
+   "meridian": "BL",
+   "index": 46,
+   "name_pinyin": "Geguan",
+   "name_zh": "膈关",
+   "pos": [
+    -44.11,
+    1159.17,
+    -63.39
+   ],
+   "nearest_bone": "Scapula.r",
+   "bone_distance_mm": 31.8
+  },
+  {
+   "id": "BL47_L",
+   "code": "BL47",
+   "side": "L",
+   "meridian": "BL",
+   "index": 47,
+   "name_pinyin": "Hunmen",
+   "name_zh": "魂门",
+   "pos": [
+    40.28,
+    1103.3,
+    -46.24
+   ],
+   "nearest_bone": "Ninth rib.l",
+   "bone_distance_mm": 37.2
+  },
+  {
+   "id": "BL47_R",
+   "code": "BL47",
+   "side": "R",
+   "meridian": "BL",
+   "index": 47,
+   "name_pinyin": "Hunmen",
+   "name_zh": "魂门",
+   "pos": [
+    -40.31,
+    1103.32,
+    -46.25
+   ],
+   "nearest_bone": "Ninth rib.r",
+   "bone_distance_mm": 37.2
+  },
+  {
+   "id": "BL48_L",
+   "code": "BL48",
+   "side": "L",
+   "meridian": "BL",
+   "index": 48,
+   "name_pinyin": "Yanggang",
+   "name_zh": "阳纲",
+   "pos": [
+    37.41,
+    1080.26,
+    -42.61
+   ],
+   "nearest_bone": "Tenth rib.l",
+   "bone_distance_mm": 37.5
+  },
+  {
+   "id": "BL48_R",
+   "code": "BL48",
+   "side": "R",
+   "meridian": "BL",
+   "index": 48,
+   "name_pinyin": "Yanggang",
+   "name_zh": "阳纲",
+   "pos": [
+    -37.46,
+    1080.4,
+    -42.63
+   ],
+   "nearest_bone": "Tenth rib.r",
+   "bone_distance_mm": 37.5
+  },
+  {
+   "id": "BL49_L",
+   "code": "BL49",
+   "side": "L",
+   "meridian": "BL",
+   "index": 49,
+   "name_pinyin": "Yishe",
+   "name_zh": "意舍",
+   "pos": [
+    33.32,
+    1053.98,
+    -40.18
+   ],
+   "nearest_bone": "Eleventh rib.l",
+   "bone_distance_mm": 33.9
+  },
+  {
+   "id": "BL49_R",
+   "code": "BL49",
+   "side": "R",
+   "meridian": "BL",
+   "index": 49,
+   "name_pinyin": "Yishe",
+   "name_zh": "意舍",
+   "pos": [
+    -32.97,
+    1053.98,
+    -40.13
+   ],
+   "nearest_bone": "Eleventh rib.r",
+   "bone_distance_mm": 33.9
+  },
+  {
+   "id": "BL50_L",
+   "code": "BL50",
+   "side": "L",
+   "meridian": "BL",
+   "index": 50,
+   "name_pinyin": "Weicang",
+   "name_zh": "胃仓",
+   "pos": [
+    27.46,
+    1019.39,
+    -37.98
+   ],
+   "nearest_bone": "Twelfth rib.l",
+   "bone_distance_mm": 31.8
+  },
+  {
+   "id": "BL50_R",
+   "code": "BL50",
+   "side": "R",
+   "meridian": "BL",
+   "index": 50,
+   "name_pinyin": "Weicang",
+   "name_zh": "胃仓",
+   "pos": [
+    -27.43,
+    1019.67,
+    -37.99
+   ],
+   "nearest_bone": "Twelfth rib.r",
+   "bone_distance_mm": 31.8
+  },
+  {
+   "id": "BL51_L",
+   "code": "BL51",
+   "side": "L",
+   "meridian": "BL",
+   "index": 51,
+   "name_pinyin": "Huangmen",
+   "name_zh": "肓门",
+   "pos": [
+    33.07,
+    976.18,
+    -43.74
+   ],
+   "nearest_bone": "Twelfth rib.l",
+   "bone_distance_mm": 35.5
+  },
+  {
+   "id": "BL51_R",
+   "code": "BL51",
+   "side": "R",
+   "meridian": "BL",
+   "index": 51,
+   "name_pinyin": "Huangmen",
+   "name_zh": "肓门",
+   "pos": [
+    -33.36,
+    975.64,
+    -43.84
+   ],
+   "nearest_bone": "Twelfth rib.r",
+   "bone_distance_mm": 35.5
+  },
+  {
+   "id": "BL52_L",
+   "code": "BL52",
+   "side": "L",
+   "meridian": "BL",
+   "index": 52,
+   "name_pinyin": "Zhishi",
+   "name_zh": "志室",
+   "pos": [
+    39.63,
+    954.66,
+    -48.44
+   ],
+   "nearest_bone": "Twelfth rib.l",
+   "bone_distance_mm": 46.5
+  },
+  {
+   "id": "BL52_R",
+   "code": "BL52",
+   "side": "R",
+   "meridian": "BL",
+   "index": 52,
+   "name_pinyin": "Zhishi",
+   "name_zh": "志室",
+   "pos": [
+    -39.87,
+    953.38,
+    -48.74
+   ],
+   "nearest_bone": "Twelfth rib.r",
+   "bone_distance_mm": 46.5
+  },
+  {
+   "id": "BL53_L",
+   "code": "BL53",
+   "side": "L",
+   "meridian": "BL",
+   "index": 53,
+   "name_pinyin": "Baohuang",
+   "name_zh": "胞肓",
+   "pos": [
+    55.12,
+    864.89,
+    -101.14
+   ],
+   "nearest_bone": "Hip bone.l",
+   "bone_distance_mm": 62.4
+  },
+  {
+   "id": "BL53_R",
+   "code": "BL53",
+   "side": "R",
+   "meridian": "BL",
+   "index": 53,
+   "name_pinyin": "Baohuang",
+   "name_zh": "胞肓",
+   "pos": [
+    -55.37,
+    864.04,
+    -101.55
+   ],
+   "nearest_bone": "Hip bone.r",
+   "bone_distance_mm": 62.4
+  },
+  {
+   "id": "BL54_L",
+   "code": "BL54",
+   "side": "L",
+   "meridian": "BL",
+   "index": 54,
+   "name_pinyin": "Zhibian",
+   "name_zh": "秩边",
+   "pos": [
+    45.9,
+    834.72,
+    -109.9
+   ],
+   "nearest_bone": "Sacrum",
+   "bone_distance_mm": 78.1
+  },
+  {
+   "id": "BL54_R",
+   "code": "BL54",
+   "side": "R",
+   "meridian": "BL",
+   "index": 54,
+   "name_pinyin": "Zhibian",
+   "name_zh": "秩边",
+   "pos": [
+    -45.18,
+    835.18,
+    -109.93
+   ],
+   "nearest_bone": "Sacrum",
+   "bone_distance_mm": 78.1
+  },
+  {
+   "id": "BL55_L",
+   "code": "BL55",
+   "side": "L",
+   "meridian": "BL",
+   "index": 55,
+   "name_pinyin": "Heyang",
+   "name_zh": "合阳",
+   "pos": [
+    73.87,
+    380.18,
+    -96.67
+   ],
+   "nearest_bone": "Tibia.l",
+   "bone_distance_mm": 45.7
+  },
+  {
+   "id": "BL55_R",
+   "code": "BL55",
+   "side": "R",
+   "meridian": "BL",
+   "index": 55,
+   "name_pinyin": "Heyang",
+   "name_zh": "合阳",
+   "pos": [
+    -75.12,
+    373.98,
+    -98.44
+   ],
+   "nearest_bone": "Tibia.r",
+   "bone_distance_mm": 45.7
+  },
+  {
+   "id": "BL56_L",
+   "code": "BL56",
+   "side": "L",
+   "meridian": "BL",
+   "index": 56,
+   "name_pinyin": "Chengjin",
+   "name_zh": "承筋",
+   "pos": [
+    81.39,
+    309.13,
+    -104.81
+   ],
+   "nearest_bone": "Fibula.l",
+   "bone_distance_mm": 69.8
+  },
+  {
+   "id": "BL56_R",
+   "code": "BL56",
+   "side": "R",
+   "meridian": "BL",
+   "index": 56,
+   "name_pinyin": "Chengjin",
+   "name_zh": "承筋",
+   "pos": [
+    -81.49,
+    308.63,
+    -104.83
+   ],
+   "nearest_bone": "Fibula.r",
+   "bone_distance_mm": 69.8
+  },
+  {
+   "id": "BL57_L",
+   "code": "BL57",
+   "side": "L",
+   "meridian": "BL",
+   "index": 57,
+   "name_pinyin": "Chengshan",
+   "name_zh": "承山",
+   "pos": [
+    88.86,
+    246.37,
+    -98.05
+   ],
+   "nearest_bone": "Fibula.l",
+   "bone_distance_mm": 62.3
+  },
+  {
+   "id": "BL57_R",
+   "code": "BL57",
+   "side": "R",
+   "meridian": "BL",
+   "index": 57,
+   "name_pinyin": "Chengshan",
+   "name_zh": "承山",
+   "pos": [
+    -88.12,
+    245.91,
+    -97.91
+   ],
+   "nearest_bone": "Fibula.r",
+   "bone_distance_mm": 62.3
+  },
+  {
+   "id": "BL58_L",
+   "code": "BL58",
+   "side": "L",
+   "meridian": "BL",
+   "index": 58,
+   "name_pinyin": "Feiyang",
+   "name_zh": "飞扬",
+   "pos": [
+    109.35,
+    223.22,
+    -92.06
+   ],
+   "nearest_bone": "Fibula.l",
+   "bone_distance_mm": 47.8
+  },
+  {
+   "id": "BL58_R",
+   "code": "BL58",
+   "side": "R",
+   "meridian": "BL",
+   "index": 58,
+   "name_pinyin": "Feiyang",
+   "name_zh": "飞扬",
+   "pos": [
+    -108.25,
+    222.78,
+    -92.15
+   ],
+   "nearest_bone": "Fibula.r",
+   "bone_distance_mm": 47.8
+  },
+  {
+   "id": "BL59_L",
+   "code": "BL59",
+   "side": "L",
+   "meridian": "BL",
+   "index": 59,
+   "name_pinyin": "Fuyang",
+   "name_zh": "跗阳",
+   "pos": [
+    94.81,
+    140.57,
+    -70.5
+   ],
+   "nearest_bone": "Fibula.l",
+   "bone_distance_mm": 26.6
+  },
+  {
+   "id": "BL59_R",
+   "code": "BL59",
+   "side": "R",
+   "meridian": "BL",
+   "index": 59,
+   "name_pinyin": "Fuyang",
+   "name_zh": "跗阳",
+   "pos": [
+    -94.83,
+    140.25,
+    -70.41
+   ],
+   "nearest_bone": "Fibula.r",
+   "bone_distance_mm": 26.6
+  },
+  {
+   "id": "BL60_L",
+   "code": "BL60",
+   "side": "L",
+   "meridian": "BL",
+   "index": 60,
+   "name_pinyin": "Kunlun",
+   "name_zh": "昆仑",
+   "pos": [
+    92.42,
+    73.32,
+    -59.7
+   ],
+   "nearest_bone": "Calcaneus.l",
+   "bone_distance_mm": 15.5
+  },
+  {
+   "id": "BL60_R",
+   "code": "BL60",
+   "side": "R",
+   "meridian": "BL",
+   "index": 60,
+   "name_pinyin": "Kunlun",
+   "name_zh": "昆仑",
+   "pos": [
+    -92.45,
+    73.33,
+    -59.66
+   ],
+   "nearest_bone": "Calcaneus.r",
+   "bone_distance_mm": 15.5
+  },
+  {
+   "id": "BL61_L",
+   "code": "BL61",
+   "side": "L",
+   "meridian": "BL",
+   "index": 61,
+   "name_pinyin": "Pucan, Pushen",
+   "name_zh": "仆参",
+   "pos": [
+    100.09,
+    35.21,
+    -56.93
+   ],
+   "nearest_bone": "Calcaneus.l",
+   "bone_distance_mm": 11.0
+  },
+  {
+   "id": "BL61_R",
+   "code": "BL61",
+   "side": "R",
+   "meridian": "BL",
+   "index": 61,
+   "name_pinyin": "Pucan, Pushen",
+   "name_zh": "仆参",
+   "pos": [
+    -100.09,
+    35.55,
+    -56.75
+   ],
+   "nearest_bone": "Calcaneus.r",
+   "bone_distance_mm": 11.0
+  },
+  {
+   "id": "BL62_L",
+   "code": "BL62",
+   "side": "L",
+   "meridian": "BL",
+   "index": 62,
+   "name_pinyin": "Shenmai",
+   "name_zh": "申脉",
+   "pos": [
+    107.3,
+    64.28,
+    -31.65
+   ],
+   "nearest_bone": "Fibula.l",
+   "bone_distance_mm": 9.0
+  },
+  {
+   "id": "BL62_R",
+   "code": "BL62",
+   "side": "R",
+   "meridian": "BL",
+   "index": 62,
+   "name_pinyin": "Shenmai",
+   "name_zh": "申脉",
+   "pos": [
+    -107.35,
+    64.09,
+    -31.42
+   ],
+   "nearest_bone": "Fibula.r",
+   "bone_distance_mm": 9.0
+  },
+  {
+   "id": "BL63_L",
+   "code": "BL63",
+   "side": "L",
+   "meridian": "BL",
+   "index": 63,
+   "name_pinyin": "Jinmen",
+   "name_zh": "金门",
+   "pos": [
+    113.27,
+    30.24,
+    3.49
+   ],
+   "nearest_bone": "Fifth metatarsal bone.l",
+   "bone_distance_mm": 11.5
+  },
+  {
+   "id": "BL63_R",
+   "code": "BL63",
+   "side": "R",
+   "meridian": "BL",
+   "index": 63,
+   "name_pinyin": "Jinmen",
+   "name_zh": "金门",
+   "pos": [
+    -113.31,
+    30.37,
+    5.97
+   ],
+   "nearest_bone": "Fifth metatarsal bone.r",
+   "bone_distance_mm": 11.5
+  },
+  {
+   "id": "BL64_L",
+   "code": "BL64",
+   "side": "L",
+   "meridian": "BL",
+   "index": 64,
+   "name_pinyin": "Jinggu",
+   "name_zh": "京骨",
+   "pos": [
+    118.24,
+    24.34,
+    22.75
+   ],
+   "nearest_bone": "Fifth metatarsal bone.l",
+   "bone_distance_mm": 15.3
+  },
+  {
+   "id": "BL64_R",
+   "code": "BL64",
+   "side": "R",
+   "meridian": "BL",
+   "index": 64,
+   "name_pinyin": "Jinggu",
+   "name_zh": "京骨",
+   "pos": [
+    -117.5,
+    25.46,
+    24.66
+   ],
+   "nearest_bone": "Fifth metatarsal bone.r",
+   "bone_distance_mm": 15.3
+  },
+  {
+   "id": "BL65_L",
+   "code": "BL65",
+   "side": "L",
+   "meridian": "BL",
+   "index": 65,
+   "name_pinyin": "Shugu",
+   "name_zh": "束骨",
+   "pos": [
+    119.31,
+    21.77,
+    54.99
+   ],
+   "nearest_bone": "Fifth metatarsal bone.l",
+   "bone_distance_mm": 13.3
+  },
+  {
+   "id": "BL65_R",
+   "code": "BL65",
+   "side": "R",
+   "meridian": "BL",
+   "index": 65,
+   "name_pinyin": "Shugu",
+   "name_zh": "束骨",
+   "pos": [
+    -119.22,
+    21.86,
+    55.02
+   ],
+   "nearest_bone": "Fifth metatarsal bone.r",
+   "bone_distance_mm": 13.3
+  },
+  {
+   "id": "BL66_L",
+   "code": "BL66",
+   "side": "L",
+   "meridian": "BL",
+   "index": 66,
+   "name_pinyin": "Zutonggu",
+   "name_zh": "足通谷",
+   "pos": [
+    119.93,
+    18.02,
+    72.44
+   ],
+   "nearest_bone": "Proximal phalanx of fifth finger of foot.l",
+   "bone_distance_mm": 7.5
+  },
+  {
+   "id": "BL66_R",
+   "code": "BL66",
+   "side": "R",
+   "meridian": "BL",
+   "index": 66,
+   "name_pinyin": "Zutonggu",
+   "name_zh": "足通谷",
+   "pos": [
+    -119.91,
+    18.08,
+    72.38
+   ],
+   "nearest_bone": "Proximal phalanx of fifth finger of foot.r",
+   "bone_distance_mm": 7.5
+  },
+  {
+   "id": "BL67_L",
+   "code": "BL67",
+   "side": "L",
+   "meridian": "BL",
+   "index": 67,
+   "name_pinyin": "Zhiyin",
+   "name_zh": "至阴",
+   "pos": [
+    119.58,
+    17.21,
+    86.61
+   ],
+   "nearest_bone": "Distal phalanx of fifth finger of foot.l",
+   "bone_distance_mm": 2.8
+  },
+  {
+   "id": "BL67_R",
+   "code": "BL67",
+   "side": "R",
+   "meridian": "BL",
+   "index": 67,
+   "name_pinyin": "Zhiyin",
+   "name_zh": "至阴",
+   "pos": [
+    -119.58,
+    17.21,
+    86.62
+   ],
+   "nearest_bone": "Distal phalanx of fifth finger of foot.r",
+   "bone_distance_mm": 2.8
+  },
+  {
+   "id": "KI1_L",
+   "code": "KI1",
+   "side": "L",
+   "meridian": "KI",
+   "index": 1,
+   "name_pinyin": "Yongquan",
+   "name_zh": "涌泉",
+   "pos": [
+    87.87,
+    5.85,
+    65.93
+   ],
+   "nearest_bone": "Fourth metatarsal bone.l",
+   "bone_distance_mm": 27.4
+  },
+  {
+   "id": "KI1_R",
+   "code": "KI1",
+   "side": "R",
+   "meridian": "KI",
+   "index": 1,
+   "name_pinyin": "Yongquan",
+   "name_zh": "涌泉",
+   "pos": [
+    -87.6,
+    5.86,
+    65.71
+   ],
+   "nearest_bone": "Fourth metatarsal bone.r",
+   "bone_distance_mm": 27.4
+  },
+  {
+   "id": "KI2_L",
+   "code": "KI2",
+   "side": "L",
+   "meridian": "KI",
+   "index": 2,
+   "name_pinyin": "Rangu",
+   "name_zh": "然谷",
+   "pos": [
+    55.7,
+    56.47,
+    5.06
+   ],
+   "nearest_bone": "Navicular bone.l",
+   "bone_distance_mm": 16.0
+  },
+  {
+   "id": "KI2_R",
+   "code": "KI2",
+   "side": "R",
+   "meridian": "KI",
+   "index": 2,
+   "name_pinyin": "Rangu",
+   "name_zh": "然谷",
+   "pos": [
+    -55.65,
+    56.16,
+    5.2
+   ],
+   "nearest_bone": "Navicular bone.r",
+   "bone_distance_mm": 16.0
+  },
+  {
+   "id": "KI3_L",
+   "code": "KI3",
+   "side": "L",
+   "meridian": "KI",
+   "index": 3,
+   "name_pinyin": "Taixi",
+   "name_zh": "太溪",
+   "pos": [
+    67.66,
+    87.78,
+    -56.48
+   ],
+   "nearest_bone": "Tibia.l",
+   "bone_distance_mm": 21.2
+  },
+  {
+   "id": "KI3_R",
+   "code": "KI3",
+   "side": "R",
+   "meridian": "KI",
+   "index": 3,
+   "name_pinyin": "Taixi",
+   "name_zh": "太溪",
+   "pos": [
+    -67.63,
+    87.93,
+    -56.45
+   ],
+   "nearest_bone": "Tibia.r",
+   "bone_distance_mm": 21.2
+  },
+  {
+   "id": "KI4_L",
+   "code": "KI4",
+   "side": "L",
+   "meridian": "KI",
+   "index": 4,
+   "name_pinyin": "Dazhong",
+   "name_zh": "大钟",
+   "pos": [
+    69.48,
+    58.98,
+    -55.35
+   ],
+   "nearest_bone": "Calcaneus.l",
+   "bone_distance_mm": 17.6
+  },
+  {
+   "id": "KI4_R",
+   "code": "KI4",
+   "side": "R",
+   "meridian": "KI",
+   "index": 4,
+   "name_pinyin": "Dazhong",
+   "name_zh": "大钟",
+   "pos": [
+    -69.6,
+    59.16,
+    -55.46
+   ],
+   "nearest_bone": "Calcaneus.r",
+   "bone_distance_mm": 17.6
+  },
+  {
+   "id": "KI5_L",
+   "code": "KI5",
+   "side": "L",
+   "meridian": "KI",
+   "index": 5,
+   "name_pinyin": "Shuiquan",
+   "name_zh": "水泉",
+   "pos": [
+    63.87,
+    57.73,
+    -45.95
+   ],
+   "nearest_bone": "Calcaneus.l",
+   "bone_distance_mm": 14.9
+  },
+  {
+   "id": "KI5_R",
+   "code": "KI5",
+   "side": "R",
+   "meridian": "KI",
+   "index": 5,
+   "name_pinyin": "Shuiquan",
+   "name_zh": "水泉",
+   "pos": [
+    -63.86,
+    57.62,
+    -45.92
+   ],
+   "nearest_bone": "Calcaneus.r",
+   "bone_distance_mm": 14.9
+  },
+  {
+   "id": "KI6_L",
+   "code": "KI6",
+   "side": "L",
+   "meridian": "KI",
+   "index": 6,
+   "name_pinyin": "Zhaohai",
+   "name_zh": "照海",
+   "pos": [
+    56.82,
+    66.78,
+    -27.93
+   ],
+   "nearest_bone": "Talus.l",
+   "bone_distance_mm": 12.6
+  },
+  {
+   "id": "KI6_R",
+   "code": "KI6",
+   "side": "R",
+   "meridian": "KI",
+   "index": 6,
+   "name_pinyin": "Zhaohai",
+   "name_zh": "照海",
+   "pos": [
+    -56.81,
+    66.69,
+    -27.89
+   ],
+   "nearest_bone": "Talus.r",
+   "bone_distance_mm": 12.6
+  },
+  {
+   "id": "KI7_L",
+   "code": "KI7",
+   "side": "L",
+   "meridian": "KI",
+   "index": 7,
+   "name_pinyin": "Fuliu",
+   "name_zh": "复溜",
+   "pos": [
+    63.08,
+    134.51,
+    -50.43
+   ],
+   "nearest_bone": "Tibia.l",
+   "bone_distance_mm": 19.5
+  },
+  {
+   "id": "KI7_R",
+   "code": "KI7",
+   "side": "R",
+   "meridian": "KI",
+   "index": 7,
+   "name_pinyin": "Fuliu",
+   "name_zh": "复溜",
+   "pos": [
+    -63.24,
+    134.71,
+    -50.82
+   ],
+   "nearest_bone": "Tibia.r",
+   "bone_distance_mm": 19.5
+  },
+  {
+   "id": "KI8_L",
+   "code": "KI8",
+   "side": "L",
+   "meridian": "KI",
+   "index": 8,
+   "name_pinyin": "Jiaoxin",
+   "name_zh": "交信",
+   "pos": [
+    61.88,
+    131.48,
+    -40.01
+   ],
+   "nearest_bone": "Tibia.l",
+   "bone_distance_mm": 12.9
+  },
+  {
+   "id": "KI8_R",
+   "code": "KI8",
+   "side": "R",
+   "meridian": "KI",
+   "index": 8,
+   "name_pinyin": "Jiaoxin",
+   "name_zh": "交信",
+   "pos": [
+    -61.97,
+    131.67,
+    -40.75
+   ],
+   "nearest_bone": "Tibia.r",
+   "bone_distance_mm": 12.9
+  },
+  {
+   "id": "KI9_L",
+   "code": "KI9",
+   "side": "L",
+   "meridian": "KI",
+   "index": 9,
+   "name_pinyin": "Zhubin",
+   "name_zh": "筑宾",
+   "pos": [
+    57.98,
+    192.53,
+    -56.2
+   ],
+   "nearest_bone": "Tibia.l",
+   "bone_distance_mm": 34.1
+  },
+  {
+   "id": "KI9_R",
+   "code": "KI9",
+   "side": "R",
+   "meridian": "KI",
+   "index": 9,
+   "name_pinyin": "Zhubin",
+   "name_zh": "筑宾",
+   "pos": [
+    -57.44,
+    192.62,
+    -54.24
+   ],
+   "nearest_bone": "Tibia.r",
+   "bone_distance_mm": 34.1
+  },
+  {
+   "id": "KI10_L",
+   "code": "KI10",
+   "side": "L",
+   "meridian": "KI",
+   "index": 10,
+   "name_pinyin": "Yingu",
+   "name_zh": "阴谷",
+   "pos": [
+    50.15,
+    391.82,
+    -78.01
+   ],
+   "nearest_bone": "Femur.l",
+   "bone_distance_mm": 16.7
+  },
+  {
+   "id": "KI10_R",
+   "code": "KI10",
+   "side": "R",
+   "meridian": "KI",
+   "index": 10,
+   "name_pinyin": "Yingu",
+   "name_zh": "阴谷",
+   "pos": [
+    -50.93,
+    391.28,
+    -78.91
+   ],
+   "nearest_bone": "Femur.r",
+   "bone_distance_mm": 16.7
+  },
+  {
+   "id": "KI11_L",
+   "code": "KI11",
+   "side": "L",
+   "meridian": "KI",
+   "index": 11,
+   "name_pinyin": "Henggu",
+   "name_zh": "横骨",
+   "pos": [
+    9.98,
+    804.25,
+    93.69
+   ],
+   "nearest_bone": "Hip bone.l",
+   "bone_distance_mm": 20.0
+  },
+  {
+   "id": "KI11_R",
+   "code": "KI11",
+   "side": "R",
+   "meridian": "KI",
+   "index": 11,
+   "name_pinyin": "Henggu",
+   "name_zh": "横骨",
+   "pos": [
+    -9.65,
+    804.24,
+    93.71
+   ],
+   "nearest_bone": "Hip bone.r",
+   "bone_distance_mm": 20.0
+  },
+  {
+   "id": "KI12_L",
+   "code": "KI12",
+   "side": "L",
+   "meridian": "KI",
+   "index": 12,
+   "name_pinyin": "Dahe",
+   "name_zh": "大赫",
+   "pos": [
+    9.02,
+    834.81,
+    102.46
+   ],
+   "nearest_bone": "Hip bone.l",
+   "bone_distance_mm": 47.2
+  },
+  {
+   "id": "KI12_R",
+   "code": "KI12",
+   "side": "R",
+   "meridian": "KI",
+   "index": 12,
+   "name_pinyin": "Dahe",
+   "name_zh": "大赫",
+   "pos": [
+    -13.56,
+    834.84,
+    103.02
+   ],
+   "nearest_bone": "Hip bone.r",
+   "bone_distance_mm": 47.2
+  },
+  {
+   "id": "KI13_L",
+   "code": "KI13",
+   "side": "L",
+   "meridian": "KI",
+   "index": 13,
+   "name_pinyin": "Qixue",
+   "name_zh": "气穴",
+   "pos": [
+    6.61,
+    869.56,
+    108.57
+   ],
+   "nearest_bone": "Hip bone.l",
+   "bone_distance_mm": 81.6
+  },
+  {
+   "id": "KI13_R",
+   "code": "KI13",
+   "side": "R",
+   "meridian": "KI",
+   "index": 13,
+   "name_pinyin": "Qixue",
+   "name_zh": "气穴",
+   "pos": [
+    -15.05,
+    869.5,
+    109.29
+   ],
+   "nearest_bone": "Hip bone.r",
+   "bone_distance_mm": 81.6
+  },
+  {
+   "id": "KI14_L",
+   "code": "KI14",
+   "side": "L",
+   "meridian": "KI",
+   "index": 14,
+   "name_pinyin": "Siman",
+   "name_zh": "四满",
+   "pos": [
+    7.89,
+    899.54,
+    118.43
+   ],
+   "nearest_bone": "Vertebra L5",
+   "bone_distance_mm": 110.3
+  },
+  {
+   "id": "KI14_R",
+   "code": "KI14",
+   "side": "R",
+   "meridian": "KI",
+   "index": 14,
+   "name_pinyin": "Siman",
+   "name_zh": "四满",
+   "pos": [
+    -13.43,
+    899.59,
+    118.49
+   ],
+   "nearest_bone": "Vertebra L5",
+   "bone_distance_mm": 110.3
+  },
+  {
+   "id": "KI15_L",
+   "code": "KI15",
+   "side": "L",
+   "meridian": "KI",
+   "index": 15,
+   "name_pinyin": "Zhongzhu",
+   "name_zh": "中注",
+   "pos": [
+    9.06,
+    923.05,
+    122.25
+   ],
+   "nearest_bone": "Vertebra L4",
+   "bone_distance_mm": 109.2
+  },
+  {
+   "id": "KI15_R",
+   "code": "KI15",
+   "side": "R",
+   "meridian": "KI",
+   "index": 15,
+   "name_pinyin": "Zhongzhu",
+   "name_zh": "中注",
+   "pos": [
+    -12.22,
+    924.58,
+    122.33
+   ],
+   "nearest_bone": "Vertebra L4",
+   "bone_distance_mm": 109.2
+  },
+  {
+   "id": "KI16_L",
+   "code": "KI16",
+   "side": "L",
+   "meridian": "KI",
+   "index": 16,
+   "name_pinyin": "Huangshu",
+   "name_zh": "肓俞",
+   "pos": [
+    10.21,
+    960.56,
+    120.19
+   ],
+   "nearest_bone": "Vertebra L3",
+   "bone_distance_mm": 100.3
+  },
+  {
+   "id": "KI16_R",
+   "code": "KI16",
+   "side": "R",
+   "meridian": "KI",
+   "index": 16,
+   "name_pinyin": "Huangshu",
+   "name_zh": "肓俞",
+   "pos": [
+    -10.02,
+    960.86,
+    120.07
+   ],
+   "nearest_bone": "Vertebra L3",
+   "bone_distance_mm": 100.3
+  },
+  {
+   "id": "KI17_L",
+   "code": "KI17",
+   "side": "L",
+   "meridian": "KI",
+   "index": 17,
+   "name_pinyin": "Shangqu",
+   "name_zh": "商曲",
+   "pos": [
+    8.4,
+    1006.95,
+    121.07
+   ],
+   "nearest_bone": "Vertebra L3",
+   "bone_distance_mm": 105.2
+  },
+  {
+   "id": "KI17_R",
+   "code": "KI17",
+   "side": "R",
+   "meridian": "KI",
+   "index": 17,
+   "name_pinyin": "Shangqu",
+   "name_zh": "商曲",
+   "pos": [
+    -8.6,
+    1006.81,
+    121.04
+   ],
+   "nearest_bone": "Vertebra L3",
+   "bone_distance_mm": 105.2
+  },
+  {
+   "id": "KI18_L",
+   "code": "KI18",
+   "side": "L",
+   "meridian": "KI",
+   "index": 18,
+   "name_pinyin": "Shiguan",
+   "name_zh": "石关",
+   "pos": [
+    7.76,
+    1029.28,
+    123.5
+   ],
+   "nearest_bone": "Vertebra L2",
+   "bone_distance_mm": 111.1
+  },
+  {
+   "id": "KI18_R",
+   "code": "KI18",
+   "side": "R",
+   "meridian": "KI",
+   "index": 18,
+   "name_pinyin": "Shiguan",
+   "name_zh": "石关",
+   "pos": [
+    -7.78,
+    1029.13,
+    123.49
+   ],
+   "nearest_bone": "Vertebra L2",
+   "bone_distance_mm": 111.1
+  },
+  {
+   "id": "KI19_L",
+   "code": "KI19",
+   "side": "L",
+   "meridian": "KI",
+   "index": 19,
+   "name_pinyin": "Yindu",
+   "name_zh": "阴都",
+   "pos": [
+    7.27,
+    1057.13,
+    124.36
+   ],
+   "nearest_bone": "Xiphoid process",
+   "bone_distance_mm": 94.4
+  },
+  {
+   "id": "KI19_R",
+   "code": "KI19",
+   "side": "R",
+   "meridian": "KI",
+   "index": 19,
+   "name_pinyin": "Yindu",
+   "name_zh": "阴都",
+   "pos": [
+    -7.24,
+    1056.9,
+    124.35
+   ],
+   "nearest_bone": "Xiphoid process",
+   "bone_distance_mm": 94.4
+  },
+  {
+   "id": "KI20_L",
+   "code": "KI20",
+   "side": "L",
+   "meridian": "KI",
+   "index": 20,
+   "name_pinyin": "Futonggu",
+   "name_zh": "腹通谷",
+   "pos": [
+    7.37,
+    1083.02,
+    124.73
+   ],
+   "nearest_bone": "Xiphoid process",
+   "bone_distance_mm": 70.0
+  },
+  {
+   "id": "KI20_R",
+   "code": "KI20",
+   "side": "R",
+   "meridian": "KI",
+   "index": 20,
+   "name_pinyin": "Futonggu",
+   "name_zh": "腹通谷",
+   "pos": [
+    -7.29,
+    1082.97,
+    124.72
+   ],
+   "nearest_bone": "Xiphoid process",
+   "bone_distance_mm": 70.0
+  },
+  {
+   "id": "KI21_L",
+   "code": "KI21",
+   "side": "L",
+   "meridian": "KI",
+   "index": 21,
+   "name_pinyin": "Youmen",
+   "name_zh": "幽门",
+   "pos": [
+    9.25,
+    1110.6,
+    124.46
+   ],
+   "nearest_bone": "Xiphoid process",
+   "bone_distance_mm": 42.4
+  },
+  {
+   "id": "KI21_R",
+   "code": "KI21",
+   "side": "R",
+   "meridian": "KI",
+   "index": 21,
+   "name_pinyin": "Youmen",
+   "name_zh": "幽门",
+   "pos": [
+    -9.28,
+    1110.53,
+    124.47
+   ],
+   "nearest_bone": "Xiphoid process",
+   "bone_distance_mm": 42.4
+  },
+  {
+   "id": "KI22_L",
+   "code": "KI22",
+   "side": "L",
+   "meridian": "KI",
+   "index": 22,
+   "name_pinyin": "Bulang",
+   "name_zh": "步廊",
+   "pos": [
+    58.79,
+    1145.63,
+    130.82
+   ],
+   "nearest_bone": "Body of sternum",
+   "bone_distance_mm": 39.3
+  },
+  {
+   "id": "KI22_R",
+   "code": "KI22",
+   "side": "R",
+   "meridian": "KI",
+   "index": 22,
+   "name_pinyin": "Bulang",
+   "name_zh": "步廊",
+   "pos": [
+    -59.45,
+    1148.01,
+    132.23
+   ],
+   "nearest_bone": "Body of sternum",
+   "bone_distance_mm": 39.3
+  },
+  {
+   "id": "KI23_L",
+   "code": "KI23",
+   "side": "L",
+   "meridian": "KI",
+   "index": 23,
+   "name_pinyin": "Shengfeng",
+   "name_zh": "神封",
+   "pos": [
+    54.13,
+    1191.26,
+    124.56
+   ],
+   "nearest_bone": "Body of sternum",
+   "bone_distance_mm": 38.1
+  },
+  {
+   "id": "KI23_R",
+   "code": "KI23",
+   "side": "R",
+   "meridian": "KI",
+   "index": 23,
+   "name_pinyin": "Shengfeng",
+   "name_zh": "神封",
+   "pos": [
+    -54.17,
+    1194.02,
+    122.65
+   ],
+   "nearest_bone": "Body of sternum",
+   "bone_distance_mm": 38.1
+  },
+  {
+   "id": "KI24_L",
+   "code": "KI24",
+   "side": "L",
+   "meridian": "KI",
+   "index": 24,
+   "name_pinyin": "Lingxu",
+   "name_zh": "灵墟",
+   "pos": [
+    45.63,
+    1225.63,
+    104.08
+   ],
+   "nearest_bone": "Fourth rib.l",
+   "bone_distance_mm": 37.1
+  },
+  {
+   "id": "KI24_R",
+   "code": "KI24",
+   "side": "R",
+   "meridian": "KI",
+   "index": 24,
+   "name_pinyin": "Lingxu",
+   "name_zh": "灵墟",
+   "pos": [
+    -44.89,
+    1226.67,
+    103.4
+   ],
+   "nearest_bone": "Fourth rib.r",
+   "bone_distance_mm": 37.1
+  },
+  {
+   "id": "KI25_L",
+   "code": "KI25",
+   "side": "L",
+   "meridian": "KI",
+   "index": 25,
+   "name_pinyin": "Shencang",
+   "name_zh": "神藏",
+   "pos": [
+    46.44,
+    1253.38,
+    90.85
+   ],
+   "nearest_bone": "Third rib.l",
+   "bone_distance_mm": 33.4
+  },
+  {
+   "id": "KI25_R",
+   "code": "KI25",
+   "side": "R",
+   "meridian": "KI",
+   "index": 25,
+   "name_pinyin": "Shencang",
+   "name_zh": "神藏",
+   "pos": [
+    -45.89,
+    1253.74,
+    90.64
+   ],
+   "nearest_bone": "Third rib.r",
+   "bone_distance_mm": 33.4
+  },
+  {
+   "id": "KI26_L",
+   "code": "KI26",
+   "side": "L",
+   "meridian": "KI",
+   "index": 26,
+   "name_pinyin": "Yuzhong",
+   "name_zh": "彧中",
+   "pos": [
+    40.37,
+    1272.84,
+    78.28
+   ],
+   "nearest_bone": "Second rib.l",
+   "bone_distance_mm": 26.0
+  },
+  {
+   "id": "KI26_R",
+   "code": "KI26",
+   "side": "R",
+   "meridian": "KI",
+   "index": 26,
+   "name_pinyin": "Yuzhong",
+   "name_zh": "彧中",
+   "pos": [
+    -40.12,
+    1273.02,
+    78.19
+   ],
+   "nearest_bone": "Second rib.r",
+   "bone_distance_mm": 26.0
+  },
+  {
+   "id": "KI27_L",
+   "code": "KI27",
+   "side": "L",
+   "meridian": "KI",
+   "index": 27,
+   "name_pinyin": "Shufu",
+   "name_zh": "俞府",
+   "pos": [
+    29.49,
+    1305.2,
+    57.94
+   ],
+   "nearest_bone": "Clavicle.l",
+   "bone_distance_mm": 18.6
+  },
+  {
+   "id": "KI27_R",
+   "code": "KI27",
+   "side": "R",
+   "meridian": "KI",
+   "index": 27,
+   "name_pinyin": "Shufu",
+   "name_zh": "俞府",
+   "pos": [
+    -29.46,
+    1305.22,
+    57.93
+   ],
+   "nearest_bone": "Clavicle.r",
+   "bone_distance_mm": 18.6
+  },
+  {
+   "id": "PC1_L",
+   "code": "PC1",
+   "side": "L",
+   "meridian": "PC",
+   "index": 1,
+   "name_pinyin": "Tianchi",
+   "name_zh": "天池",
+   "pos": [
+    111.66,
+    1187.5,
+    117.86
+   ],
+   "nearest_bone": "Fifth rib.l",
+   "bone_distance_mm": 41.8
+  },
+  {
+   "id": "PC1_R",
+   "code": "PC1",
+   "side": "R",
+   "meridian": "PC",
+   "index": 1,
+   "name_pinyin": "Tianchi",
+   "name_zh": "天池",
+   "pos": [
+    -112.04,
+    1188.68,
+    116.74
+   ],
+   "nearest_bone": "Fifth rib.r",
+   "bone_distance_mm": 41.8
+  },
+  {
+   "id": "PC2_L",
+   "code": "PC2",
+   "side": "L",
+   "meridian": "PC",
+   "index": 2,
+   "name_pinyin": "Tianquan",
+   "name_zh": "天泉",
+   "pos": [
+    188.38,
+    1176.27,
+    33.5
+   ],
+   "nearest_bone": "Humerus.l",
+   "bone_distance_mm": 29.8
+  },
+  {
+   "id": "PC2_R",
+   "code": "PC2",
+   "side": "R",
+   "meridian": "PC",
+   "index": 2,
+   "name_pinyin": "Tianquan",
+   "name_zh": "天泉",
+   "pos": [
+    -189.02,
+    1173.06,
+    32.64
+   ],
+   "nearest_bone": "Humerus.r",
+   "bone_distance_mm": 29.8
+  },
+  {
+   "id": "PC3_L",
+   "code": "PC3",
+   "side": "L",
+   "meridian": "PC",
+   "index": 3,
+   "name_pinyin": "Quze",
+   "name_zh": "曲泽",
+   "pos": [
+    180.35,
+    1035.2,
+    23.2
+   ],
+   "nearest_bone": "Humerus.l",
+   "bone_distance_mm": 17.4
+  },
+  {
+   "id": "PC3_R",
+   "code": "PC3",
+   "side": "R",
+   "meridian": "PC",
+   "index": 3,
+   "name_pinyin": "Quze",
+   "name_zh": "曲泽",
+   "pos": [
+    -180.35,
+    1035.18,
+    23.2
+   ],
+   "nearest_bone": "Humerus.r",
+   "bone_distance_mm": 17.4
+  },
+  {
+   "id": "PC4_L",
+   "code": "PC4",
+   "side": "L",
+   "meridian": "PC",
+   "index": 4,
+   "name_pinyin": "Ximen",
+   "name_zh": "郄门",
+   "pos": [
+    200.5,
+    923.53,
+    38.4
+   ],
+   "nearest_bone": "Ulna.l",
+   "bone_distance_mm": 31.1
+  },
+  {
+   "id": "PC4_R",
+   "code": "PC4",
+   "side": "R",
+   "meridian": "PC",
+   "index": 4,
+   "name_pinyin": "Ximen",
+   "name_zh": "郄门",
+   "pos": [
+    -200.65,
+    923.51,
+    38.44
+   ],
+   "nearest_bone": "Ulna.r",
+   "bone_distance_mm": 31.1
+  },
+  {
+   "id": "PC5_L",
+   "code": "PC5",
+   "side": "L",
+   "meridian": "PC",
+   "index": 5,
+   "name_pinyin": "Jianshi",
+   "name_zh": "间使",
+   "pos": [
+    209.67,
+    887.55,
+    45.29
+   ],
+   "nearest_bone": "Ulna.l",
+   "bone_distance_mm": 24.0
+  },
+  {
+   "id": "PC5_R",
+   "code": "PC5",
+   "side": "R",
+   "meridian": "PC",
+   "index": 5,
+   "name_pinyin": "Jianshi",
+   "name_zh": "间使",
+   "pos": [
+    -209.68,
+    887.55,
+    45.3
+   ],
+   "nearest_bone": "Ulna.r",
+   "bone_distance_mm": 24.0
+  },
+  {
+   "id": "PC6_L",
+   "code": "PC6",
+   "side": "L",
+   "meridian": "PC",
+   "index": 6,
+   "name_pinyin": "Neiguan",
+   "name_zh": "内关",
+   "pos": [
+    216.27,
+    862.4,
+    50.36
+   ],
+   "nearest_bone": "Ulna.l",
+   "bone_distance_mm": 21.5
+  },
+  {
+   "id": "PC6_R",
+   "code": "PC6",
+   "side": "R",
+   "meridian": "PC",
+   "index": 6,
+   "name_pinyin": "Neiguan",
+   "name_zh": "内关",
+   "pos": [
+    -216.25,
+    862.41,
+    50.35
+   ],
+   "nearest_bone": "Ulna.r",
+   "bone_distance_mm": 21.5
+  },
+  {
+   "id": "PC7_L",
+   "code": "PC7",
+   "side": "L",
+   "meridian": "PC",
+   "index": 7,
+   "name_pinyin": "Daling",
+   "name_zh": "大陵",
+   "pos": [
+    220.7,
+    838.92,
+    55.02
+   ],
+   "nearest_bone": "Radius.l",
+   "bone_distance_mm": 13.9
+  },
+  {
+   "id": "PC7_R",
+   "code": "PC7",
+   "side": "R",
+   "meridian": "PC",
+   "index": 7,
+   "name_pinyin": "Daling",
+   "name_zh": "大陵",
+   "pos": [
+    -220.7,
+    838.92,
+    55.02
+   ],
+   "nearest_bone": "Radius.r",
+   "bone_distance_mm": 13.9
+  },
+  {
+   "id": "PC8_L",
+   "code": "PC8",
+   "side": "L",
+   "meridian": "PC",
+   "index": 8,
+   "name_pinyin": "Laogong",
+   "name_zh": "劳宫",
+   "pos": [
+    222.32,
+    795.37,
+    86.73
+   ],
+   "nearest_bone": "Third metacarpal bone.l",
+   "bone_distance_mm": 15.6
+  },
+  {
+   "id": "PC8_R",
+   "code": "PC8",
+   "side": "R",
+   "meridian": "PC",
+   "index": 8,
+   "name_pinyin": "Laogong",
+   "name_zh": "劳宫",
+   "pos": [
+    -222.32,
+    795.37,
+    86.73
+   ],
+   "nearest_bone": "Third metacarpal bone.r",
+   "bone_distance_mm": 15.6
+  },
+  {
+   "id": "PC9_L",
+   "code": "PC9",
+   "side": "L",
+   "meridian": "PC",
+   "index": 9,
+   "name_pinyin": "Zhongchong",
+   "name_zh": "中冲",
+   "pos": [
+    215.92,
+    673.32,
+    68.71
+   ],
+   "nearest_bone": "Distal phalanx of third finger of hand.l",
+   "bone_distance_mm": 1.0
+  },
+  {
+   "id": "PC9_R",
+   "code": "PC9",
+   "side": "R",
+   "meridian": "PC",
+   "index": 9,
+   "name_pinyin": "Zhongchong",
+   "name_zh": "中冲",
+   "pos": [
+    -215.92,
+    673.32,
+    68.71
+   ],
+   "nearest_bone": "Distal phalanx of third finger of hand.r",
+   "bone_distance_mm": 1.0
+  },
+  {
+   "id": "TE1_L",
+   "code": "TE1",
+   "side": "L",
+   "meridian": "TE",
+   "index": 1,
+   "name_pinyin": "Guanchong",
+   "name_zh": "关冲",
+   "pos": [
+    210.53,
+    720.1,
+    93.81
+   ],
+   "nearest_bone": "Distal phalanx of fourth finger of hand.l",
+   "bone_distance_mm": 5.0
+  },
+  {
+   "id": "TE1_R",
+   "code": "TE1",
+   "side": "R",
+   "meridian": "TE",
+   "index": 1,
+   "name_pinyin": "Guanchong",
+   "name_zh": "关冲",
+   "pos": [
+    -210.53,
+    720.09,
+    93.81
+   ],
+   "nearest_bone": "Distal phalanx of fourth finger of hand.r",
+   "bone_distance_mm": 5.0
+  },
+  {
+   "id": "TE2_L",
+   "code": "TE2",
+   "side": "L",
+   "meridian": "TE",
+   "index": 2,
+   "name_pinyin": "Yemen",
+   "name_zh": "液门",
+   "pos": [
+    216.8,
+    759.24,
+    34.86
+   ],
+   "nearest_bone": "Proximal phalanx of fourth finger of hand.l",
+   "bone_distance_mm": 7.0
+  },
+  {
+   "id": "TE2_R",
+   "code": "TE2",
+   "side": "R",
+   "meridian": "TE",
+   "index": 2,
+   "name_pinyin": "Yemen",
+   "name_zh": "液门",
+   "pos": [
+    -216.8,
+    759.18,
+    34.78
+   ],
+   "nearest_bone": "Proximal phalanx of fourth finger of hand.r",
+   "bone_distance_mm": 7.0
+  },
+  {
+   "id": "TE3_L",
+   "code": "TE3",
+   "side": "L",
+   "meridian": "TE",
+   "index": 3,
+   "name_pinyin": "Zhongzhu",
+   "name_zh": "中渚",
+   "pos": [
+    215.94,
+    766.66,
+    19.86
+   ],
+   "nearest_bone": "Fourth metacarpal bone.l",
+   "bone_distance_mm": 7.3
+  },
+  {
+   "id": "TE3_R",
+   "code": "TE3",
+   "side": "R",
+   "meridian": "TE",
+   "index": 3,
+   "name_pinyin": "Zhongzhu",
+   "name_zh": "中渚",
+   "pos": [
+    -215.97,
+    766.52,
+    19.78
+   ],
+   "nearest_bone": "Fourth metacarpal bone.r",
+   "bone_distance_mm": 7.3
+  },
+  {
+   "id": "TE4_L",
+   "code": "TE4",
+   "side": "L",
+   "meridian": "TE",
+   "index": 4,
+   "name_pinyin": "Yangchi",
+   "name_zh": "阳池",
+   "pos": [
+    223.94,
+    831.04,
+    14.22
+   ],
+   "nearest_bone": "Lunate bone.l",
+   "bone_distance_mm": 10.3
+  },
+  {
+   "id": "TE4_R",
+   "code": "TE4",
+   "side": "R",
+   "meridian": "TE",
+   "index": 4,
+   "name_pinyin": "Yangchi",
+   "name_zh": "阳池",
+   "pos": [
+    -223.94,
+    831.04,
+    14.22
+   ],
+   "nearest_bone": "Lunate bone.r",
+   "bone_distance_mm": 10.3
+  },
+  {
+   "id": "TE5_L",
+   "code": "TE5",
+   "side": "L",
+   "meridian": "TE",
+   "index": 5,
+   "name_pinyin": "Waiguan",
+   "name_zh": "外关",
+   "pos": [
+    220.65,
+    867.07,
+    4.43
+   ],
+   "nearest_bone": "Radius.l",
+   "bone_distance_mm": 17.0
+  },
+  {
+   "id": "TE5_R",
+   "code": "TE5",
+   "side": "R",
+   "meridian": "TE",
+   "index": 5,
+   "name_pinyin": "Waiguan",
+   "name_zh": "外关",
+   "pos": [
+    -220.65,
+    867.09,
+    4.43
+   ],
+   "nearest_bone": "Radius.r",
+   "bone_distance_mm": 17.0
+  },
+  {
+   "id": "TE6_L",
+   "code": "TE6",
+   "side": "L",
+   "meridian": "TE",
+   "index": 6,
+   "name_pinyin": "Zhigou",
+   "name_zh": "支沟",
+   "pos": [
+    222.39,
+    878.93,
+    0.84
+   ],
+   "nearest_bone": "Radius.l",
+   "bone_distance_mm": 17.7
+  },
+  {
+   "id": "TE6_R",
+   "code": "TE6",
+   "side": "R",
+   "meridian": "TE",
+   "index": 6,
+   "name_pinyin": "Zhigou",
+   "name_zh": "支沟",
+   "pos": [
+    -222.39,
+    878.95,
+    0.83
+   ],
+   "nearest_bone": "Radius.r",
+   "bone_distance_mm": 17.7
+  },
+  {
+   "id": "TE7_L",
+   "code": "TE7",
+   "side": "L",
+   "meridian": "TE",
+   "index": 7,
+   "name_pinyin": "Huizong",
+   "name_zh": "会宗",
+   "pos": [
+    217.99,
+    877.98,
+    0.69
+   ],
+   "nearest_bone": "Radius.l",
+   "bone_distance_mm": 20.9
+  },
+  {
+   "id": "TE7_R",
+   "code": "TE7",
+   "side": "R",
+   "meridian": "TE",
+   "index": 7,
+   "name_pinyin": "Huizong",
+   "name_zh": "会宗",
+   "pos": [
+    -217.98,
+    878.0,
+    0.68
+   ],
+   "nearest_bone": "Radius.r",
+   "bone_distance_mm": 20.9
+  },
+  {
+   "id": "TE8_L",
+   "code": "TE8",
+   "side": "L",
+   "meridian": "TE",
+   "index": 8,
+   "name_pinyin": "Sanyangluo",
+   "name_zh": "三阳络",
+   "pos": [
+    223.61,
+    894.89,
+    -4.35
+   ],
+   "nearest_bone": "Radius.l",
+   "bone_distance_mm": 18.8
+  },
+  {
+   "id": "TE8_R",
+   "code": "TE8",
+   "side": "R",
+   "meridian": "TE",
+   "index": 8,
+   "name_pinyin": "Sanyangluo",
+   "name_zh": "三阳络",
+   "pos": [
+    -223.61,
+    894.92,
+    -4.36
+   ],
+   "nearest_bone": "Radius.r",
+   "bone_distance_mm": 18.8
+  },
+  {
+   "id": "TE9_L",
+   "code": "TE9",
+   "side": "L",
+   "meridian": "TE",
+   "index": 9,
+   "name_pinyin": "Sidu",
+   "name_zh": "四渎",
+   "pos": [
+    215.93,
+    946.72,
+    -20.88
+   ],
+   "nearest_bone": "Ulna.l",
+   "bone_distance_mm": 28.1
+  },
+  {
+   "id": "TE9_R",
+   "code": "TE9",
+   "side": "R",
+   "meridian": "TE",
+   "index": 9,
+   "name_pinyin": "Sidu",
+   "name_zh": "四渎",
+   "pos": [
+    -215.92,
+    946.7,
+    -20.88
+   ],
+   "nearest_bone": "Ulna.r",
+   "bone_distance_mm": 28.1
+  },
+  {
+   "id": "TE10_L",
+   "code": "TE10",
+   "side": "L",
+   "meridian": "TE",
+   "index": 10,
+   "name_pinyin": "Tianjing",
+   "name_zh": "天井",
+   "pos": [
+    181.51,
+    1048.88,
+    -41.39
+   ],
+   "nearest_bone": "Ulna.l",
+   "bone_distance_mm": 28.3
+  },
+  {
+   "id": "TE10_R",
+   "code": "TE10",
+   "side": "R",
+   "meridian": "TE",
+   "index": 10,
+   "name_pinyin": "Tianjing",
+   "name_zh": "天井",
+   "pos": [
+    -181.37,
+    1048.84,
+    -41.37
+   ],
+   "nearest_bone": "Ulna.r",
+   "bone_distance_mm": 28.3
+  },
+  {
+   "id": "TE11_L",
+   "code": "TE11",
+   "side": "L",
+   "meridian": "TE",
+   "index": 11,
+   "name_pinyin": "Qinglengyuan",
+   "name_zh": "清冷渊",
+   "pos": [
+    180.04,
+    1064.68,
+    -41.13
+   ],
+   "nearest_bone": "Humerus.l",
+   "bone_distance_mm": 33.6
+  },
+  {
+   "id": "TE11_R",
+   "code": "TE11",
+   "side": "R",
+   "meridian": "TE",
+   "index": 11,
+   "name_pinyin": "Qinglengyuan",
+   "name_zh": "清冷渊",
+   "pos": [
+    -179.75,
+    1065.22,
+    -41.3
+   ],
+   "nearest_bone": "Humerus.r",
+   "bone_distance_mm": 33.6
+  },
+  {
+   "id": "TE12_L",
+   "code": "TE12",
+   "side": "L",
+   "meridian": "TE",
+   "index": 12,
+   "name_pinyin": "Xiaoluo",
+   "name_zh": "消泺",
+   "pos": [
+    175.35,
+    1123.22,
+    -46.44
+   ],
+   "nearest_bone": "Humerus.l",
+   "bone_distance_mm": 45.1
+  },
+  {
+   "id": "TE12_R",
+   "code": "TE12",
+   "side": "R",
+   "meridian": "TE",
+   "index": 12,
+   "name_pinyin": "Xiaoluo",
+   "name_zh": "消泺",
+   "pos": [
+    -175.34,
+    1123.22,
+    -46.44
+   ],
+   "nearest_bone": "Humerus.r",
+   "bone_distance_mm": 45.1
+  },
+  {
+   "id": "TE13_L",
+   "code": "TE13",
+   "side": "L",
+   "meridian": "TE",
+   "index": 13,
+   "name_pinyin": "Naohui",
+   "name_zh": "臑会",
+   "pos": [
+    167.28,
+    1183.27,
+    -43.97
+   ],
+   "nearest_bone": "Humerus.l",
+   "bone_distance_mm": 59.5
+  },
+  {
+   "id": "TE13_R",
+   "code": "TE13",
+   "side": "R",
+   "meridian": "TE",
+   "index": 13,
+   "name_pinyin": "Naohui",
+   "name_zh": "臑会",
+   "pos": [
+    -167.39,
+    1183.17,
+    -43.97
+   ],
+   "nearest_bone": "Humerus.r",
+   "bone_distance_mm": 59.5
+  },
+  {
+   "id": "TE14_L",
+   "code": "TE14",
+   "side": "L",
+   "meridian": "TE",
+   "index": 14,
+   "name_pinyin": "Jianliao",
+   "name_zh": "肩髎",
+   "pos": [
+    161.26,
+    1286.82,
+    -56.29
+   ],
+   "nearest_bone": "Scapula.l",
+   "bone_distance_mm": 21.3
+  },
+  {
+   "id": "TE14_R",
+   "code": "TE14",
+   "side": "R",
+   "meridian": "TE",
+   "index": 14,
+   "name_pinyin": "Jianliao",
+   "name_zh": "肩髎",
+   "pos": [
+    -161.23,
+    1286.65,
+    -56.4
+   ],
+   "nearest_bone": "Scapula.r",
+   "bone_distance_mm": 21.3
+  },
+  {
+   "id": "TE15_L",
+   "code": "TE15",
+   "side": "L",
+   "meridian": "TE",
+   "index": 15,
+   "name_pinyin": "Tianliao",
+   "name_zh": "天髎",
+   "pos": [
+    68.57,
+    1321.43,
+    -64.7
+   ],
+   "nearest_bone": "Scapula.l",
+   "bone_distance_mm": 33.0
+  },
+  {
+   "id": "TE15_R",
+   "code": "TE15",
+   "side": "R",
+   "meridian": "TE",
+   "index": 15,
+   "name_pinyin": "Tianliao",
+   "name_zh": "天髎",
+   "pos": [
+    -68.01,
+    1321.05,
+    -64.91
+   ],
+   "nearest_bone": "Scapula.r",
+   "bone_distance_mm": 33.0
+  },
+  {
+   "id": "TE16_L",
+   "code": "TE16",
+   "side": "L",
+   "meridian": "TE",
+   "index": 16,
+   "name_pinyin": "Tianyou",
+   "name_zh": "天牖",
+   "pos": [
+    39.63,
+    1427.08,
+    -6.22
+   ],
+   "nearest_bone": "Atlas (C1)",
+   "bone_distance_mm": 18.8
+  },
+  {
+   "id": "TE16_R",
+   "code": "TE16",
+   "side": "R",
+   "meridian": "TE",
+   "index": 16,
+   "name_pinyin": "Tianyou",
+   "name_zh": "天牖",
+   "pos": [
+    -39.65,
+    1427.09,
+    -6.19
+   ],
+   "nearest_bone": "Atlas (C1)",
+   "bone_distance_mm": 18.8
+  },
+  {
+   "id": "TE17_L",
+   "code": "TE17",
+   "side": "L",
+   "meridian": "TE",
+   "index": 17,
+   "name_pinyin": "Yifeng",
+   "name_zh": "翳风",
+   "pos": [
+    50.27,
+    1442.68,
+    6.67
+   ],
+   "nearest_bone": "Temporal bone.l",
+   "bone_distance_mm": 13.5
+  },
+  {
+   "id": "TE17_R",
+   "code": "TE17",
+   "side": "R",
+   "meridian": "TE",
+   "index": 17,
+   "name_pinyin": "Yifeng",
+   "name_zh": "翳风",
+   "pos": [
+    -50.27,
+    1442.72,
+    6.63
+   ],
+   "nearest_bone": "Temporal bone.r",
+   "bone_distance_mm": 13.5
+  },
+  {
+   "id": "TE18_L",
+   "code": "TE18",
+   "side": "L",
+   "meridian": "TE",
+   "index": 18,
+   "name_pinyin": "Chimai, Qimai",
+   "name_zh": "瘈脉",
+   "pos": [
+    53.04,
+    1457.29,
+    -5.65
+   ],
+   "nearest_bone": "Temporal bone.l",
+   "bone_distance_mm": 4.1
+  },
+  {
+   "id": "TE18_R",
+   "code": "TE18",
+   "side": "R",
+   "meridian": "TE",
+   "index": 18,
+   "name_pinyin": "Chimai, Qimai",
+   "name_zh": "瘈脉",
+   "pos": [
+    -53.03,
+    1457.27,
+    -5.64
+   ],
+   "nearest_bone": "Temporal bone.r",
+   "bone_distance_mm": 4.1
+  },
+  {
+   "id": "TE19_L",
+   "code": "TE19",
+   "side": "L",
+   "meridian": "TE",
+   "index": 19,
+   "name_pinyin": "Luxi",
+   "name_zh": "颅息",
+   "pos": [
+    62.97,
+    1482.22,
+    -8.84
+   ],
+   "nearest_bone": "Temporal bone.l",
+   "bone_distance_mm": 5.4
+  },
+  {
+   "id": "TE19_R",
+   "code": "TE19",
+   "side": "R",
+   "meridian": "TE",
+   "index": 19,
+   "name_pinyin": "Luxi",
+   "name_zh": "颅息",
+   "pos": [
+    -62.96,
+    1482.17,
+    -8.85
+   ],
+   "nearest_bone": "Temporal bone.r",
+   "bone_distance_mm": 5.4
+  },
+  {
+   "id": "TE20_L",
+   "code": "TE20",
+   "side": "L",
+   "meridian": "TE",
+   "index": 20,
+   "name_pinyin": "Jiaosun",
+   "name_zh": "角孙",
+   "pos": [
+    67.22,
+    1491.94,
+    4.08
+   ],
+   "nearest_bone": "Temporal bone.l",
+   "bone_distance_mm": 8.0
+  },
+  {
+   "id": "TE20_R",
+   "code": "TE20",
+   "side": "R",
+   "meridian": "TE",
+   "index": 20,
+   "name_pinyin": "Jiaosun",
+   "name_zh": "角孙",
+   "pos": [
+    -67.22,
+    1491.94,
+    4.09
+   ],
+   "nearest_bone": "Temporal bone.r",
+   "bone_distance_mm": 8.0
+  },
+  {
+   "id": "TE21_L",
+   "code": "TE21",
+   "side": "L",
+   "meridian": "TE",
+   "index": 21,
+   "name_pinyin": "Ermen",
+   "name_zh": "耳门",
+   "pos": [
+    76.78,
+    1464.0,
+    14.16
+   ],
+   "nearest_bone": "Temporal bone.l",
+   "bone_distance_mm": 10.2
+  },
+  {
+   "id": "TE21_R",
+   "code": "TE21",
+   "side": "R",
+   "meridian": "TE",
+   "index": 21,
+   "name_pinyin": "Ermen",
+   "name_zh": "耳门",
+   "pos": [
+    -76.76,
+    1463.99,
+    14.06
+   ],
+   "nearest_bone": "Temporal bone.r",
+   "bone_distance_mm": 10.2
+  },
+  {
+   "id": "TE22_L",
+   "code": "TE22",
+   "side": "L",
+   "meridian": "TE",
+   "index": 22,
+   "name_pinyin": "Erheliao",
+   "name_zh": "耳和髎",
+   "pos": [
+    76.53,
+    1475.8,
+    12.82
+   ],
+   "nearest_bone": "Temporal bone.l",
+   "bone_distance_mm": 11.1
+  },
+  {
+   "id": "TE22_R",
+   "code": "TE22",
+   "side": "R",
+   "meridian": "TE",
+   "index": 22,
+   "name_pinyin": "Erheliao",
+   "name_zh": "耳和髎",
+   "pos": [
+    -76.53,
+    1475.81,
+    12.82
+   ],
+   "nearest_bone": "Temporal bone.r",
+   "bone_distance_mm": 11.1
+  },
+  {
+   "id": "TE23_L",
+   "code": "TE23",
+   "side": "L",
+   "meridian": "TE",
+   "index": 23,
+   "name_pinyin": "Sizhukong",
+   "name_zh": "丝竹空",
+   "pos": [
+    59.64,
+    1490.05,
+    76.33
+   ],
+   "nearest_bone": "Frontal bone",
+   "bone_distance_mm": 6.8
+  },
+  {
+   "id": "TE23_R",
+   "code": "TE23",
+   "side": "R",
+   "meridian": "TE",
+   "index": 23,
+   "name_pinyin": "Sizhukong",
+   "name_zh": "丝竹空",
+   "pos": [
+    -59.63,
+    1490.06,
+    76.35
+   ],
+   "nearest_bone": "Frontal bone",
+   "bone_distance_mm": 6.8
+  },
+  {
+   "id": "GB1_L",
+   "code": "GB1",
+   "side": "L",
+   "meridian": "GB",
+   "index": 1,
+   "name_pinyin": "Tongziliao",
+   "name_zh": "瞳子髎",
+   "pos": [
+    60.83,
+    1478.49,
+    74.48
+   ],
+   "nearest_bone": "Zygomatic bone.l",
+   "bone_distance_mm": 5.5
+  },
+  {
+   "id": "GB1_R",
+   "code": "GB1",
+   "side": "R",
+   "meridian": "GB",
+   "index": 1,
+   "name_pinyin": "Tongziliao",
+   "name_zh": "瞳子髎",
+   "pos": [
+    -60.83,
+    1478.52,
+    74.5
+   ],
+   "nearest_bone": "Zygomatic bone.r",
+   "bone_distance_mm": 5.5
+  },
+  {
+   "id": "GB2_L",
+   "code": "GB2",
+   "side": "L",
+   "meridian": "GB",
+   "index": 2,
+   "name_pinyin": "Tinghui",
+   "name_zh": "听会",
+   "pos": [
+    63.21,
+    1452.63,
+    21.44
+   ],
+   "nearest_bone": "Temporal bone.l",
+   "bone_distance_mm": 13.1
+  },
+  {
+   "id": "GB2_R",
+   "code": "GB2",
+   "side": "R",
+   "meridian": "GB",
+   "index": 2,
+   "name_pinyin": "Tinghui",
+   "name_zh": "听会",
+   "pos": [
+    -63.13,
+    1452.46,
+    21.6
+   ],
+   "nearest_bone": "Temporal bone.r",
+   "bone_distance_mm": 13.1
+  },
+  {
+   "id": "GB3_L",
+   "code": "GB3",
+   "side": "L",
+   "meridian": "GB",
+   "index": 3,
+   "name_pinyin": "Shangguan",
+   "name_zh": "上关",
+   "pos": [
+    64.64,
+    1468.49,
+    25.33
+   ],
+   "nearest_bone": "Temporal bone.l",
+   "bone_distance_mm": 12.2
+  },
+  {
+   "id": "GB3_R",
+   "code": "GB3",
+   "side": "R",
+   "meridian": "GB",
+   "index": 3,
+   "name_pinyin": "Shangguan",
+   "name_zh": "上关",
+   "pos": [
+    -64.72,
+    1468.71,
+    25.23
+   ],
+   "nearest_bone": "Temporal bone.r",
+   "bone_distance_mm": 12.2
+  },
+  {
+   "id": "GB4_L",
+   "code": "GB4",
+   "side": "L",
+   "meridian": "GB",
+   "index": 4,
+   "name_pinyin": "Hanyan",
+   "name_zh": "颔厌",
+   "pos": [
+    66.78,
+    1523.76,
+    37.44
+   ],
+   "nearest_bone": "Parietal bone.l",
+   "bone_distance_mm": 6.4
+  },
+  {
+   "id": "GB4_R",
+   "code": "GB4",
+   "side": "R",
+   "meridian": "GB",
+   "index": 4,
+   "name_pinyin": "Hanyan",
+   "name_zh": "颔厌",
+   "pos": [
+    -66.78,
+    1523.77,
+    37.45
+   ],
+   "nearest_bone": "Parietal bone.r",
+   "bone_distance_mm": 6.4
+  },
+  {
+   "id": "GB5_L",
+   "code": "GB5",
+   "side": "L",
+   "meridian": "GB",
+   "index": 5,
+   "name_pinyin": "Xuanlu",
+   "name_zh": "悬颅",
+   "pos": [
+    68.51,
+    1503.04,
+    28.8
+   ],
+   "nearest_bone": "Parietal bone.l",
+   "bone_distance_mm": 9.3
+  },
+  {
+   "id": "GB5_R",
+   "code": "GB5",
+   "side": "R",
+   "meridian": "GB",
+   "index": 5,
+   "name_pinyin": "Xuanlu",
+   "name_zh": "悬颅",
+   "pos": [
+    -68.51,
+    1503.04,
+    28.8
+   ],
+   "nearest_bone": "Parietal bone.r",
+   "bone_distance_mm": 9.3
+  },
+  {
+   "id": "GB6_L",
+   "code": "GB6",
+   "side": "L",
+   "meridian": "GB",
+   "index": 6,
+   "name_pinyin": "Xuanli",
+   "name_zh": "悬厘",
+   "pos": [
+    77.24,
+    1487.89,
+    20.76
+   ],
+   "nearest_bone": "Temporal bone.l",
+   "bone_distance_mm": 11.8
+  },
+  {
+   "id": "GB6_R",
+   "code": "GB6",
+   "side": "R",
+   "meridian": "GB",
+   "index": 6,
+   "name_pinyin": "Xuanli",
+   "name_zh": "悬厘",
+   "pos": [
+    -77.24,
+    1487.89,
+    20.76
+   ],
+   "nearest_bone": "Temporal bone.r",
+   "bone_distance_mm": 11.8
+  },
+  {
+   "id": "GB7_L",
+   "code": "GB7",
+   "side": "L",
+   "meridian": "GB",
+   "index": 7,
+   "name_pinyin": "Qubin",
+   "name_zh": "曲鬓",
+   "pos": [
+    76.24,
+    1477.9,
+    12.34
+   ],
+   "nearest_bone": "Temporal bone.l",
+   "bone_distance_mm": 10.5
+  },
+  {
+   "id": "GB7_R",
+   "code": "GB7",
+   "side": "R",
+   "meridian": "GB",
+   "index": 7,
+   "name_pinyin": "Qubin",
+   "name_zh": "曲鬓",
+   "pos": [
+    -76.23,
+    1477.91,
+    12.35
+   ],
+   "nearest_bone": "Temporal bone.r",
+   "bone_distance_mm": 10.5
+  },
+  {
+   "id": "GB8_L",
+   "code": "GB8",
+   "side": "L",
+   "meridian": "GB",
+   "index": 8,
+   "name_pinyin": "Shuaigu",
+   "name_zh": "率谷",
+   "pos": [
+    66.88,
+    1517.64,
+    -2.05
+   ],
+   "nearest_bone": "Parietal bone.l",
+   "bone_distance_mm": 7.8
+  },
+  {
+   "id": "GB8_R",
+   "code": "GB8",
+   "side": "R",
+   "meridian": "GB",
+   "index": 8,
+   "name_pinyin": "Shuaigu",
+   "name_zh": "率谷",
+   "pos": [
+    -66.88,
+    1517.65,
+    -2.05
+   ],
+   "nearest_bone": "Parietal bone.r",
+   "bone_distance_mm": 7.6
+  },
+  {
+   "id": "GB9_L",
+   "code": "GB9",
+   "side": "L",
+   "meridian": "GB",
+   "index": 9,
+   "name_pinyin": "Tianchong",
+   "name_zh": "天冲",
+   "pos": [
+    65.39,
+    1514.53,
+    -10.04
+   ],
+   "nearest_bone": "Parietal bone.l",
+   "bone_distance_mm": 6.6
+  },
+  {
+   "id": "GB9_R",
+   "code": "GB9",
+   "side": "R",
+   "meridian": "GB",
+   "index": 9,
+   "name_pinyin": "Tianchong",
+   "name_zh": "天冲",
+   "pos": [
+    -65.39,
+    1514.53,
+    -10.04
+   ],
+   "nearest_bone": "Parietal bone.r",
+   "bone_distance_mm": 6.5
+  },
+  {
+   "id": "GB10_L",
+   "code": "GB10",
+   "side": "L",
+   "meridian": "GB",
+   "index": 10,
+   "name_pinyin": "Fubai",
+   "name_zh": "浮白",
+   "pos": [
+    61.44,
+    1492.41,
+    -20.87
+   ],
+   "nearest_bone": "Parietal bone.l",
+   "bone_distance_mm": 4.9
+  },
+  {
+   "id": "GB10_R",
+   "code": "GB10",
+   "side": "R",
+   "meridian": "GB",
+   "index": 10,
+   "name_pinyin": "Fubai",
+   "name_zh": "浮白",
+   "pos": [
+    -61.44,
+    1492.42,
+    -20.87
+   ],
+   "nearest_bone": "Parietal bone.r",
+   "bone_distance_mm": 4.9
+  },
+  {
+   "id": "GB11_L",
+   "code": "GB11",
+   "side": "L",
+   "meridian": "GB",
+   "index": 11,
+   "name_pinyin": "Touqiaoyin",
+   "name_zh": "头窍阴",
+   "pos": [
+    52.43,
+    1463.18,
+    -16.77
+   ],
+   "nearest_bone": "Temporal bone.l",
+   "bone_distance_mm": 5.7
+  },
+  {
+   "id": "GB11_R",
+   "code": "GB11",
+   "side": "R",
+   "meridian": "GB",
+   "index": 11,
+   "name_pinyin": "Touqiaoyin",
+   "name_zh": "头窍阴",
+   "pos": [
+    -52.43,
+    1463.18,
+    -16.78
+   ],
+   "nearest_bone": "Temporal bone.r",
+   "bone_distance_mm": 5.7
+  },
+  {
+   "id": "GB12_L",
+   "code": "GB12",
+   "side": "L",
+   "meridian": "GB",
+   "index": 12,
+   "name_pinyin": "Wangu",
+   "name_zh": "完骨",
+   "pos": [
+    46.37,
+    1448.05,
+    -7.15
+   ],
+   "nearest_bone": "Temporal bone.l",
+   "bone_distance_mm": 10.4
+  },
+  {
+   "id": "GB12_R",
+   "code": "GB12",
+   "side": "R",
+   "meridian": "GB",
+   "index": 12,
+   "name_pinyin": "Wangu",
+   "name_zh": "完骨",
+   "pos": [
+    -46.37,
+    1448.04,
+    -7.14
+   ],
+   "nearest_bone": "Temporal bone.r",
+   "bone_distance_mm": 10.4
+  },
+  {
+   "id": "GB13_L",
+   "code": "GB13",
+   "side": "L",
+   "meridian": "GB",
+   "index": 13,
+   "name_pinyin": "Benshen",
+   "name_zh": "本神",
+   "pos": [
+    42.46,
+    1567.65,
+    69.91
+   ],
+   "nearest_bone": "Frontal bone",
+   "bone_distance_mm": 4.4
+  },
+  {
+   "id": "GB13_R",
+   "code": "GB13",
+   "side": "R",
+   "meridian": "GB",
+   "index": 13,
+   "name_pinyin": "Benshen",
+   "name_zh": "本神",
+   "pos": [
+    -42.45,
+    1567.66,
+    69.91
+   ],
+   "nearest_bone": "Frontal bone",
+   "bone_distance_mm": 4.4
+  },
+  {
+   "id": "GB14_L",
+   "code": "GB14",
+   "side": "L",
+   "meridian": "GB",
+   "index": 14,
+   "name_pinyin": "Yangbai",
+   "name_zh": "阳白",
+   "pos": [
+    34.74,
+    1525.15,
+    104.51
+   ],
+   "nearest_bone": "Frontal bone",
+   "bone_distance_mm": 4.5
+  },
+  {
+   "id": "GB14_R",
+   "code": "GB14",
+   "side": "R",
+   "meridian": "GB",
+   "index": 14,
+   "name_pinyin": "Yangbai",
+   "name_zh": "阳白",
+   "pos": [
+    -34.77,
+    1525.13,
+    104.5
+   ],
+   "nearest_bone": "Frontal bone",
+   "bone_distance_mm": 4.5
+  },
+  {
+   "id": "GB15_L",
+   "code": "GB15",
+   "side": "L",
+   "meridian": "GB",
+   "index": 15,
+   "name_pinyin": "Toulinqi",
+   "name_zh": "头临泣",
+   "pos": [
+    27.58,
+    1571.62,
+    79.37
+   ],
+   "nearest_bone": "Frontal bone",
+   "bone_distance_mm": 4.0
+  },
+  {
+   "id": "GB15_R",
+   "code": "GB15",
+   "side": "R",
+   "meridian": "GB",
+   "index": 15,
+   "name_pinyin": "Toulinqi",
+   "name_zh": "头临泣",
+   "pos": [
+    -27.58,
+    1571.62,
+    79.37
+   ],
+   "nearest_bone": "Frontal bone",
+   "bone_distance_mm": 4.0
+  },
+  {
+   "id": "GB16_L",
+   "code": "GB16",
+   "side": "L",
+   "meridian": "GB",
+   "index": 16,
+   "name_pinyin": "Muchuang",
+   "name_zh": "目窗",
+   "pos": [
+    26.44,
+    1582.4,
+    62.94
+   ],
+   "nearest_bone": "Frontal bone",
+   "bone_distance_mm": 4.5
+  },
+  {
+   "id": "GB16_R",
+   "code": "GB16",
+   "side": "R",
+   "meridian": "GB",
+   "index": 16,
+   "name_pinyin": "Muchuang",
+   "name_zh": "目窗",
+   "pos": [
+    -26.46,
+    1582.38,
+    62.95
+   ],
+   "nearest_bone": "Frontal bone",
+   "bone_distance_mm": 4.5
+  },
+  {
+   "id": "GB17_L",
+   "code": "GB17",
+   "side": "L",
+   "meridian": "GB",
+   "index": 17,
+   "name_pinyin": "Zhengying",
+   "name_zh": "正营",
+   "pos": [
+    31.71,
+    1586.91,
+    36.82
+   ],
+   "nearest_bone": "Parietal bone.l",
+   "bone_distance_mm": 4.7
+  },
+  {
+   "id": "GB17_R",
+   "code": "GB17",
+   "side": "R",
+   "meridian": "GB",
+   "index": 17,
+   "name_pinyin": "Zhengying",
+   "name_zh": "正营",
+   "pos": [
+    -31.72,
+    1586.91,
+    36.82
+   ],
+   "nearest_bone": "Parietal bone.r",
+   "bone_distance_mm": 4.6
+  },
+  {
+   "id": "GB18_L",
+   "code": "GB18",
+   "side": "L",
+   "meridian": "GB",
+   "index": 18,
+   "name_pinyin": "Chengling",
+   "name_zh": "承灵",
+   "pos": [
+    33.68,
+    1585.4,
+    9.05
+   ],
+   "nearest_bone": "Parietal bone.l",
+   "bone_distance_mm": 4.2
+  },
+  {
+   "id": "GB18_R",
+   "code": "GB18",
+   "side": "R",
+   "meridian": "GB",
+   "index": 18,
+   "name_pinyin": "Chengling",
+   "name_zh": "承灵",
+   "pos": [
+    -33.68,
+    1585.41,
+    9.05
+   ],
+   "nearest_bone": "Parietal bone.r",
+   "bone_distance_mm": 3.9
+  },
+  {
+   "id": "GB19_L",
+   "code": "GB19",
+   "side": "L",
+   "meridian": "GB",
+   "index": 19,
+   "name_pinyin": "Naokong",
+   "name_zh": "脑空",
+   "pos": [
+    34.45,
+    1466.35,
+    -41.16
+   ],
+   "nearest_bone": "Occipital bone",
+   "bone_distance_mm": 5.6
+  },
+  {
+   "id": "GB19_R",
+   "code": "GB19",
+   "side": "R",
+   "meridian": "GB",
+   "index": 19,
+   "name_pinyin": "Naokong",
+   "name_zh": "脑空",
+   "pos": [
+    -34.45,
+    1466.35,
+    -41.16
+   ],
+   "nearest_bone": "Occipital bone",
+   "bone_distance_mm": 5.6
+  },
+  {
+   "id": "GB20_L",
+   "code": "GB20",
+   "side": "L",
+   "meridian": "GB",
+   "index": 20,
+   "name_pinyin": "Fengchi",
+   "name_zh": "风池",
+   "pos": [
+    27.33,
+    1446.18,
+    -26.23
+   ],
+   "nearest_bone": "Occipital bone",
+   "bone_distance_mm": 7.3
+  },
+  {
+   "id": "GB20_R",
+   "code": "GB20",
+   "side": "R",
+   "meridian": "GB",
+   "index": 20,
+   "name_pinyin": "Fengchi",
+   "name_zh": "风池",
+   "pos": [
+    -27.33,
+    1446.18,
+    -26.23
+   ],
+   "nearest_bone": "Occipital bone",
+   "bone_distance_mm": 7.3
+  },
+  {
+   "id": "GB21_L",
+   "code": "GB21",
+   "side": "L",
+   "meridian": "GB",
+   "index": 21,
+   "name_pinyin": "Jianjing",
+   "name_zh": "肩井",
+   "pos": [
+    75.21,
+    1344.43,
+    -39.51
+   ],
+   "nearest_bone": "Scapula.l",
+   "bone_distance_mm": 48.6
+  },
+  {
+   "id": "GB21_R",
+   "code": "GB21",
+   "side": "R",
+   "meridian": "GB",
+   "index": 21,
+   "name_pinyin": "Jianjing",
+   "name_zh": "肩井",
+   "pos": [
+    -75.46,
+    1344.38,
+    -39.27
+   ],
+   "nearest_bone": "Scapula.r",
+   "bone_distance_mm": 48.6
+  },
+  {
+   "id": "GB22_L",
+   "code": "GB22",
+   "side": "L",
+   "meridian": "GB",
+   "index": 22,
+   "name_pinyin": "Yuanye",
+   "name_zh": "渊腋",
+   "pos": [
+    129.94,
+    1190.81,
+    36.07
+   ],
+   "nearest_bone": "Fifth rib.l",
+   "bone_distance_mm": 30.8
+  },
+  {
+   "id": "GB22_R",
+   "code": "GB22",
+   "side": "R",
+   "meridian": "GB",
+   "index": 22,
+   "name_pinyin": "Yuanye",
+   "name_zh": "渊腋",
+   "pos": [
+    -131.17,
+    1195.06,
+    30.64
+   ],
+   "nearest_bone": "Fifth rib.r",
+   "bone_distance_mm": 30.8
+  },
+  {
+   "id": "GB23_L",
+   "code": "GB23",
+   "side": "L",
+   "meridian": "GB",
+   "index": 23,
+   "name_pinyin": "Zhejin",
+   "name_zh": "辄筋",
+   "pos": [
+    126.71,
+    1181.87,
+    60.68
+   ],
+   "nearest_bone": "Fifth rib.l",
+   "bone_distance_mm": 34.1
+  },
+  {
+   "id": "GB23_R",
+   "code": "GB23",
+   "side": "R",
+   "meridian": "GB",
+   "index": 23,
+   "name_pinyin": "Zhejin",
+   "name_zh": "辄筋",
+   "pos": [
+    -127.03,
+    1183.88,
+    58.1
+   ],
+   "nearest_bone": "Fifth rib.r",
+   "bone_distance_mm": 34.1
+  },
+  {
+   "id": "GB24_L",
+   "code": "GB24",
+   "side": "L",
+   "meridian": "GB",
+   "index": 24,
+   "name_pinyin": "Riyue",
+   "name_zh": "日月",
+   "pos": [
+    93.52,
+    1102.55,
+    96.41
+   ],
+   "nearest_bone": "Seventh rib.l",
+   "bone_distance_mm": 16.3
+  },
+  {
+   "id": "GB24_R",
+   "code": "GB24",
+   "side": "R",
+   "meridian": "GB",
+   "index": 24,
+   "name_pinyin": "Riyue",
+   "name_zh": "日月",
+   "pos": [
+    -93.51,
+    1102.49,
+    96.42
+   ],
+   "nearest_bone": "Seventh rib.r",
+   "bone_distance_mm": 16.3
+  },
+  {
+   "id": "GB25_L",
+   "code": "GB25",
+   "side": "L",
+   "meridian": "GB",
+   "index": 25,
+   "name_pinyin": "Jingmen",
+   "name_zh": "京门",
+   "pos": [
+    93.42,
+    1013.14,
+    -26.65
+   ],
+   "nearest_bone": "Eleventh rib.l",
+   "bone_distance_mm": 25.0
+  },
+  {
+   "id": "GB25_R",
+   "code": "GB25",
+   "side": "R",
+   "meridian": "GB",
+   "index": 25,
+   "name_pinyin": "Jingmen",
+   "name_zh": "京门",
+   "pos": [
+    -93.46,
+    1012.13,
+    -26.77
+   ],
+   "nearest_bone": "Eleventh rib.r",
+   "bone_distance_mm": 25.0
+  },
+  {
+   "id": "GB26_L",
+   "code": "GB26",
+   "side": "L",
+   "meridian": "GB",
+   "index": 26,
+   "name_pinyin": "Daimai",
+   "name_zh": "带脉",
+   "pos": [
+    131.16,
+    971.34,
+    20.47
+   ],
+   "nearest_bone": "Hip bone.l",
+   "bone_distance_mm": 29.2
+  },
+  {
+   "id": "GB26_R",
+   "code": "GB26",
+   "side": "R",
+   "meridian": "GB",
+   "index": 26,
+   "name_pinyin": "Daimai",
+   "name_zh": "带脉",
+   "pos": [
+    -129.06,
+    978.23,
+    19.43
+   ],
+   "nearest_bone": "Hip bone.r",
+   "bone_distance_mm": 29.2
+  },
+  {
+   "id": "GB27_L",
+   "code": "GB27",
+   "side": "L",
+   "meridian": "GB",
+   "index": 27,
+   "name_pinyin": "Wushu",
+   "name_zh": "五枢",
+   "pos": [
+    92.06,
+    882.54,
+    97.76
+   ],
+   "nearest_bone": "Hip bone.l",
+   "bone_distance_mm": 34.1
+  },
+  {
+   "id": "GB27_R",
+   "code": "GB27",
+   "side": "R",
+   "meridian": "GB",
+   "index": 27,
+   "name_pinyin": "Wushu",
+   "name_zh": "五枢",
+   "pos": [
+    -94.27,
+    887.67,
+    98.01
+   ],
+   "nearest_bone": "Hip bone.r",
+   "bone_distance_mm": 34.1
+  },
+  {
+   "id": "GB28_L",
+   "code": "GB28",
+   "side": "L",
+   "meridian": "GB",
+   "index": 28,
+   "name_pinyin": "Weidao",
+   "name_zh": "维道",
+   "pos": [
+    75.15,
+    857.14,
+    97.11
+   ],
+   "nearest_bone": "Hip bone.l",
+   "bone_distance_mm": 49.2
+  },
+  {
+   "id": "GB28_R",
+   "code": "GB28",
+   "side": "R",
+   "meridian": "GB",
+   "index": 28,
+   "name_pinyin": "Weidao",
+   "name_zh": "维道",
+   "pos": [
+    -75.57,
+    857.27,
+    97.04
+   ],
+   "nearest_bone": "Hip bone.r",
+   "bone_distance_mm": 49.2
+  },
+  {
+   "id": "GB29_L",
+   "code": "GB29",
+   "side": "L",
+   "meridian": "GB",
+   "index": 29,
+   "name_pinyin": "Juliao",
+   "name_zh": "居髎",
+   "pos": [
+    151.42,
+    832.24,
+    58.2
+   ],
+   "nearest_bone": "Femur.l",
+   "bone_distance_mm": 47.5
+  },
+  {
+   "id": "GB29_R",
+   "code": "GB29",
+   "side": "R",
+   "meridian": "GB",
+   "index": 29,
+   "name_pinyin": "Juliao",
+   "name_zh": "居髎",
+   "pos": [
+    -151.68,
+    830.98,
+    58.21
+   ],
+   "nearest_bone": "Femur.r",
+   "bone_distance_mm": 47.5
+  },
+  {
+   "id": "GB30_L",
+   "code": "GB30",
+   "side": "L",
+   "meridian": "GB",
+   "index": 30,
+   "name_pinyin": "Huantiao",
+   "name_zh": "环跳",
+   "pos": [
+    159.57,
+    790.22,
+    -41.76
+   ],
+   "nearest_bone": "Femur.l",
+   "bone_distance_mm": 45.6
+  },
+  {
+   "id": "GB30_R",
+   "code": "GB30",
+   "side": "R",
+   "meridian": "GB",
+   "index": 30,
+   "name_pinyin": "Huantiao",
+   "name_zh": "环跳",
+   "pos": [
+    -160.15,
+    789.27,
+    -40.8
+   ],
+   "nearest_bone": "Femur.r",
+   "bone_distance_mm": 45.6
+  },
+  {
+   "id": "GB31_L",
+   "code": "GB31",
+   "side": "L",
+   "meridian": "GB",
+   "index": 31,
+   "name_pinyin": "Fengshi",
+   "name_zh": "风市",
+   "pos": [
+    139.84,
+    565.93,
+    -8.9
+   ],
+   "nearest_bone": "Femur.l",
+   "bone_distance_mm": 55.8
+  },
+  {
+   "id": "GB31_R",
+   "code": "GB31",
+   "side": "R",
+   "meridian": "GB",
+   "index": 31,
+   "name_pinyin": "Fengshi",
+   "name_zh": "风市",
+   "pos": [
+    -141.17,
+    571.7,
+    -7.01
+   ],
+   "nearest_bone": "Femur.r",
+   "bone_distance_mm": 55.8
+  },
+  {
+   "id": "GB32_L",
+   "code": "GB32",
+   "side": "L",
+   "meridian": "GB",
+   "index": 32,
+   "name_pinyin": "Zhongdu",
+   "name_zh": "中渎",
+   "pos": [
+    129.69,
+    510.23,
+    -9.43
+   ],
+   "nearest_bone": "Femur.l",
+   "bone_distance_mm": 48.6
+  },
+  {
+   "id": "GB32_R",
+   "code": "GB32",
+   "side": "R",
+   "meridian": "GB",
+   "index": 32,
+   "name_pinyin": "Zhongdu",
+   "name_zh": "中渎",
+   "pos": [
+    -129.56,
+    510.47,
+    -8.88
+   ],
+   "nearest_bone": "Femur.r",
+   "bone_distance_mm": 48.6
+  },
+  {
+   "id": "GB33_L",
+   "code": "GB33",
+   "side": "L",
+   "meridian": "GB",
+   "index": 33,
+   "name_pinyin": "Xiyangguan",
+   "name_zh": "膝阳关",
+   "pos": [
+    121.8,
+    431.29,
+    -66.31
+   ],
+   "nearest_bone": "Femur.l",
+   "bone_distance_mm": 29.1
+  },
+  {
+   "id": "GB33_R",
+   "code": "GB33",
+   "side": "R",
+   "meridian": "GB",
+   "index": 33,
+   "name_pinyin": "Xiyangguan",
+   "name_zh": "膝阳关",
+   "pos": [
+    -122.15,
+    431.22,
+    -66.0
+   ],
+   "nearest_bone": "Femur.r",
+   "bone_distance_mm": 29.1
+  },
+  {
+   "id": "GB34_L",
+   "code": "GB34",
+   "side": "L",
+   "meridian": "GB",
+   "index": 34,
+   "name_pinyin": "Yanglingquan",
+   "name_zh": "阳陵泉",
+   "pos": [
+    136.07,
+    345.47,
+    -21.42
+   ],
+   "nearest_bone": "Fibula.l",
+   "bone_distance_mm": 20.7
+  },
+  {
+   "id": "GB34_R",
+   "code": "GB34",
+   "side": "R",
+   "meridian": "GB",
+   "index": 34,
+   "name_pinyin": "Yanglingquan",
+   "name_zh": "阳陵泉",
+   "pos": [
+    -136.34,
+    344.57,
+    -21.9
+   ],
+   "nearest_bone": "Fibula.r",
+   "bone_distance_mm": 20.7
+  },
+  {
+   "id": "GB35_L",
+   "code": "GB35",
+   "side": "L",
+   "meridian": "GB",
+   "index": 35,
+   "name_pinyin": "Yangjiao",
+   "name_zh": "阳交",
+   "pos": [
+    131.21,
+    226.12,
+    -46.83
+   ],
+   "nearest_bone": "Fibula.l",
+   "bone_distance_mm": 28.3
+  },
+  {
+   "id": "GB35_R",
+   "code": "GB35",
+   "side": "R",
+   "meridian": "GB",
+   "index": 35,
+   "name_pinyin": "Yangjiao",
+   "name_zh": "阳交",
+   "pos": [
+    -131.28,
+    225.89,
+    -46.02
+   ],
+   "nearest_bone": "Fibula.r",
+   "bone_distance_mm": 28.3
+  },
+  {
+   "id": "GB36_L",
+   "code": "GB36",
+   "side": "L",
+   "meridian": "GB",
+   "index": 36,
+   "name_pinyin": "Waiqiu",
+   "name_zh": "外丘",
+   "pos": [
+    128.89,
+    226.05,
+    -31.13
+   ],
+   "nearest_bone": "Fibula.l",
+   "bone_distance_mm": 26.8
+  },
+  {
+   "id": "GB36_R",
+   "code": "GB36",
+   "side": "R",
+   "meridian": "GB",
+   "index": 36,
+   "name_pinyin": "Waiqiu",
+   "name_zh": "外丘",
+   "pos": [
+    -128.49,
+    225.8,
+    -29.72
+   ],
+   "nearest_bone": "Fibula.r",
+   "bone_distance_mm": 26.8
+  },
+  {
+   "id": "GB37_L",
+   "code": "GB37",
+   "side": "L",
+   "meridian": "GB",
+   "index": 37,
+   "name_pinyin": "Guangming",
+   "name_zh": "光明",
+   "pos": [
+    121.48,
+    185.05,
+    -32.1
+   ],
+   "nearest_bone": "Fibula.l",
+   "bone_distance_mm": 22.2
+  },
+  {
+   "id": "GB37_R",
+   "code": "GB37",
+   "side": "R",
+   "meridian": "GB",
+   "index": 37,
+   "name_pinyin": "Guangming",
+   "name_zh": "光明",
+   "pos": [
+    -121.62,
+    184.92,
+    -30.41
+   ],
+   "nearest_bone": "Fibula.r",
+   "bone_distance_mm": 22.2
+  },
+  {
+   "id": "GB38_L",
+   "code": "GB38",
+   "side": "L",
+   "meridian": "GB",
+   "index": 38,
+   "name_pinyin": "Yangfu",
+   "name_zh": "阳辅",
+   "pos": [
+    117.51,
+    164.14,
+    -30.55
+   ],
+   "nearest_bone": "Fibula.l",
+   "bone_distance_mm": 18.6
+  },
+  {
+   "id": "GB38_R",
+   "code": "GB38",
+   "side": "R",
+   "meridian": "GB",
+   "index": 38,
+   "name_pinyin": "Yangfu",
+   "name_zh": "阳辅",
+   "pos": [
+    -117.41,
+    164.27,
+    -29.0
+   ],
+   "nearest_bone": "Fibula.r",
+   "bone_distance_mm": 18.6
+  },
+  {
+   "id": "GB39_L",
+   "code": "GB39",
+   "side": "L",
+   "meridian": "GB",
+   "index": 39,
+   "name_pinyin": "Xuanzhong",
+   "name_zh": "悬钟",
+   "pos": [
+    114.01,
+    143.62,
+    -31.09
+   ],
+   "nearest_bone": "Fibula.l",
+   "bone_distance_mm": 13.2
+  },
+  {
+   "id": "GB39_R",
+   "code": "GB39",
+   "side": "R",
+   "meridian": "GB",
+   "index": 39,
+   "name_pinyin": "Xuanzhong",
+   "name_zh": "悬钟",
+   "pos": [
+    -113.91,
+    143.72,
+    -29.47
+   ],
+   "nearest_bone": "Fibula.r",
+   "bone_distance_mm": 13.2
+  },
+  {
+   "id": "GB40_L",
+   "code": "GB40",
+   "side": "L",
+   "meridian": "GB",
+   "index": 40,
+   "name_pinyin": "Qiuxu",
+   "name_zh": "丘墟",
+   "pos": [
+    101.23,
+    74.7,
+    -7.13
+   ],
+   "nearest_bone": "Calcaneus.l",
+   "bone_distance_mm": 11.6
+  },
+  {
+   "id": "GB40_R",
+   "code": "GB40",
+   "side": "R",
+   "meridian": "GB",
+   "index": 40,
+   "name_pinyin": "Qiuxu",
+   "name_zh": "丘墟",
+   "pos": [
+    -101.22,
+    74.53,
+    -7.02
+   ],
+   "nearest_bone": "Calcaneus.r",
+   "bone_distance_mm": 11.6
+  },
+  {
+   "id": "GB41_L",
+   "code": "GB41",
+   "side": "L",
+   "meridian": "GB",
+   "index": 41,
+   "name_pinyin": "Zulinqi",
+   "name_zh": "足临泣",
+   "pos": [
+    105.75,
+    38.82,
+    34.69
+   ],
+   "nearest_bone": "Fourth metatarsal bone.l",
+   "bone_distance_mm": 7.8
+  },
+  {
+   "id": "GB41_R",
+   "code": "GB41",
+   "side": "R",
+   "meridian": "GB",
+   "index": 41,
+   "name_pinyin": "Zulinqi",
+   "name_zh": "足临泣",
+   "pos": [
+    -105.78,
+    38.63,
+    35.03
+   ],
+   "nearest_bone": "Fourth metatarsal bone.r",
+   "bone_distance_mm": 7.8
+  },
+  {
+   "id": "GB42_L",
+   "code": "GB42",
+   "side": "L",
+   "meridian": "GB",
+   "index": 42,
+   "name_pinyin": "Diwuhui",
+   "name_zh": "地五会",
+   "pos": [
+    104.99,
+    30.13,
+    67.88
+   ],
+   "nearest_bone": "Fourth metatarsal bone.l",
+   "bone_distance_mm": 8.6
+  },
+  {
+   "id": "GB42_R",
+   "code": "GB42",
+   "side": "R",
+   "meridian": "GB",
+   "index": 42,
+   "name_pinyin": "Diwuhui",
+   "name_zh": "地五会",
+   "pos": [
+    -105.09,
+    29.8,
+    68.73
+   ],
+   "nearest_bone": "Fourth metatarsal bone.r",
+   "bone_distance_mm": 8.6
+  },
+  {
+   "id": "GB43_L",
+   "code": "GB43",
+   "side": "L",
+   "meridian": "GB",
+   "index": 43,
+   "name_pinyin": "Xiaxi",
+   "name_zh": "侠溪",
+   "pos": [
+    108.68,
+    25.82,
+    77.95
+   ],
+   "nearest_bone": "Proximal phalanx of fourth finger of foot.l",
+   "bone_distance_mm": 8.3
+  },
+  {
+   "id": "GB43_R",
+   "code": "GB43",
+   "side": "R",
+   "meridian": "GB",
+   "index": 43,
+   "name_pinyin": "Xiaxi",
+   "name_zh": "侠溪",
+   "pos": [
+    -109.44,
+    25.51,
+    79.36
+   ],
+   "nearest_bone": "Proximal phalanx of fourth finger of foot.r",
+   "bone_distance_mm": 8.3
+  },
+  {
+   "id": "GB44_L",
+   "code": "GB44",
+   "side": "L",
+   "meridian": "GB",
+   "index": 44,
+   "name_pinyin": "Zuqiaoyin",
+   "name_zh": "足窍阴",
+   "pos": [
+    117.74,
+    16.38,
+    95.98
+   ],
+   "nearest_bone": "Distal phalanx of fourth finger of foot.l",
+   "bone_distance_mm": 5.3
+  },
+  {
+   "id": "GB44_R",
+   "code": "GB44",
+   "side": "R",
+   "meridian": "GB",
+   "index": 44,
+   "name_pinyin": "Zuqiaoyin",
+   "name_zh": "足窍阴",
+   "pos": [
+    -117.74,
+    16.38,
+    96.0
+   ],
+   "nearest_bone": "Distal phalanx of fourth finger of foot.r",
+   "bone_distance_mm": 5.3
+  },
+  {
+   "id": "LR1_L",
+   "code": "LR1",
+   "side": "L",
+   "meridian": "LR",
+   "index": 1,
+   "name_pinyin": "Dadun",
+   "name_zh": "大敦",
+   "pos": [
+    82.69,
+    19.16,
+    122.25
+   ],
+   "nearest_bone": "Middle phalanx of second finger of foot.l",
+   "bone_distance_mm": 3.0
+  },
+  {
+   "id": "LR1_R",
+   "code": "LR1",
+   "side": "R",
+   "meridian": "LR",
+   "index": 1,
+   "name_pinyin": "Dadun",
+   "name_zh": "大敦",
+   "pos": [
+    -82.69,
+    19.17,
+    122.25
+   ],
+   "nearest_bone": "Middle phalanx of second finger of foot.r",
+   "bone_distance_mm": 3.0
+  },
+  {
+   "id": "LR2_L",
+   "code": "LR2",
+   "side": "L",
+   "meridian": "LR",
+   "index": 2,
+   "name_pinyin": "Xingjian",
+   "name_zh": "行间",
+   "pos": [
+    78.28,
+    25.5,
+    96.24
+   ],
+   "nearest_bone": "Proximal phalanx of second finger of foot.l",
+   "bone_distance_mm": 7.8
+  },
+  {
+   "id": "LR2_R",
+   "code": "LR2",
+   "side": "R",
+   "meridian": "LR",
+   "index": 2,
+   "name_pinyin": "Xingjian",
+   "name_zh": "行间",
+   "pos": [
+    -78.28,
+    25.49,
+    96.24
+   ],
+   "nearest_bone": "Proximal phalanx of second finger of foot.r",
+   "bone_distance_mm": 7.8
+  },
+  {
+   "id": "LR3_L",
+   "code": "LR3",
+   "side": "L",
+   "meridian": "LR",
+   "index": 3,
+   "name_pinyin": "Taichong",
+   "name_zh": "太冲",
+   "pos": [
+    76.08,
+    41.64,
+    67.2
+   ],
+   "nearest_bone": "Second metatarsal bone.l",
+   "bone_distance_mm": 7.5
+  },
+  {
+   "id": "LR3_R",
+   "code": "LR3",
+   "side": "R",
+   "meridian": "LR",
+   "index": 3,
+   "name_pinyin": "Taichong",
+   "name_zh": "太冲",
+   "pos": [
+    -76.24,
+    41.6,
+    67.18
+   ],
+   "nearest_bone": "Second metatarsal bone.r",
+   "bone_distance_mm": 7.5
+  },
+  {
+   "id": "LR4_L",
+   "code": "LR4",
+   "side": "L",
+   "meridian": "LR",
+   "index": 4,
+   "name_pinyin": "Zhongfeng",
+   "name_zh": "中封",
+   "pos": [
+    66.56,
+    95.72,
+    -1.94
+   ],
+   "nearest_bone": "Talus.l",
+   "bone_distance_mm": 15.3
+  },
+  {
+   "id": "LR4_R",
+   "code": "LR4",
+   "side": "R",
+   "meridian": "LR",
+   "index": 4,
+   "name_pinyin": "Zhongfeng",
+   "name_zh": "中封",
+   "pos": [
+    -66.82,
+    95.39,
+    -1.57
+   ],
+   "nearest_bone": "Talus.r",
+   "bone_distance_mm": 15.3
+  },
+  {
+   "id": "LR5_L",
+   "code": "LR5",
+   "side": "L",
+   "meridian": "LR",
+   "index": 5,
+   "name_pinyin": "Ligou",
+   "name_zh": "蠡沟",
+   "pos": [
+    64.92,
+    189.68,
+    -16.99
+   ],
+   "nearest_bone": "Tibia.l",
+   "bone_distance_mm": 9.2
+  },
+  {
+   "id": "LR5_R",
+   "code": "LR5",
+   "side": "R",
+   "meridian": "LR",
+   "index": 5,
+   "name_pinyin": "Ligou",
+   "name_zh": "蠡沟",
+   "pos": [
+    -65.49,
+    189.79,
+    -16.44
+   ],
+   "nearest_bone": "Tibia.r",
+   "bone_distance_mm": 9.2
+  },
+  {
+   "id": "LR6_L",
+   "code": "LR6",
+   "side": "L",
+   "meridian": "LR",
+   "index": 6,
+   "name_pinyin": "Zhongdu",
+   "name_zh": "中都",
+   "pos": [
+    57.43,
+    229.87,
+    -19.11
+   ],
+   "nearest_bone": "Tibia.l",
+   "bone_distance_mm": 14.4
+  },
+  {
+   "id": "LR6_R",
+   "code": "LR6",
+   "side": "R",
+   "meridian": "LR",
+   "index": 6,
+   "name_pinyin": "Zhongdu",
+   "name_zh": "中都",
+   "pos": [
+    -58.66,
+    229.95,
+    -17.75
+   ],
+   "nearest_bone": "Tibia.r",
+   "bone_distance_mm": 14.4
+  },
+  {
+   "id": "LR7_L",
+   "code": "LR7",
+   "side": "L",
+   "meridian": "LR",
+   "index": 7,
+   "name_pinyin": "Xiguan",
+   "name_zh": "膝关",
+   "pos": [
+    45.77,
+    361.13,
+    -72.24
+   ],
+   "nearest_bone": "Tibia.l",
+   "bone_distance_mm": 19.5
+  },
+  {
+   "id": "LR7_R",
+   "code": "LR7",
+   "side": "R",
+   "meridian": "LR",
+   "index": 7,
+   "name_pinyin": "Xiguan",
+   "name_zh": "膝关",
+   "pos": [
+    -43.93,
+    366.43,
+    -68.57
+   ],
+   "nearest_bone": "Tibia.r",
+   "bone_distance_mm": 19.5
+  },
+  {
+   "id": "LR8_L",
+   "code": "LR8",
+   "side": "L",
+   "meridian": "LR",
+   "index": 8,
+   "name_pinyin": "Ququan",
+   "name_zh": "曲泉",
+   "pos": [
+    43.44,
+    392.42,
+    -66.71
+   ],
+   "nearest_bone": "Femur.l",
+   "bone_distance_mm": 11.4
+  },
+  {
+   "id": "LR8_R",
+   "code": "LR8",
+   "side": "R",
+   "meridian": "LR",
+   "index": 8,
+   "name_pinyin": "Ququan",
+   "name_zh": "曲泉",
+   "pos": [
+    -43.73,
+    392.55,
+    -67.21
+   ],
+   "nearest_bone": "Femur.r",
+   "bone_distance_mm": 11.4
+  },
+  {
+   "id": "LR9_L",
+   "code": "LR9",
+   "side": "L",
+   "meridian": "LR",
+   "index": 9,
+   "name_pinyin": "Yinbao",
+   "name_zh": "阴包",
+   "pos": [
+    22.21,
+    484.06,
+    -29.14
+   ],
+   "nearest_bone": "Femur.l",
+   "bone_distance_mm": 58.3
+  },
+  {
+   "id": "LR9_R",
+   "code": "LR9",
+   "side": "R",
+   "meridian": "LR",
+   "index": 9,
+   "name_pinyin": "Yinbao",
+   "name_zh": "阴包",
+   "pos": [
+    -22.2,
+    484.14,
+    -28.98
+   ],
+   "nearest_bone": "Femur.r",
+   "bone_distance_mm": 58.3
+  },
+  {
+   "id": "LR10_L",
+   "code": "LR10",
+   "side": "L",
+   "meridian": "LR",
+   "index": 10,
+   "name_pinyin": "Zuwuli",
+   "name_zh": "足五里",
+   "pos": [
+    20.56,
+    760.7,
+    57.79
+   ],
+   "nearest_bone": "Hip bone.l",
+   "bone_distance_mm": 54.7
+  },
+  {
+   "id": "LR10_R",
+   "code": "LR10",
+   "side": "R",
+   "meridian": "LR",
+   "index": 10,
+   "name_pinyin": "Zuwuli",
+   "name_zh": "足五里",
+   "pos": [
+    -20.59,
+    762.05,
+    57.52
+   ],
+   "nearest_bone": "Hip bone.r",
+   "bone_distance_mm": 54.7
+  },
+  {
+   "id": "LR11_L",
+   "code": "LR11",
+   "side": "L",
+   "meridian": "LR",
+   "index": 11,
+   "name_pinyin": "Yinlian",
+   "name_zh": "阴廉",
+   "pos": [
+    26.53,
+    772.37,
+    66.08
+   ],
+   "nearest_bone": "Hip bone.l",
+   "bone_distance_mm": 38.2
+  },
+  {
+   "id": "LR11_R",
+   "code": "LR11",
+   "side": "R",
+   "meridian": "LR",
+   "index": 11,
+   "name_pinyin": "Yinlian",
+   "name_zh": "阴廉",
+   "pos": [
+    -26.53,
+    772.37,
+    66.08
+   ],
+   "nearest_bone": "Hip bone.r",
+   "bone_distance_mm": 38.2
+  },
+  {
+   "id": "LR12_L",
+   "code": "LR12",
+   "side": "L",
+   "meridian": "LR",
+   "index": 12,
+   "name_pinyin": "Jimai",
+   "name_zh": "急脉",
+   "pos": [
+    48.55,
+    806.75,
+    92.6
+   ],
+   "nearest_bone": "Hip bone.l",
+   "bone_distance_mm": 29.8
+  },
+  {
+   "id": "LR12_R",
+   "code": "LR12",
+   "side": "R",
+   "meridian": "LR",
+   "index": 12,
+   "name_pinyin": "Jimai",
+   "name_zh": "急脉",
+   "pos": [
+    -47.82,
+    806.67,
+    92.57
+   ],
+   "nearest_bone": "Hip bone.r",
+   "bone_distance_mm": 29.8
+  },
+  {
+   "id": "LR13_L",
+   "code": "LR13",
+   "side": "L",
+   "meridian": "LR",
+   "index": 13,
+   "name_pinyin": "Zhangmen",
+   "name_zh": "章门",
+   "pos": [
+    115.61,
+    1019.71,
+    9.85
+   ],
+   "nearest_bone": "Tenth rib.l",
+   "bone_distance_mm": 19.6
+  },
+  {
+   "id": "LR13_R",
+   "code": "LR13",
+   "side": "R",
+   "meridian": "LR",
+   "index": 13,
+   "name_pinyin": "Zhangmen",
+   "name_zh": "章门",
+   "pos": [
+    -115.71,
+    1019.48,
+    9.92
+   ],
+   "nearest_bone": "Tenth rib.r",
+   "bone_distance_mm": 19.6
+  },
+  {
+   "id": "LR14_L",
+   "code": "LR14",
+   "side": "L",
+   "meridian": "LR",
+   "index": 14,
+   "name_pinyin": "Qimen",
+   "name_zh": "期门",
+   "pos": [
+    96.05,
+    1124.85,
+    97.51
+   ],
+   "nearest_bone": "Sixth rib.l",
+   "bone_distance_mm": 14.0
+  },
+  {
+   "id": "LR14_R",
+   "code": "LR14",
+   "side": "R",
+   "meridian": "LR",
+   "index": 14,
+   "name_pinyin": "Qimen",
+   "name_zh": "期门",
+   "pos": [
+    -95.94,
+    1124.81,
+    97.57
+   ],
+   "nearest_bone": "Sixth rib.r",
+   "bone_distance_mm": 14.0
+  },
+  {
+   "id": "GV1_M",
+   "code": "GV1",
+   "side": "M",
+   "meridian": "GV",
+   "index": 1,
+   "name_pinyin": "Changqiang",
+   "name_zh": "长强",
+   "pos": [
+    0.15,
+    807.33,
+    -78.05
+   ],
+   "nearest_bone": "Coccyx",
+   "bone_distance_mm": 46.2
+  },
+  {
+   "id": "GV2_M",
+   "code": "GV2",
+   "side": "M",
+   "meridian": "GV",
+   "index": 2,
+   "name_pinyin": "Yaoshu",
+   "name_zh": "腰俞",
+   "pos": [
+    0.0,
+    848.79,
+    -82.78
+   ],
+   "nearest_bone": "Sacrum",
+   "bone_distance_mm": 31.0
+  },
+  {
+   "id": "GV3_M",
+   "code": "GV3",
+   "side": "M",
+   "meridian": "GV",
+   "index": 3,
+   "name_pinyin": "Yaoyangguan",
+   "name_zh": "腰阳关",
+   "pos": [
+    3.34,
+    913.43,
+    -68.71
+   ],
+   "nearest_bone": "Vertebra L5",
+   "bone_distance_mm": 26.8
+  },
+  {
+   "id": "GV4_M",
+   "code": "GV4",
+   "side": "M",
+   "meridian": "GV",
+   "index": 4,
+   "name_pinyin": "Mingmen",
+   "name_zh": "命门",
+   "pos": [
+    3.1,
+    952.17,
+    -50.32
+   ],
+   "nearest_bone": "Vertebra L2",
+   "bone_distance_mm": 23.1
+  },
+  {
+   "id": "GV5_M",
+   "code": "GV5",
+   "side": "M",
+   "meridian": "GV",
+   "index": 5,
+   "name_pinyin": "Xuanshu",
+   "name_zh": "悬枢",
+   "pos": [
+    0.93,
+    977.48,
+    -41.95
+   ],
+   "nearest_bone": "Vertebra L1",
+   "bone_distance_mm": 19.4
+  },
+  {
+   "id": "GV6_M",
+   "code": "GV6",
+   "side": "M",
+   "meridian": "GV",
+   "index": 6,
+   "name_pinyin": "Jizhong",
+   "name_zh": "脊中",
+   "pos": [
+    0.0,
+    1041.23,
+    -33.96
+   ],
+   "nearest_bone": "Vertebra T11",
+   "bone_distance_mm": 14.2
+  },
+  {
+   "id": "GV7_M",
+   "code": "GV7",
+   "side": "M",
+   "meridian": "GV",
+   "index": 7,
+   "name_pinyin": "Zhongshu",
+   "name_zh": "中枢",
+   "pos": [
+    0.0,
+    1070.11,
+    -35.37
+   ],
+   "nearest_bone": "Vertebra T10",
+   "bone_distance_mm": 9.6
+  },
+  {
+   "id": "GV8_M",
+   "code": "GV8",
+   "side": "M",
+   "meridian": "GV",
+   "index": 8,
+   "name_pinyin": "Jinsuo",
+   "name_zh": "筋缩",
+   "pos": [
+    0.0,
+    1096.66,
+    -37.99
+   ],
+   "nearest_bone": "Vertebra T9",
+   "bone_distance_mm": 12.6
+  },
+  {
+   "id": "GV9_M",
+   "code": "GV9",
+   "side": "M",
+   "meridian": "GV",
+   "index": 9,
+   "name_pinyin": "Zhiyang",
+   "name_zh": "至阳",
+   "pos": [
+    0.0,
+    1152.26,
+    -53.06
+   ],
+   "nearest_bone": "Vertebra T8",
+   "bone_distance_mm": 21.1
+  },
+  {
+   "id": "GV10_M",
+   "code": "GV10",
+   "side": "M",
+   "meridian": "GV",
+   "index": 10,
+   "name_pinyin": "Lingtai",
+   "name_zh": "灵台",
+   "pos": [
+    0.0,
+    1189.38,
+    -63.13
+   ],
+   "nearest_bone": "Vertebra T6",
+   "bone_distance_mm": 20.1
+  },
+  {
+   "id": "GV11_M",
+   "code": "GV11",
+   "side": "M",
+   "meridian": "GV",
+   "index": 11,
+   "name_pinyin": "Shendao",
+   "name_zh": "神道",
+   "pos": [
+    0.0,
+    1222.08,
+    -66.3
+   ],
+   "nearest_bone": "Vertebra T5",
+   "bone_distance_mm": 23.9
+  },
+  {
+   "id": "GV12_M",
+   "code": "GV12",
+   "side": "M",
+   "meridian": "GV",
+   "index": 12,
+   "name_pinyin": "Shenzhu",
+   "name_zh": "身柱",
+   "pos": [
+    0.0,
+    1271.21,
+    -65.21
+   ],
+   "nearest_bone": "Vertebra T3",
+   "bone_distance_mm": 14.4
+  },
+  {
+   "id": "GV13_M",
+   "code": "GV13",
+   "side": "M",
+   "meridian": "GV",
+   "index": 13,
+   "name_pinyin": "Taodao",
+   "name_zh": "陶道",
+   "pos": [
+    0.12,
+    1313.9,
+    -57.72
+   ],
+   "nearest_bone": "Vertebra T2",
+   "bone_distance_mm": 18.6
+  },
+  {
+   "id": "GV14_M",
+   "code": "GV14",
+   "side": "M",
+   "meridian": "GV",
+   "index": 14,
+   "name_pinyin": "Dazhui",
+   "name_zh": "大椎",
+   "pos": [
+    0.44,
+    1334.03,
+    -51.94
+   ],
+   "nearest_bone": "Vertebra C7",
+   "bone_distance_mm": 17.6
+  },
+  {
+   "id": "GV15_M",
+   "code": "GV15",
+   "side": "M",
+   "meridian": "GV",
+   "index": 15,
+   "name_pinyin": "Yamen",
+   "name_zh": "哑门",
+   "pos": [
+    -0.03,
+    1429.89,
+    -29.61
+   ],
+   "nearest_bone": "Occipital bone",
+   "bone_distance_mm": 20.0
+  },
+  {
+   "id": "GV16_M",
+   "code": "GV16",
+   "side": "M",
+   "meridian": "GV",
+   "index": 16,
+   "name_pinyin": "Fengfu",
+   "name_zh": "风府",
+   "pos": [
+    -0.31,
+    1442.02,
+    -32.93
+   ],
+   "nearest_bone": "Occipital bone",
+   "bone_distance_mm": 9.2
+  },
+  {
+   "id": "GV17_M",
+   "code": "GV17",
+   "side": "M",
+   "meridian": "GV",
+   "index": 17,
+   "name_pinyin": "Naohu",
+   "name_zh": "脑户",
+   "pos": [
+    -0.11,
+    1468.02,
+    -53.33
+   ],
+   "nearest_bone": "Occipital bone",
+   "bone_distance_mm": 2.9
+  },
+  {
+   "id": "GV18_M",
+   "code": "GV18",
+   "side": "M",
+   "meridian": "GV",
+   "index": 18,
+   "name_pinyin": "Qiangjian",
+   "name_zh": "强间",
+   "pos": [
+    -0.16,
+    1528.28,
+    -63.44
+   ],
+   "nearest_bone": "Parietal bone.l",
+   "bone_distance_mm": 4.7
+  },
+  {
+   "id": "GV19_M",
+   "code": "GV19",
+   "side": "M",
+   "meridian": "GV",
+   "index": 19,
+   "name_pinyin": "Houding",
+   "name_zh": "后顶",
+   "pos": [
+    0.63,
+    1557.96,
+    -51.94
+   ],
+   "nearest_bone": "Parietal bone.r",
+   "bone_distance_mm": 5.0
+  },
+  {
+   "id": "GV20_M",
+   "code": "GV20",
+   "side": "M",
+   "meridian": "GV",
+   "index": 20,
+   "name_pinyin": "Baihui",
+   "name_zh": "百会",
+   "pos": [
+    -0.55,
+    1591.34,
+    -2.56
+   ],
+   "nearest_bone": "Parietal bone.r",
+   "bone_distance_mm": 3.9
+  },
+  {
+   "id": "GV21_M",
+   "code": "GV21",
+   "side": "M",
+   "meridian": "GV",
+   "index": 21,
+   "name_pinyin": "Qianding",
+   "name_zh": "前顶",
+   "pos": [
+    2.41,
+    1594.15,
+    28.0
+   ],
+   "nearest_bone": "Parietal bone.l",
+   "bone_distance_mm": 4.0
+  },
+  {
+   "id": "GV22_M",
+   "code": "GV22",
+   "side": "M",
+   "meridian": "GV",
+   "index": 22,
+   "name_pinyin": "Xinhui",
+   "name_zh": "囟会",
+   "pos": [
+    0.46,
+    1587.54,
+    62.26
+   ],
+   "nearest_bone": "Frontal bone",
+   "bone_distance_mm": 4.8
+  },
+  {
+   "id": "GV23_M",
+   "code": "GV23",
+   "side": "M",
+   "meridian": "GV",
+   "index": 23,
+   "name_pinyin": "Shangxing",
+   "name_zh": "上星",
+   "pos": [
+    0.03,
+    1575.37,
+    83.18
+   ],
+   "nearest_bone": "Frontal bone",
+   "bone_distance_mm": 3.9
+  },
+  {
+   "id": "GV24_M",
+   "code": "GV24",
+   "side": "M",
+   "meridian": "GV",
+   "index": 24,
+   "name_pinyin": "Shenting",
+   "name_zh": "神庭",
+   "pos": [
+    0.04,
+    1565.81,
+    93.24
+   ],
+   "nearest_bone": "Frontal bone",
+   "bone_distance_mm": 4.3
+  },
+  {
+   "id": "GV25_M",
+   "code": "GV25",
+   "side": "M",
+   "meridian": "GV",
+   "index": 25,
+   "name_pinyin": "Suliao",
+   "name_zh": "素髎",
+   "pos": [
+    -0.01,
+    1445.03,
+    122.67
+   ],
+   "nearest_bone": "Nasal bone.l",
+   "bone_distance_mm": 27.2
+  },
+  {
+   "id": "GV26_M",
+   "code": "GV26",
+   "side": "M",
+   "meridian": "GV",
+   "index": 26,
+   "name_pinyin": "Shuigou, Renzhong",
+   "name_zh": "水沟",
+   "pos": [
+    -0.02,
+    1414.03,
+    115.33
+   ],
+   "nearest_bone": "Upper medial incisor.l",
+   "bone_distance_mm": 9.0
+  },
+  {
+   "id": "GV27_M",
+   "code": "GV27",
+   "side": "M",
+   "meridian": "GV",
+   "index": 27,
+   "name_pinyin": "Duiduan",
+   "name_zh": "兑端",
+   "pos": [
+    -0.55,
+    1410.27,
+    114.53
+   ],
+   "nearest_bone": "Upper medial incisor.r",
+   "bone_distance_mm": 7.1
+  },
+  {
+   "id": "GV28_M",
+   "code": "GV28",
+   "side": "M",
+   "meridian": "GV",
+   "index": 28,
+   "name_pinyin": "Yinjiao",
+   "name_zh": "龈交",
+   "pos": [
+    -0.08,
+    1413.53,
+    115.05
+   ],
+   "nearest_bone": "Upper medial incisor.r",
+   "bone_distance_mm": 8.8
+  },
+  {
+   "id": "CV1_M",
+   "code": "CV1",
+   "side": "M",
+   "meridian": "CV",
+   "index": 1,
+   "name_pinyin": "Huiyin",
+   "name_zh": "会阴",
+   "pos": [
+    -3.27,
+    737.82,
+    -10.19
+   ],
+   "nearest_bone": "Hip bone.r",
+   "bone_distance_mm": 54.8
+  },
+  {
+   "id": "CV2_M",
+   "code": "CV2",
+   "side": "M",
+   "meridian": "CV",
+   "index": 2,
+   "name_pinyin": "Qugu",
+   "name_zh": "曲骨",
+   "pos": [
+    -0.19,
+    814.66,
+    97.7
+   ],
+   "nearest_bone": "Hip bone.r",
+   "bone_distance_mm": 27.4
+  },
+  {
+   "id": "CV3_M",
+   "code": "CV3",
+   "side": "M",
+   "meridian": "CV",
+   "index": 3,
+   "name_pinyin": "Zhongji",
+   "name_zh": "中极",
+   "pos": [
+    -2.48,
+    836.73,
+    102.98
+   ],
+   "nearest_bone": "Hip bone.l",
+   "bone_distance_mm": 53.0
+  },
+  {
+   "id": "CV4_M",
+   "code": "CV4",
+   "side": "M",
+   "meridian": "CV",
+   "index": 4,
+   "name_pinyin": "Guanyuan",
+   "name_zh": "关元",
+   "pos": [
+    -4.52,
+    872.51,
+    109.27
+   ],
+   "nearest_bone": "Hip bone.r",
+   "bone_distance_mm": 86.4
+  },
+  {
+   "id": "CV5_M",
+   "code": "CV5",
+   "side": "M",
+   "meridian": "CV",
+   "index": 5,
+   "name_pinyin": "Shimen",
+   "name_zh": "石门",
+   "pos": [
+    -3.69,
+    900.69,
+    118.76
+   ],
+   "nearest_bone": "Vertebra L5",
+   "bone_distance_mm": 109.7
+  },
+  {
+   "id": "CV6_M",
+   "code": "CV6",
+   "side": "M",
+   "meridian": "CV",
+   "index": 6,
+   "name_pinyin": "Qihai",
+   "name_zh": "气海",
+   "pos": [
+    -3.07,
+    909.39,
+    120.05
+   ],
+   "nearest_bone": "Vertebra L5",
+   "bone_distance_mm": 109.5
+  },
+  {
+   "id": "CV7_M",
+   "code": "CV7",
+   "side": "M",
+   "meridian": "CV",
+   "index": 7,
+   "name_pinyin": "Yinjiao",
+   "name_zh": "阴交",
+   "pos": [
+    -1.49,
+    928.92,
+    122.76
+   ],
+   "nearest_bone": "Vertebra L4",
+   "bone_distance_mm": 107.6
+  },
+  {
+   "id": "CV8_M",
+   "code": "CV8",
+   "side": "M",
+   "meridian": "CV",
+   "index": 8,
+   "name_pinyin": "Shenque",
+   "name_zh": "神阙",
+   "pos": [
+    0.0,
+    956.67,
+    118.96
+   ],
+   "nearest_bone": "Vertebra L4",
+   "bone_distance_mm": 92.1
+  },
+  {
+   "id": "CV9_M",
+   "code": "CV9",
+   "side": "M",
+   "meridian": "CV",
+   "index": 9,
+   "name_pinyin": "Shuifen",
+   "name_zh": "水分",
+   "pos": [
+    -0.1,
+    983.32,
+    117.88
+   ],
+   "nearest_bone": "Vertebra L3",
+   "bone_distance_mm": 99.3
+  },
+  {
+   "id": "CV10_M",
+   "code": "CV10",
+   "side": "M",
+   "meridian": "CV",
+   "index": 10,
+   "name_pinyin": "Xiawan",
+   "name_zh": "下脘",
+   "pos": [
+    -0.03,
+    1008.02,
+    121.27
+   ],
+   "nearest_bone": "Vertebra L3",
+   "bone_distance_mm": 104.3
+  },
+  {
+   "id": "CV11_M",
+   "code": "CV11",
+   "side": "M",
+   "meridian": "CV",
+   "index": 11,
+   "name_pinyin": "Jianli",
+   "name_zh": "建里",
+   "pos": [
+    0.03,
+    1032.76,
+    123.5
+   ],
+   "nearest_bone": "Vertebra L2",
+   "bone_distance_mm": 110.8
+  },
+  {
+   "id": "CV12_M",
+   "code": "CV12",
+   "side": "M",
+   "meridian": "CV",
+   "index": 12,
+   "name_pinyin": "Zhongwan",
+   "name_zh": "中脘",
+   "pos": [
+    0.0,
+    1059.24,
+    123.84
+   ],
+   "nearest_bone": "Xiphoid process",
+   "bone_distance_mm": 93.7
+  },
+  {
+   "id": "CV13_M",
+   "code": "CV13",
+   "side": "M",
+   "meridian": "CV",
+   "index": 13,
+   "name_pinyin": "Shangwan",
+   "name_zh": "上脘",
+   "pos": [
+    0.0,
+    1085.77,
+    123.63
+   ],
+   "nearest_bone": "Xiphoid process",
+   "bone_distance_mm": 68.1
+  },
+  {
+   "id": "CV14_M",
+   "code": "CV14",
+   "side": "M",
+   "meridian": "CV",
+   "index": 14,
+   "name_pinyin": "Juque",
+   "name_zh": "巨阙",
+   "pos": [
+    -0.19,
+    1110.62,
+    122.71
+   ],
+   "nearest_bone": "Xiphoid process",
+   "bone_distance_mm": 43.4
+  },
+  {
+   "id": "CV15_M",
+   "code": "CV15",
+   "side": "M",
+   "meridian": "CV",
+   "index": 15,
+   "name_pinyin": "Jiuwei",
+   "name_zh": "鸠尾",
+   "pos": [
+    -0.22,
+    1127.83,
+    122.54
+   ],
+   "nearest_bone": "Xiphoid process",
+   "bone_distance_mm": 20.0
+  },
+  {
+   "id": "CV16_M",
+   "code": "CV16",
+   "side": "M",
+   "meridian": "CV",
+   "index": 16,
+   "name_pinyin": "Zhongting",
+   "name_zh": "中庭",
+   "pos": [
+    -0.56,
+    1152.39,
+    120.35
+   ],
+   "nearest_bone": "Body of sternum",
+   "bone_distance_mm": 5.0
+  },
+  {
+   "id": "CV17_M",
+   "code": "CV17",
+   "side": "M",
+   "meridian": "CV",
+   "index": 17,
+   "name_pinyin": "Tanzhong",
+   "name_zh": "膻中",
+   "pos": [
+    0.0,
+    1208.51,
+    107.89
+   ],
+   "nearest_bone": "Body of sternum",
+   "bone_distance_mm": 7.4
+  },
+  {
+   "id": "CV18_M",
+   "code": "CV18",
+   "side": "M",
+   "meridian": "CV",
+   "index": 18,
+   "name_pinyin": "Yutang",
+   "name_zh": "玉堂",
+   "pos": [
+    -0.23,
+    1222.41,
+    102.6
+   ],
+   "nearest_bone": "Body of sternum",
+   "bone_distance_mm": 7.9
+  },
+  {
+   "id": "CV19_M",
+   "code": "CV19",
+   "side": "M",
+   "meridian": "CV",
+   "index": 19,
+   "name_pinyin": "Zigong",
+   "name_zh": "紫宫",
+   "pos": [
+    -0.17,
+    1249.74,
+    91.66
+   ],
+   "nearest_bone": "Body of sternum",
+   "bone_distance_mm": 6.3
+  },
+  {
+   "id": "CV20_M",
+   "code": "CV20",
+   "side": "M",
+   "meridian": "CV",
+   "index": 20,
+   "name_pinyin": "Huagai",
+   "name_zh": "华盖",
+   "pos": [
+    -0.08,
+    1270.1,
+    81.83
+   ],
+   "nearest_bone": "Body of sternum",
+   "bone_distance_mm": 3.0
+  },
+  {
+   "id": "CV21_M",
+   "code": "CV21",
+   "side": "M",
+   "meridian": "CV",
+   "index": 21,
+   "name_pinyin": "Xuanji",
+   "name_zh": "璇玑",
+   "pos": [
+    0.05,
+    1289.66,
+    69.31
+   ],
+   "nearest_bone": "Manubrium of sternum",
+   "bone_distance_mm": 2.5
+  },
+  {
+   "id": "CV22_M",
+   "code": "CV22",
+   "side": "M",
+   "meridian": "CV",
+   "index": 22,
+   "name_pinyin": "Tiantu",
+   "name_zh": "天突",
+   "pos": [
+    0.09,
+    1313.38,
+    50.4
+   ],
+   "nearest_bone": "Manubrium of sternum",
+   "bone_distance_mm": 5.0
+  },
+  {
+   "id": "CV23_M",
+   "code": "CV23",
+   "side": "M",
+   "meridian": "CV",
+   "index": 23,
+   "name_pinyin": "Lianquan",
+   "name_zh": "廉泉",
+   "pos": [
+    -0.84,
+    1388.58,
+    63.79
+   ],
+   "nearest_bone": "Mandible",
+   "bone_distance_mm": 16.7
+  },
+  {
+   "id": "CV24_M",
+   "code": "CV24",
+   "side": "M",
+   "meridian": "CV",
+   "index": 24,
+   "name_pinyin": "Chengjiang",
+   "name_zh": "承浆",
+   "pos": [
+    0.84,
+    1395.12,
+    109.64
+   ],
+   "nearest_bone": "Mandible",
+   "bone_distance_mm": 7.2
+  }
+ ],
+ "variant": {
+  "body": "female",
+  "verified": false,
+  "method": "see variants/female/README.md"
+ }
+}

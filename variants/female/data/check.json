@@ -1,0 +1,7970 @@
+{
+ "description": "Automatic check of the female display variant (NOT verification). For every point and every WHO proportional-bone ruler on the same body segment that it lies along, the point's position in cun along and across the ruler is measured on the male (panel-agreed) and the female (carried) body. A point that drifted along its primary ruler was moved back to the male cun value and re-projected onto the skin ('corrected'). 'flag': still off by more than 0.3 cun along or 0.5 cun across some ruler. 'chest: needs practitioner': defined by the nipple or intercostal spaces under the breast, which this skin-only model cannot show. 'no ruler': no proportional ruler covers it (many are defined by bony landmarks such as vertebrae); only a practitioner can check these.",
+ "tolerance_cun": {
+  "along": 0.3,
+  "across": 0.5
+ },
+ "summary": {
+  "no ruler": 335,
+  "ok": 202,
+  "flag": 101,
+  "chest: needs practitioner": 32
+ },
+ "corrected": 102,
+ "points": [
+  {
+   "id": "LU1_L",
+   "code": "LU1",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "LU1_R",
+   "code": "LU1",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "LU2_L",
+   "code": "LU2",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "LU2_R",
+   "code": "LU2",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "LU3_L",
+   "code": "LU3",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "upper_arm_ant_axillary_fold_cubital_L",
+   "worst_ruler": "upper_arm_ant_axillary_fold_cubital_L",
+   "cun_along_male": 2.99,
+   "cun_along_female": 2.99,
+   "cun_off_male": 0.08,
+   "cun_off_female": 0.47,
+   "score": 0.77,
+   "status": "ok",
+   "corrected": {
+    "from_cun": 3.42,
+    "to_cun": 2.99,
+    "ruler": "upper_arm_ant_axillary_fold_cubital_L"
+   }
+  },
+  {
+   "id": "LU3_R",
+   "code": "LU3",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "upper_arm_ant_axillary_fold_cubital_R",
+   "worst_ruler": "upper_arm_ant_axillary_fold_cubital_R",
+   "cun_along_male": 2.99,
+   "cun_along_female": 2.99,
+   "cun_off_male": 0.08,
+   "cun_off_female": 0.5,
+   "score": 0.83,
+   "status": "ok",
+   "corrected": {
+    "from_cun": 3.33,
+    "to_cun": 2.99,
+    "ruler": "upper_arm_ant_axillary_fold_cubital_R"
+   }
+  },
+  {
+   "id": "LU4_L",
+   "code": "LU4",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "upper_arm_ant_axillary_fold_cubital_L",
+   "worst_ruler": "upper_arm_ant_axillary_fold_cubital_L",
+   "cun_along_male": 3.73,
+   "cun_along_female": 3.73,
+   "cun_off_male": 0.04,
+   "cun_off_female": 0.56,
+   "score": 1.05,
+   "status": "flag",
+   "corrected": {
+    "from_cun": 4.3,
+    "to_cun": 3.73,
+    "ruler": "upper_arm_ant_axillary_fold_cubital_L"
+   }
+  },
+  {
+   "id": "LU4_R",
+   "code": "LU4",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "upper_arm_ant_axillary_fold_cubital_R",
+   "worst_ruler": "upper_arm_ant_axillary_fold_cubital_R",
+   "cun_along_male": 3.73,
+   "cun_along_female": 3.73,
+   "cun_off_male": 0.04,
+   "cun_off_female": 0.59,
+   "score": 1.1,
+   "status": "flag",
+   "corrected": {
+    "from_cun": 4.18,
+    "to_cun": 3.73,
+    "ruler": "upper_arm_ant_axillary_fold_cubital_R"
+   }
+  },
+  {
+   "id": "LU5_L",
+   "code": "LU5",
+   "rulers": 3,
+   "chest_under_breast": false,
+   "primary_ruler": "forearm_LU5_LU9",
+   "worst_ruler": "forearm_PC3_PC7",
+   "cun_along_male": -0.36,
+   "cun_along_female": -0.02,
+   "cun_off_male": 1.2,
+   "cun_off_female": 2.01,
+   "score": 1.62,
+   "status": "flag"
+  },
+  {
+   "id": "LU5_R",
+   "code": "LU5",
+   "rulers": 3,
+   "chest_under_breast": false,
+   "primary_ruler": "forearm_LU5_LU9",
+   "worst_ruler": "forearm_PC3_PC7",
+   "cun_along_male": -0.36,
+   "cun_along_female": -0.02,
+   "cun_off_male": 1.2,
+   "cun_off_female": 2.01,
+   "score": 1.62,
+   "status": "flag"
+  },
+  {
+   "id": "LU6_L",
+   "code": "LU6",
+   "rulers": 2,
+   "chest_under_breast": false,
+   "primary_ruler": "forearm_LU5_LU9",
+   "worst_ruler": "forearm_LU5_LU9",
+   "cun_along_male": 5.05,
+   "cun_along_female": 5.04,
+   "cun_off_male": 0.41,
+   "cun_off_female": 0.57,
+   "score": 0.32,
+   "status": "ok",
+   "corrected": {
+    "from_cun": 4.61,
+    "to_cun": 5.05,
+    "ruler": "forearm_LU5_LU9"
+   }
+  },
+  {
+   "id": "LU6_R",
+   "code": "LU6",
+   "rulers": 2,
+   "chest_under_breast": false,
+   "primary_ruler": "forearm_LU5_LU9",
+   "worst_ruler": "forearm_LU5_LU9",
+   "cun_along_male": 5.05,
+   "cun_along_female": 5.04,
+   "cun_off_male": 0.41,
+   "cun_off_female": 0.57,
+   "score": 0.32,
+   "status": "ok",
+   "corrected": {
+    "from_cun": 4.61,
+    "to_cun": 5.05,
+    "ruler": "forearm_LU5_LU9"
+   }
+  },
+  {
+   "id": "LU7_L",
+   "code": "LU7",
+   "rulers": 2,
+   "chest_under_breast": false,
+   "primary_ruler": "forearm_LU5_LU9",
+   "worst_ruler": "forearm_LU5_LU9",
+   "cun_along_male": 10.68,
+   "cun_along_female": 10.94,
+   "cun_off_male": 0.72,
+   "cun_off_female": 0.95,
+   "score": 0.86,
+   "status": "ok"
+  },
+  {
+   "id": "LU7_R",
+   "code": "LU7",
+   "rulers": 2,
+   "chest_under_breast": false,
+   "primary_ruler": "forearm_LU5_LU9",
+   "worst_ruler": "forearm_LU5_LU9",
+   "cun_along_male": 10.68,
+   "cun_along_female": 10.94,
+   "cun_off_male": 0.72,
+   "cun_off_female": 0.95,
+   "score": 0.86,
+   "status": "ok"
+  },
+  {
+   "id": "LU8_L",
+   "code": "LU8",
+   "rulers": 2,
+   "chest_under_breast": false,
+   "primary_ruler": "forearm_LU5_LU9",
+   "worst_ruler": "forearm_PC3_PC7",
+   "cun_along_male": 11.24,
+   "cun_along_female": 11.13,
+   "cun_off_male": 1.37,
+   "cun_off_female": 1.31,
+   "score": 0.37,
+   "status": "ok"
+  },
+  {
+   "id": "LU8_R",
+   "code": "LU8",
+   "rulers": 2,
+   "chest_under_breast": false,
+   "primary_ruler": "forearm_LU5_LU9",
+   "worst_ruler": "forearm_PC3_PC7",
+   "cun_along_male": 11.24,
+   "cun_along_female": 11.13,
+   "cun_off_male": 1.37,
+   "cun_off_female": 1.31,
+   "score": 0.37,
+   "status": "ok"
+  },
+  {
+   "id": "LU9_L",
+   "code": "LU9",
+   "rulers": 2,
+   "chest_under_breast": false,
+   "primary_ruler": "forearm_LU5_LU9",
+   "worst_ruler": "forearm_PC3_PC7",
+   "cun_along_male": 12.09,
+   "cun_along_female": 11.86,
+   "cun_off_male": 1.32,
+   "cun_off_female": 1.16,
+   "score": 0.75,
+   "status": "ok"
+  },
+  {
+   "id": "LU9_R",
+   "code": "LU9",
+   "rulers": 2,
+   "chest_under_breast": false,
+   "primary_ruler": "forearm_LU5_LU9",
+   "worst_ruler": "forearm_PC3_PC7",
+   "cun_along_male": 12.09,
+   "cun_along_female": 11.86,
+   "cun_off_male": 1.32,
+   "cun_off_female": 1.16,
+   "score": 0.76,
+   "status": "ok"
+  },
+  {
+   "id": "LU10_L",
+   "code": "LU10",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "LU10_R",
+   "code": "LU10",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "LU11_L",
+   "code": "LU11",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "LU11_R",
+   "code": "LU11",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "LI1_L",
+   "code": "LI1",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "LI1_R",
+   "code": "LI1",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "LI2_L",
+   "code": "LI2",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "LI2_R",
+   "code": "LI2",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "LI3_L",
+   "code": "LI3",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "LI3_R",
+   "code": "LI3",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "LI4_L",
+   "code": "LI4",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "LI4_R",
+   "code": "LI4",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "LI5_L",
+   "code": "LI5",
+   "rulers": 2,
+   "chest_under_breast": false,
+   "primary_ruler": "forearm_LU5_LU9",
+   "worst_ruler": "forearm_LU5_LU9",
+   "cun_along_male": 12.06,
+   "cun_along_female": 12.3,
+   "cun_off_male": 0.71,
+   "cun_off_female": 1.01,
+   "score": 0.8,
+   "status": "ok"
+  },
+  {
+   "id": "LI5_R",
+   "code": "LI5",
+   "rulers": 2,
+   "chest_under_breast": false,
+   "primary_ruler": "forearm_LU5_LU9",
+   "worst_ruler": "forearm_LU5_LU9",
+   "cun_along_male": 12.06,
+   "cun_along_female": 12.3,
+   "cun_off_male": 0.71,
+   "cun_off_female": 1.01,
+   "score": 0.8,
+   "status": "ok"
+  },
+  {
+   "id": "LI6_L",
+   "code": "LI6",
+   "rulers": 2,
+   "chest_under_breast": false,
+   "primary_ruler": "forearm_LU5_LU9",
+   "worst_ruler": "forearm_LU5_LU9",
+   "cun_along_male": 9.23,
+   "cun_along_female": 9.4,
+   "cun_off_male": 1.02,
+   "cun_off_female": 1.26,
+   "score": 0.58,
+   "status": "ok"
+  },
+  {
+   "id": "LI6_R",
+   "code": "LI6",
+   "rulers": 2,
+   "chest_under_breast": false,
+   "primary_ruler": "forearm_LU5_LU9",
+   "worst_ruler": "forearm_LU5_LU9",
+   "cun_along_male": 9.23,
+   "cun_along_female": 9.4,
+   "cun_off_male": 1.02,
+   "cun_off_female": 1.27,
+   "score": 0.58,
+   "status": "ok"
+  },
+  {
+   "id": "LI7_L",
+   "code": "LI7",
+   "rulers": 2,
+   "chest_under_breast": false,
+   "primary_ruler": "forearm_LU5_LU9",
+   "worst_ruler": "forearm_PC3_PC7",
+   "cun_along_male": 7.09,
+   "cun_along_female": 7.1,
+   "cun_off_male": 2.24,
+   "cun_off_female": 2.6,
+   "score": 0.72,
+   "status": "ok"
+  },
+  {
+   "id": "LI7_R",
+   "code": "LI7",
+   "rulers": 2,
+   "chest_under_breast": false,
+   "primary_ruler": "forearm_LU5_LU9",
+   "worst_ruler": "forearm_PC3_PC7",
+   "cun_along_male": 7.09,
+   "cun_along_female": 7.1,
+   "cun_off_male": 2.24,
+   "cun_off_female": 2.6,
+   "score": 0.72,
+   "status": "ok"
+  },
+  {
+   "id": "LI8_L",
+   "code": "LI8",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "forearm_LU5_LU9",
+   "worst_ruler": "forearm_LU5_LU9",
+   "cun_along_male": 4.23,
+   "cun_along_female": 4.23,
+   "cun_off_male": 1.8,
+   "cun_off_female": 1.67,
+   "score": 0.27,
+   "status": "ok",
+   "corrected": {
+    "from_cun": 3.72,
+    "to_cun": 4.23,
+    "ruler": "forearm_LU5_LU9"
+   }
+  },
+  {
+   "id": "LI8_R",
+   "code": "LI8",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "forearm_LU5_LU9",
+   "worst_ruler": "forearm_LU5_LU9",
+   "cun_along_male": 4.23,
+   "cun_along_female": 4.23,
+   "cun_off_male": 1.8,
+   "cun_off_female": 1.67,
+   "score": 0.26,
+   "status": "ok",
+   "corrected": {
+    "from_cun": 3.73,
+    "to_cun": 4.23,
+    "ruler": "forearm_LU5_LU9"
+   }
+  },
+  {
+   "id": "LI9_L",
+   "code": "LI9",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "forearm_LU5_LU9",
+   "worst_ruler": "forearm_LU5_LU9",
+   "cun_along_male": 3.43,
+   "cun_along_female": 3.43,
+   "cun_off_male": 1.87,
+   "cun_off_female": 1.7,
+   "score": 0.33,
+   "status": "ok",
+   "corrected": {
+    "from_cun": 2.82,
+    "to_cun": 3.43,
+    "ruler": "forearm_LU5_LU9"
+   }
+  },
+  {
+   "id": "LI9_R",
+   "code": "LI9",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "forearm_LU5_LU9",
+   "worst_ruler": "forearm_LU5_LU9",
+   "cun_along_male": 3.43,
+   "cun_along_female": 3.43,
+   "cun_off_male": 1.87,
+   "cun_off_female": 1.7,
+   "score": 0.33,
+   "status": "ok",
+   "corrected": {
+    "from_cun": 2.82,
+    "to_cun": 3.43,
+    "ruler": "forearm_LU5_LU9"
+   }
+  },
+  {
+   "id": "LI10_L",
+   "code": "LI10",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "forearm_LU5_LU9",
+   "worst_ruler": "forearm_LU5_LU9",
+   "cun_along_male": 2.13,
+   "cun_along_female": 2.12,
+   "cun_off_male": 1.89,
+   "cun_off_female": 1.7,
+   "score": 0.37,
+   "status": "ok",
+   "corrected": {
+    "from_cun": 1.48,
+    "to_cun": 2.13,
+    "ruler": "forearm_LU5_LU9"
+   }
+  },
+  {
+   "id": "LI10_R",
+   "code": "LI10",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "forearm_LU5_LU9",
+   "worst_ruler": "forearm_LU5_LU9",
+   "cun_along_male": 2.13,
+   "cun_along_female": 2.12,
+   "cun_off_male": 1.89,
+   "cun_off_female": 1.7,
+   "score": 0.37,
+   "status": "ok",
+   "corrected": {
+    "from_cun": 1.48,
+    "to_cun": 2.13,
+    "ruler": "forearm_LU5_LU9"
+   }
+  },
+  {
+   "id": "LI11_L",
+   "code": "LI11",
+   "rulers": 2,
+   "chest_under_breast": false,
+   "primary_ruler": "forearm_LU5_LU9",
+   "worst_ruler": "upper_arm_ant_axillary_fold_cubital_L",
+   "cun_along_male": 9.25,
+   "cun_along_female": 9.23,
+   "cun_off_male": 1.88,
+   "cun_off_female": 1.73,
+   "score": 0.31,
+   "status": "ok",
+   "corrected": {
+    "from_cun": -0.34,
+    "to_cun": 0.08,
+    "ruler": "forearm_LU5_LU9"
+   }
+  },
+  {
+   "id": "LI11_R",
+   "code": "LI11",
+   "rulers": 2,
+   "chest_under_breast": false,
+   "primary_ruler": "forearm_LU5_LU9",
+   "worst_ruler": "forearm_LU5_LU9",
+   "cun_along_male": 0.08,
+   "cun_along_female": 0.07,
+   "cun_off_male": 1.82,
+   "cun_off_female": 1.7,
+   "score": 0.25,
+   "status": "ok",
+   "corrected": {
+    "from_cun": -0.34,
+    "to_cun": 0.08,
+    "ruler": "forearm_LU5_LU9"
+   }
+  },
+  {
+   "id": "LI12_L",
+   "code": "LI12",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "upper_arm_ant_axillary_fold_cubital_L",
+   "worst_ruler": "upper_arm_ant_axillary_fold_cubital_L",
+   "cun_along_male": 8.32,
+   "cun_along_female": 8.31,
+   "cun_off_male": 1.81,
+   "cun_off_female": 1.62,
+   "score": 0.38,
+   "status": "ok",
+   "corrected": {
+    "from_cun": 8.0,
+    "to_cun": 8.32,
+    "ruler": "upper_arm_ant_axillary_fold_cubital_L"
+   }
+  },
+  {
+   "id": "LI12_R",
+   "code": "LI12",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "upper_arm_ant_axillary_fold_cubital_R",
+   "worst_ruler": "upper_arm_ant_axillary_fold_cubital_R",
+   "cun_along_male": 8.32,
+   "cun_along_female": 8.31,
+   "cun_off_male": 1.81,
+   "cun_off_female": 1.66,
+   "score": 0.31,
+   "status": "ok",
+   "corrected": {
+    "from_cun": 7.97,
+    "to_cun": 8.32,
+    "ruler": "upper_arm_ant_axillary_fold_cubital_R"
+   }
+  },
+  {
+   "id": "LI13_L",
+   "code": "LI13",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "upper_arm_ant_axillary_fold_cubital_L",
+   "worst_ruler": "upper_arm_ant_axillary_fold_cubital_L",
+   "cun_along_male": 5.7,
+   "cun_along_female": 5.86,
+   "cun_off_male": 1.62,
+   "cun_off_female": 0.99,
+   "score": 1.25,
+   "status": "flag"
+  },
+  {
+   "id": "LI13_R",
+   "code": "LI13",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "upper_arm_ant_axillary_fold_cubital_R",
+   "worst_ruler": "upper_arm_ant_axillary_fold_cubital_R",
+   "cun_along_male": 5.7,
+   "cun_along_female": 5.78,
+   "cun_off_male": 1.62,
+   "cun_off_female": 1.0,
+   "score": 1.22,
+   "status": "flag"
+  },
+  {
+   "id": "LI14_L",
+   "code": "LI14",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "upper_arm_ant_axillary_fold_cubital_L",
+   "worst_ruler": "upper_arm_ant_axillary_fold_cubital_L",
+   "cun_along_male": 1.25,
+   "cun_along_female": 1.35,
+   "cun_off_male": 1.13,
+   "cun_off_female": 0.92,
+   "score": 0.42,
+   "status": "ok"
+  },
+  {
+   "id": "LI14_R",
+   "code": "LI14",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "upper_arm_ant_axillary_fold_cubital_R",
+   "worst_ruler": "upper_arm_ant_axillary_fold_cubital_R",
+   "cun_along_male": 1.25,
+   "cun_along_female": 1.33,
+   "cun_off_male": 1.13,
+   "cun_off_female": 0.89,
+   "score": 0.48,
+   "status": "ok"
+  },
+  {
+   "id": "LI15_L",
+   "code": "LI15",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "LI15_R",
+   "code": "LI15",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "LI16_L",
+   "code": "LI16",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler",
+   "acusim": {
+    "female_gap_mm": 24.6,
+    "male_gap_mm": 16.2
+   }
+  },
+  {
+   "id": "LI16_R",
+   "code": "LI16",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler",
+   "acusim": {
+    "female_gap_mm": 24.6,
+    "male_gap_mm": 16.2
+   }
+  },
+  {
+   "id": "LI17_L",
+   "code": "LI17",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler",
+   "acusim": {
+    "female_gap_mm": 10.1,
+    "male_gap_mm": 12.7
+   }
+  },
+  {
+   "id": "LI17_R",
+   "code": "LI17",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler",
+   "acusim": {
+    "female_gap_mm": 10.1,
+    "male_gap_mm": 12.7
+   }
+  },
+  {
+   "id": "LI18_L",
+   "code": "LI18",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler",
+   "acusim": {
+    "female_gap_mm": 8.5,
+    "male_gap_mm": 6.9
+   }
+  },
+  {
+   "id": "LI18_R",
+   "code": "LI18",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler",
+   "acusim": {
+    "female_gap_mm": 8.5,
+    "male_gap_mm": 6.9
+   }
+  },
+  {
+   "id": "LI19_L",
+   "code": "LI19",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler",
+   "acusim": {
+    "female_gap_mm": 32.1,
+    "male_gap_mm": 25.9
+   }
+  },
+  {
+   "id": "LI19_R",
+   "code": "LI19",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler",
+   "acusim": {
+    "female_gap_mm": 32.1,
+    "male_gap_mm": 25.9
+   }
+  },
+  {
+   "id": "LI20_L",
+   "code": "LI20",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "flag",
+   "acusim": {
+    "female_gap_mm": 22.9,
+    "male_gap_mm": 7.8
+   }
+  },
+  {
+   "id": "LI20_R",
+   "code": "LI20",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "flag",
+   "acusim": {
+    "female_gap_mm": 22.9,
+    "male_gap_mm": 7.8
+   }
+  },
+  {
+   "id": "ST1_L",
+   "code": "ST1",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler",
+   "acusim": {
+    "female_gap_mm": 10.8,
+    "male_gap_mm": 8.4
+   }
+  },
+  {
+   "id": "ST1_R",
+   "code": "ST1",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler",
+   "acusim": {
+    "female_gap_mm": 10.8,
+    "male_gap_mm": 8.4
+   }
+  },
+  {
+   "id": "ST2_L",
+   "code": "ST2",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler",
+   "acusim": {
+    "female_gap_mm": 9.9,
+    "male_gap_mm": 7.9
+   }
+  },
+  {
+   "id": "ST2_R",
+   "code": "ST2",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler",
+   "acusim": {
+    "female_gap_mm": 9.9,
+    "male_gap_mm": 7.9
+   }
+  },
+  {
+   "id": "ST3_L",
+   "code": "ST3",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler",
+   "acusim": {
+    "female_gap_mm": 6.2,
+    "male_gap_mm": 1.9
+   }
+  },
+  {
+   "id": "ST3_R",
+   "code": "ST3",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler",
+   "acusim": {
+    "female_gap_mm": 6.2,
+    "male_gap_mm": 1.9
+   }
+  },
+  {
+   "id": "ST4_L",
+   "code": "ST4",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler",
+   "acusim": {
+    "female_gap_mm": 5.1,
+    "male_gap_mm": 2.2
+   }
+  },
+  {
+   "id": "ST4_R",
+   "code": "ST4",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler",
+   "acusim": {
+    "female_gap_mm": 5.1,
+    "male_gap_mm": 2.2
+   }
+  },
+  {
+   "id": "ST5_L",
+   "code": "ST5",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler",
+   "acusim": {
+    "female_gap_mm": 23.0,
+    "male_gap_mm": 25.9
+   }
+  },
+  {
+   "id": "ST5_R",
+   "code": "ST5",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler",
+   "acusim": {
+    "female_gap_mm": 23.0,
+    "male_gap_mm": 25.9
+   }
+  },
+  {
+   "id": "ST6_L",
+   "code": "ST6",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler",
+   "acusim": {
+    "female_gap_mm": 23.7,
+    "male_gap_mm": 23.6
+   }
+  },
+  {
+   "id": "ST6_R",
+   "code": "ST6",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler",
+   "acusim": {
+    "female_gap_mm": 23.7,
+    "male_gap_mm": 23.6
+   }
+  },
+  {
+   "id": "ST7_L",
+   "code": "ST7",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler",
+   "acusim": {
+    "female_gap_mm": 20.9,
+    "male_gap_mm": 17.2
+   }
+  },
+  {
+   "id": "ST7_R",
+   "code": "ST7",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler",
+   "acusim": {
+    "female_gap_mm": 20.9,
+    "male_gap_mm": 17.2
+   }
+  },
+  {
+   "id": "ST8_L",
+   "code": "ST8",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "head_frontal_hairline_corners",
+   "worst_ruler": "head_frontal_hairline_corners",
+   "cun_along_male": 0.0,
+   "cun_along_female": 0.0,
+   "cun_off_male": 0.0,
+   "cun_off_female": 0.0,
+   "score": 0.0,
+   "status": "ok",
+   "acusim": {
+    "female_gap_mm": 16.6,
+    "male_gap_mm": 12.8
+   }
+  },
+  {
+   "id": "ST8_R",
+   "code": "ST8",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "head_frontal_hairline_corners",
+   "worst_ruler": "head_frontal_hairline_corners",
+   "cun_along_male": 9.0,
+   "cun_along_female": 9.0,
+   "cun_off_male": 0.0,
+   "cun_off_female": 0.0,
+   "score": 0.0,
+   "status": "ok",
+   "acusim": {
+    "female_gap_mm": 16.6,
+    "male_gap_mm": 12.8
+   }
+  },
+  {
+   "id": "ST9_L",
+   "code": "ST9",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler",
+   "acusim": {
+    "female_gap_mm": 14.0,
+    "male_gap_mm": 12.6
+   }
+  },
+  {
+   "id": "ST9_R",
+   "code": "ST9",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler",
+   "acusim": {
+    "female_gap_mm": 14.0,
+    "male_gap_mm": 12.6
+   }
+  },
+  {
+   "id": "ST10_L",
+   "code": "ST10",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler",
+   "acusim": {
+    "female_gap_mm": 15.5,
+    "male_gap_mm": 16.0
+   }
+  },
+  {
+   "id": "ST10_R",
+   "code": "ST10",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler",
+   "acusim": {
+    "female_gap_mm": 15.5,
+    "male_gap_mm": 16.0
+   }
+  },
+  {
+   "id": "ST11_L",
+   "code": "ST11",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "ST11_R",
+   "code": "ST11",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "ST12_L",
+   "code": "ST12",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "ST12_R",
+   "code": "ST12",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "ST13_L",
+   "code": "ST13",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "ST13_R",
+   "code": "ST13",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "ST14_L",
+   "code": "ST14",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "ST14_R",
+   "code": "ST14",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "ST15_L",
+   "code": "ST15",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "ST15_R",
+   "code": "ST15",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "ST16_L",
+   "code": "ST16",
+   "rulers": 1,
+   "chest_under_breast": true,
+   "primary_ruler": "chest_nipples",
+   "worst_ruler": "chest_nipples",
+   "cun_along_male": 0.41,
+   "cun_along_female": 0.64,
+   "cun_off_male": 1.44,
+   "cun_off_female": 1.67,
+   "score": 0.76,
+   "status": "chest: needs practitioner"
+  },
+  {
+   "id": "ST16_R",
+   "code": "ST16",
+   "rulers": 1,
+   "chest_under_breast": true,
+   "primary_ruler": "chest_nipples",
+   "worst_ruler": "chest_nipples",
+   "cun_along_male": 7.59,
+   "cun_along_female": 7.33,
+   "cun_off_male": 1.44,
+   "cun_off_female": 1.66,
+   "score": 0.87,
+   "status": "chest: needs practitioner"
+  },
+  {
+   "id": "ST17_L",
+   "code": "ST17",
+   "rulers": 1,
+   "chest_under_breast": true,
+   "primary_ruler": "chest_nipples",
+   "worst_ruler": "chest_nipples",
+   "cun_along_male": 0.0,
+   "cun_along_female": 0.0,
+   "cun_off_male": 0.0,
+   "cun_off_female": 0.0,
+   "score": 0.0,
+   "status": "chest: needs practitioner"
+  },
+  {
+   "id": "ST17_R",
+   "code": "ST17",
+   "rulers": 1,
+   "chest_under_breast": true,
+   "primary_ruler": "chest_nipples",
+   "worst_ruler": "chest_nipples",
+   "cun_along_male": 8.0,
+   "cun_along_female": 8.0,
+   "cun_off_male": 0.0,
+   "cun_off_female": 0.0,
+   "score": 0.0,
+   "status": "chest: needs practitioner"
+  },
+  {
+   "id": "ST18_L",
+   "code": "ST18",
+   "rulers": 1,
+   "chest_under_breast": true,
+   "primary_ruler": "chest_nipples",
+   "worst_ruler": "chest_nipples",
+   "cun_along_male": 0.21,
+   "cun_along_female": 0.25,
+   "cun_off_male": 1.76,
+   "cun_off_female": 2.0,
+   "score": 0.47,
+   "status": "chest: needs practitioner"
+  },
+  {
+   "id": "ST18_R",
+   "code": "ST18",
+   "rulers": 1,
+   "chest_under_breast": true,
+   "primary_ruler": "chest_nipples",
+   "worst_ruler": "chest_nipples",
+   "cun_along_male": 7.79,
+   "cun_along_female": 7.71,
+   "cun_off_male": 1.76,
+   "cun_off_female": 2.05,
+   "score": 0.58,
+   "status": "chest: needs practitioner"
+  },
+  {
+   "id": "ST19_L",
+   "code": "ST19",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "abdomen_xiphisternal_umbilicus",
+   "worst_ruler": "abdomen_xiphisternal_umbilicus",
+   "cun_along_male": 2.26,
+   "cun_along_female": 2.28,
+   "cun_off_male": 1.99,
+   "cun_off_female": 1.75,
+   "score": 0.49,
+   "status": "ok"
+  },
+  {
+   "id": "ST19_R",
+   "code": "ST19",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "abdomen_xiphisternal_umbilicus",
+   "worst_ruler": "abdomen_xiphisternal_umbilicus",
+   "cun_along_male": 2.26,
+   "cun_along_female": 2.28,
+   "cun_off_male": 1.99,
+   "cun_off_female": 1.71,
+   "score": 0.55,
+   "status": "ok"
+  },
+  {
+   "id": "ST20_L",
+   "code": "ST20",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "abdomen_xiphisternal_umbilicus",
+   "worst_ruler": "abdomen_xiphisternal_umbilicus",
+   "cun_along_male": 3.12,
+   "cun_along_female": 3.21,
+   "cun_off_male": 1.97,
+   "cun_off_female": 1.74,
+   "score": 0.46,
+   "status": "ok"
+  },
+  {
+   "id": "ST20_R",
+   "code": "ST20",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "abdomen_xiphisternal_umbilicus",
+   "worst_ruler": "abdomen_xiphisternal_umbilicus",
+   "cun_along_male": 3.13,
+   "cun_along_female": 3.21,
+   "cun_off_male": 1.96,
+   "cun_off_female": 1.73,
+   "score": 0.47,
+   "status": "ok"
+  },
+  {
+   "id": "ST21_L",
+   "code": "ST21",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "abdomen_xiphisternal_umbilicus",
+   "worst_ruler": "abdomen_xiphisternal_umbilicus",
+   "cun_along_male": 4.13,
+   "cun_along_female": 4.28,
+   "cun_off_male": 1.92,
+   "cun_off_female": 1.64,
+   "score": 0.57,
+   "status": "ok"
+  },
+  {
+   "id": "ST21_R",
+   "code": "ST21",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "abdomen_xiphisternal_umbilicus",
+   "worst_ruler": "abdomen_xiphisternal_umbilicus",
+   "cun_along_male": 4.14,
+   "cun_along_female": 4.28,
+   "cun_off_male": 1.91,
+   "cun_off_female": 1.64,
+   "score": 0.53,
+   "status": "ok"
+  },
+  {
+   "id": "ST22_L",
+   "code": "ST22",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "abdomen_xiphisternal_umbilicus",
+   "worst_ruler": "abdomen_xiphisternal_umbilicus",
+   "cun_along_male": 5.15,
+   "cun_along_female": 5.2,
+   "cun_off_male": 1.85,
+   "cun_off_female": 1.5,
+   "score": 0.7,
+   "status": "ok"
+  },
+  {
+   "id": "ST22_R",
+   "code": "ST22",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "abdomen_xiphisternal_umbilicus",
+   "worst_ruler": "abdomen_xiphisternal_umbilicus",
+   "cun_along_male": 5.16,
+   "cun_along_female": 5.19,
+   "cun_off_male": 1.83,
+   "cun_off_female": 1.54,
+   "score": 0.59,
+   "status": "ok"
+  },
+  {
+   "id": "ST23_L",
+   "code": "ST23",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "abdomen_xiphisternal_umbilicus",
+   "worst_ruler": "abdomen_xiphisternal_umbilicus",
+   "cun_along_male": 6.19,
+   "cun_along_female": 6.15,
+   "cun_off_male": 1.84,
+   "cun_off_female": 1.54,
+   "score": 0.6,
+   "status": "ok"
+  },
+  {
+   "id": "ST23_R",
+   "code": "ST23",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "abdomen_xiphisternal_umbilicus",
+   "worst_ruler": "abdomen_xiphisternal_umbilicus",
+   "cun_along_male": 6.2,
+   "cun_along_female": 6.15,
+   "cun_off_male": 1.82,
+   "cun_off_female": 1.55,
+   "score": 0.54,
+   "status": "ok"
+  },
+  {
+   "id": "ST24_L",
+   "code": "ST24",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "abdomen_xiphisternal_umbilicus",
+   "worst_ruler": "abdomen_xiphisternal_umbilicus",
+   "cun_along_male": 7.15,
+   "cun_along_female": 7.06,
+   "cun_off_male": 1.81,
+   "cun_off_female": 1.67,
+   "score": 0.29,
+   "status": "ok"
+  },
+  {
+   "id": "ST24_R",
+   "code": "ST24",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "abdomen_xiphisternal_umbilicus",
+   "worst_ruler": "abdomen_xiphisternal_umbilicus",
+   "cun_along_male": 7.15,
+   "cun_along_female": 7.05,
+   "cun_off_male": 1.79,
+   "cun_off_female": 1.66,
+   "score": 0.34,
+   "status": "ok"
+  },
+  {
+   "id": "ST25_L",
+   "code": "ST25",
+   "rulers": 2,
+   "chest_under_breast": false,
+   "primary_ruler": "abdomen_umbilicus_pubic",
+   "worst_ruler": "abdomen_xiphisternal_umbilicus",
+   "cun_along_male": 8.05,
+   "cun_along_female": 7.93,
+   "cun_off_male": 1.83,
+   "cun_off_female": 1.77,
+   "score": 0.42,
+   "status": "ok"
+  },
+  {
+   "id": "ST25_R",
+   "code": "ST25",
+   "rulers": 2,
+   "chest_under_breast": false,
+   "primary_ruler": "abdomen_umbilicus_pubic",
+   "worst_ruler": "abdomen_xiphisternal_umbilicus",
+   "cun_along_male": 8.06,
+   "cun_along_female": 7.91,
+   "cun_off_male": 1.8,
+   "cun_off_female": 1.77,
+   "score": 0.51,
+   "status": "ok"
+  },
+  {
+   "id": "ST26_L",
+   "code": "ST26",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "abdomen_umbilicus_pubic",
+   "worst_ruler": "abdomen_umbilicus_pubic",
+   "cun_along_male": 0.92,
+   "cun_along_female": 0.95,
+   "cun_off_male": 1.54,
+   "cun_off_female": 1.51,
+   "score": 0.12,
+   "status": "ok"
+  },
+  {
+   "id": "ST26_R",
+   "code": "ST26",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "abdomen_umbilicus_pubic",
+   "worst_ruler": "abdomen_umbilicus_pubic",
+   "cun_along_male": 0.91,
+   "cun_along_female": 1.02,
+   "cun_off_male": 1.51,
+   "cun_off_female": 1.59,
+   "score": 0.36,
+   "status": "ok"
+  },
+  {
+   "id": "ST27_L",
+   "code": "ST27",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "abdomen_umbilicus_pubic",
+   "worst_ruler": "abdomen_umbilicus_pubic",
+   "cun_along_male": 2.04,
+   "cun_along_female": 2.3,
+   "cun_off_male": 1.52,
+   "cun_off_female": 1.47,
+   "score": 0.85,
+   "status": "ok"
+  },
+  {
+   "id": "ST27_R",
+   "code": "ST27",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "abdomen_umbilicus_pubic",
+   "worst_ruler": "abdomen_umbilicus_pubic",
+   "cun_along_male": 2.04,
+   "cun_along_female": 2.26,
+   "cun_off_male": 1.5,
+   "cun_off_female": 1.58,
+   "score": 0.73,
+   "status": "ok"
+  },
+  {
+   "id": "ST28_L",
+   "code": "ST28",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "abdomen_umbilicus_pubic",
+   "worst_ruler": "abdomen_umbilicus_pubic",
+   "cun_along_male": 2.95,
+   "cun_along_female": 3.2,
+   "cun_off_male": 1.46,
+   "cun_off_female": 1.34,
+   "score": 0.83,
+   "status": "ok"
+  },
+  {
+   "id": "ST28_R",
+   "code": "ST28",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "abdomen_umbilicus_pubic",
+   "worst_ruler": "abdomen_umbilicus_pubic",
+   "cun_along_male": 2.94,
+   "cun_along_female": 3.13,
+   "cun_off_male": 1.45,
+   "cun_off_female": 1.51,
+   "score": 0.64,
+   "status": "ok"
+  },
+  {
+   "id": "ST29_L",
+   "code": "ST29",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "abdomen_umbilicus_pubic",
+   "worst_ruler": "abdomen_umbilicus_pubic",
+   "cun_along_male": 4.16,
+   "cun_along_female": 4.2,
+   "cun_off_male": 1.4,
+   "cun_off_female": 1.43,
+   "score": 0.13,
+   "status": "ok"
+  },
+  {
+   "id": "ST29_R",
+   "code": "ST29",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "abdomen_umbilicus_pubic",
+   "worst_ruler": "abdomen_umbilicus_pubic",
+   "cun_along_male": 4.15,
+   "cun_along_female": 4.18,
+   "cun_off_male": 1.38,
+   "cun_off_female": 1.42,
+   "score": 0.09,
+   "status": "ok"
+  },
+  {
+   "id": "ST30_L",
+   "code": "ST30",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "abdomen_umbilicus_pubic",
+   "worst_ruler": "abdomen_umbilicus_pubic",
+   "cun_along_male": 5.23,
+   "cun_along_female": 5.32,
+   "cun_off_male": 1.25,
+   "cun_off_female": 1.5,
+   "score": 0.5,
+   "status": "ok"
+  },
+  {
+   "id": "ST30_R",
+   "code": "ST30",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "abdomen_umbilicus_pubic",
+   "worst_ruler": "abdomen_umbilicus_pubic",
+   "cun_along_male": 5.23,
+   "cun_along_female": 5.33,
+   "cun_off_male": 1.23,
+   "cun_off_female": 1.44,
+   "score": 0.42,
+   "status": "ok"
+  },
+  {
+   "id": "ST31_L",
+   "code": "ST31",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "ST31_R",
+   "code": "ST31",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "ST32_L",
+   "code": "ST32",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "ST32_R",
+   "code": "ST32",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "ST33_L",
+   "code": "ST33",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "thigh_pubic_patella_base_L",
+   "worst_ruler": "thigh_pubic_patella_base_L",
+   "cun_along_male": 15.45,
+   "cun_along_female": 15.24,
+   "cun_off_male": 2.01,
+   "cun_off_female": 1.66,
+   "score": 0.72,
+   "status": "ok"
+  },
+  {
+   "id": "ST33_R",
+   "code": "ST33",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "thigh_pubic_patella_base_R",
+   "worst_ruler": "thigh_pubic_patella_base_R",
+   "cun_along_male": 15.45,
+   "cun_along_female": 15.25,
+   "cun_off_male": 2.01,
+   "cun_off_female": 1.67,
+   "score": 0.69,
+   "status": "ok"
+  },
+  {
+   "id": "ST34_L",
+   "code": "ST34",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "thigh_pubic_patella_base_L",
+   "worst_ruler": "thigh_pubic_patella_base_L",
+   "cun_along_male": 16.4,
+   "cun_along_female": 16.39,
+   "cun_off_male": 1.75,
+   "cun_off_female": 1.5,
+   "score": 0.5,
+   "status": "ok",
+   "corrected": {
+    "from_cun": 16.0,
+    "to_cun": 16.4,
+    "ruler": "thigh_pubic_patella_base_L"
+   }
+  },
+  {
+   "id": "ST34_R",
+   "code": "ST34",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "thigh_pubic_patella_base_R",
+   "worst_ruler": "thigh_pubic_patella_base_R",
+   "cun_along_male": 16.4,
+   "cun_along_female": 16.39,
+   "cun_off_male": 1.75,
+   "cun_off_female": 1.51,
+   "score": 0.48,
+   "status": "ok",
+   "corrected": {
+    "from_cun": 16.0,
+    "to_cun": 16.4,
+    "ruler": "thigh_pubic_patella_base_R"
+   }
+  },
+  {
+   "id": "ST35_L",
+   "code": "ST35",
+   "rulers": 2,
+   "chest_under_breast": false,
+   "primary_ruler": "knee_SP9_patella_apex_L",
+   "worst_ruler": "knee_SP9_patella_apex_L",
+   "cun_along_male": 2.23,
+   "cun_along_female": 2.52,
+   "cun_off_male": 0.71,
+   "cun_off_female": 0.71,
+   "score": 0.96,
+   "status": "ok"
+  },
+  {
+   "id": "ST35_R",
+   "code": "ST35",
+   "rulers": 2,
+   "chest_under_breast": false,
+   "primary_ruler": "knee_SP9_patella_apex_R",
+   "worst_ruler": "knee_SP9_patella_apex_R",
+   "cun_along_male": 2.23,
+   "cun_along_female": 2.52,
+   "cun_off_male": 0.71,
+   "cun_off_female": 0.72,
+   "score": 0.96,
+   "status": "ok"
+  },
+  {
+   "id": "ST36_L",
+   "code": "ST36",
+   "rulers": 2,
+   "chest_under_breast": false,
+   "primary_ruler": "knee_SP9_patella_apex_L",
+   "worst_ruler": "knee_SP9_patella_apex_L",
+   "cun_along_male": 1.44,
+   "cun_along_female": 1.58,
+   "cun_off_male": 1.35,
+   "cun_off_female": 1.92,
+   "score": 1.14,
+   "status": "flag"
+  },
+  {
+   "id": "ST36_R",
+   "code": "ST36",
+   "rulers": 2,
+   "chest_under_breast": false,
+   "primary_ruler": "knee_SP9_patella_apex_R",
+   "worst_ruler": "knee_SP9_patella_apex_R",
+   "cun_along_male": 1.44,
+   "cun_along_female": 1.6,
+   "cun_off_male": 1.35,
+   "cun_off_female": 1.9,
+   "score": 1.1,
+   "status": "flag"
+  },
+  {
+   "id": "ST37_L",
+   "code": "ST37",
+   "rulers": 2,
+   "chest_under_breast": false,
+   "primary_ruler": "leg_patella_apex_med_malleolus_L",
+   "worst_ruler": "knee_SP9_patella_apex_L",
+   "cun_along_male": 0.84,
+   "cun_along_female": 0.51,
+   "cun_off_male": 2.48,
+   "cun_off_female": 3.32,
+   "score": 1.68,
+   "status": "flag"
+  },
+  {
+   "id": "ST37_R",
+   "code": "ST37",
+   "rulers": 2,
+   "chest_under_breast": false,
+   "primary_ruler": "leg_patella_apex_med_malleolus_R",
+   "worst_ruler": "knee_SP9_patella_apex_R",
+   "cun_along_male": 0.84,
+   "cun_along_female": 0.55,
+   "cun_off_male": 2.48,
+   "cun_off_female": 3.26,
+   "score": 1.57,
+   "status": "flag"
+  },
+  {
+   "id": "ST38_L",
+   "code": "ST38",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "leg_patella_apex_med_malleolus_L",
+   "worst_ruler": "leg_patella_apex_med_malleolus_L",
+   "cun_along_male": 7.08,
+   "cun_along_female": 7.14,
+   "cun_off_male": 1.86,
+   "cun_off_female": 1.96,
+   "score": 0.21,
+   "status": "ok"
+  },
+  {
+   "id": "ST38_R",
+   "code": "ST38",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "leg_patella_apex_med_malleolus_R",
+   "worst_ruler": "leg_patella_apex_med_malleolus_R",
+   "cun_along_male": 7.08,
+   "cun_along_female": 7.04,
+   "cun_off_male": 1.86,
+   "cun_off_female": 1.95,
+   "score": 0.18,
+   "status": "ok"
+  },
+  {
+   "id": "ST39_L",
+   "code": "ST39",
+   "rulers": 2,
+   "chest_under_breast": false,
+   "primary_ruler": "leg_patella_apex_med_malleolus_L",
+   "worst_ruler": "leg_popliteal_lat_malleolus_L",
+   "cun_along_male": 9.09,
+   "cun_along_female": 9.41,
+   "cun_off_male": 2.3,
+   "cun_off_female": 2.18,
+   "score": 1.05,
+   "status": "flag"
+  },
+  {
+   "id": "ST39_R",
+   "code": "ST39",
+   "rulers": 2,
+   "chest_under_breast": false,
+   "primary_ruler": "leg_patella_apex_med_malleolus_R",
+   "worst_ruler": "leg_popliteal_lat_malleolus_R",
+   "cun_along_male": 9.09,
+   "cun_along_female": 9.31,
+   "cun_off_male": 2.3,
+   "cun_off_female": 2.2,
+   "score": 0.74,
+   "status": "ok"
+  },
+  {
+   "id": "ST40_L",
+   "code": "ST40",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "leg_popliteal_lat_malleolus_L",
+   "worst_ruler": "leg_popliteal_lat_malleolus_L",
+   "cun_along_male": 8.38,
+   "cun_along_female": 8.67,
+   "cun_off_male": 2.24,
+   "cun_off_female": 2.06,
+   "score": 0.97,
+   "status": "ok"
+  },
+  {
+   "id": "ST40_R",
+   "code": "ST40",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "leg_popliteal_lat_malleolus_R",
+   "worst_ruler": "leg_popliteal_lat_malleolus_R",
+   "cun_along_male": 8.38,
+   "cun_along_female": 8.39,
+   "cun_off_male": 2.24,
+   "cun_off_female": 2.14,
+   "score": 0.19,
+   "status": "ok",
+   "corrected": {
+    "from_cun": 8.71,
+    "to_cun": 8.38,
+    "ruler": "leg_popliteal_lat_malleolus_R"
+   }
+  },
+  {
+   "id": "ST41_L",
+   "code": "ST41",
+   "rulers": 2,
+   "chest_under_breast": false,
+   "primary_ruler": "leg_popliteal_lat_malleolus_L",
+   "worst_ruler": "leg_popliteal_lat_malleolus_L",
+   "cun_along_male": 14.93,
+   "cun_along_female": 15.23,
+   "cun_off_male": 2.3,
+   "cun_off_female": 1.97,
+   "score": 0.98,
+   "status": "ok"
+  },
+  {
+   "id": "ST41_R",
+   "code": "ST41",
+   "rulers": 2,
+   "chest_under_breast": false,
+   "primary_ruler": "leg_popliteal_lat_malleolus_R",
+   "worst_ruler": "foot_med_malleolus_sole_R",
+   "cun_along_male": 0.02,
+   "cun_along_female": -0.03,
+   "cun_off_male": 2.34,
+   "cun_off_female": 1.86,
+   "score": 0.96,
+   "status": "ok",
+   "corrected": {
+    "from_cun": 15.33,
+    "to_cun": 14.93,
+    "ruler": "leg_popliteal_lat_malleolus_R"
+   }
+  },
+  {
+   "id": "ST42_L",
+   "code": "ST42",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "ST42_R",
+   "code": "ST42",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "ST43_L",
+   "code": "ST43",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "ST43_R",
+   "code": "ST43",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "ST44_L",
+   "code": "ST44",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "ST44_R",
+   "code": "ST44",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "ST45_L",
+   "code": "ST45",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "ST45_R",
+   "code": "ST45",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "SP1_L",
+   "code": "SP1",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "SP1_R",
+   "code": "SP1",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "SP2_L",
+   "code": "SP2",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "SP2_R",
+   "code": "SP2",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "SP3_L",
+   "code": "SP3",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "SP3_R",
+   "code": "SP3",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "SP4_L",
+   "code": "SP4",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "SP4_R",
+   "code": "SP4",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "SP5_L",
+   "code": "SP5",
+   "rulers": 2,
+   "chest_under_breast": false,
+   "primary_ruler": "foot_med_malleolus_sole_L",
+   "worst_ruler": "leg_patella_apex_med_malleolus_L",
+   "cun_along_male": 15.48,
+   "cun_along_female": 15.25,
+   "cun_off_male": 1.16,
+   "cun_off_female": 1.44,
+   "score": 0.77,
+   "status": "ok",
+   "corrected": {
+    "from_cun": 1.36,
+    "to_cun": 0.64,
+    "ruler": "foot_med_malleolus_sole_L"
+   }
+  },
+  {
+   "id": "SP5_R",
+   "code": "SP5",
+   "rulers": 2,
+   "chest_under_breast": false,
+   "primary_ruler": "foot_med_malleolus_sole_R",
+   "worst_ruler": "leg_patella_apex_med_malleolus_R",
+   "cun_along_male": 15.48,
+   "cun_along_female": 15.27,
+   "cun_off_male": 1.16,
+   "cun_off_female": 1.45,
+   "score": 0.73,
+   "status": "ok",
+   "corrected": {
+    "from_cun": 1.36,
+    "to_cun": 0.64,
+    "ruler": "foot_med_malleolus_sole_R"
+   }
+  },
+  {
+   "id": "SP6_L",
+   "code": "SP6",
+   "rulers": 3,
+   "chest_under_breast": false,
+   "primary_ruler": "leg_SP9_KI3",
+   "worst_ruler": "leg_patella_apex_med_malleolus_L",
+   "cun_along_male": 11.71,
+   "cun_along_female": 11.48,
+   "cun_off_male": 1.03,
+   "cun_off_female": 0.4,
+   "score": 1.26,
+   "status": "flag",
+   "corrected": {
+    "from_cun": 8.59,
+    "to_cun": 9.57,
+    "ruler": "leg_SP9_KI3"
+   }
+  },
+  {
+   "id": "SP6_R",
+   "code": "SP6",
+   "rulers": 3,
+   "chest_under_breast": false,
+   "primary_ruler": "leg_SP9_KI3",
+   "worst_ruler": "leg_patella_apex_med_malleolus_R",
+   "cun_along_male": 11.71,
+   "cun_along_female": 11.48,
+   "cun_off_male": 1.03,
+   "cun_off_female": 0.43,
+   "score": 1.2,
+   "status": "flag",
+   "corrected": {
+    "from_cun": 8.53,
+    "to_cun": 9.57,
+    "ruler": "leg_SP9_KI3"
+   }
+  },
+  {
+   "id": "SP7_L",
+   "code": "SP7",
+   "rulers": 2,
+   "chest_under_breast": false,
+   "primary_ruler": "leg_SP9_KI3",
+   "worst_ruler": "leg_patella_apex_med_malleolus_L",
+   "cun_along_male": 9.13,
+   "cun_along_female": 8.82,
+   "cun_off_male": 1.55,
+   "cun_off_female": 0.51,
+   "score": 2.07,
+   "status": "flag",
+   "corrected": {
+    "from_cun": 6.3,
+    "to_cun": 6.89,
+    "ruler": "leg_SP9_KI3"
+   }
+  },
+  {
+   "id": "SP7_R",
+   "code": "SP7",
+   "rulers": 2,
+   "chest_under_breast": false,
+   "primary_ruler": "leg_SP9_KI3",
+   "worst_ruler": "leg_patella_apex_med_malleolus_R",
+   "cun_along_male": 9.13,
+   "cun_along_female": 8.82,
+   "cun_off_male": 1.55,
+   "cun_off_female": 0.5,
+   "score": 2.1,
+   "status": "flag",
+   "corrected": {
+    "from_cun": 6.38,
+    "to_cun": 6.89,
+    "ruler": "leg_SP9_KI3"
+   }
+  },
+  {
+   "id": "SP8_L",
+   "code": "SP8",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "leg_SP9_KI3",
+   "worst_ruler": "leg_SP9_KI3",
+   "cun_along_male": 2.98,
+   "cun_along_female": 3.15,
+   "cun_off_male": 0.56,
+   "cun_off_female": 0.69,
+   "score": 0.57,
+   "status": "ok"
+  },
+  {
+   "id": "SP8_R",
+   "code": "SP8",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "leg_SP9_KI3",
+   "worst_ruler": "leg_SP9_KI3",
+   "cun_along_male": 2.98,
+   "cun_along_female": 3.2,
+   "cun_off_male": 0.56,
+   "cun_off_female": 0.72,
+   "score": 0.74,
+   "status": "ok"
+  },
+  {
+   "id": "SP9_L",
+   "code": "SP9",
+   "rulers": 2,
+   "chest_under_breast": false,
+   "primary_ruler": "knee_SP9_patella_apex_L",
+   "worst_ruler": "knee_SP9_patella_apex_L",
+   "cun_along_male": 0.0,
+   "cun_along_female": 0.0,
+   "cun_off_male": 0.0,
+   "cun_off_female": 0.0,
+   "score": 0.0,
+   "status": "ok"
+  },
+  {
+   "id": "SP9_R",
+   "code": "SP9",
+   "rulers": 2,
+   "chest_under_breast": false,
+   "primary_ruler": "knee_SP9_patella_apex_R",
+   "worst_ruler": "knee_SP9_patella_apex_R",
+   "cun_along_male": 0.0,
+   "cun_along_female": 0.0,
+   "cun_off_male": 0.0,
+   "cun_off_female": 0.0,
+   "score": 0.0,
+   "status": "ok"
+  },
+  {
+   "id": "SP10_L",
+   "code": "SP10",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "thigh_pubic_patella_base_L",
+   "worst_ruler": "thigh_pubic_patella_base_L",
+   "cun_along_male": 16.07,
+   "cun_along_female": 16.08,
+   "cun_off_male": 0.61,
+   "cun_off_female": 0.6,
+   "score": 0.01,
+   "status": "ok",
+   "corrected": {
+    "from_cun": 16.8,
+    "to_cun": 16.07,
+    "ruler": "thigh_pubic_patella_base_L"
+   }
+  },
+  {
+   "id": "SP10_R",
+   "code": "SP10",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "thigh_pubic_patella_base_R",
+   "worst_ruler": "thigh_pubic_patella_base_R",
+   "cun_along_male": 16.07,
+   "cun_along_female": 16.08,
+   "cun_off_male": 0.61,
+   "cun_off_female": 0.6,
+   "score": 0.02,
+   "status": "ok",
+   "corrected": {
+    "from_cun": 16.82,
+    "to_cun": 16.07,
+    "ruler": "thigh_pubic_patella_base_R"
+   }
+  },
+  {
+   "id": "SP11_L",
+   "code": "SP11",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "thigh_pubic_patella_base_L",
+   "worst_ruler": "thigh_pubic_patella_base_L",
+   "cun_along_male": 8.31,
+   "cun_along_female": 8.31,
+   "cun_off_male": 1.16,
+   "cun_off_female": 1.65,
+   "score": 0.97,
+   "status": "ok",
+   "corrected": {
+    "from_cun": 9.99,
+    "to_cun": 8.31,
+    "ruler": "thigh_pubic_patella_base_L"
+   }
+  },
+  {
+   "id": "SP11_R",
+   "code": "SP11",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "thigh_pubic_patella_base_R",
+   "worst_ruler": "thigh_pubic_patella_base_R",
+   "cun_along_male": 8.31,
+   "cun_along_female": 8.31,
+   "cun_off_male": 1.16,
+   "cun_off_female": 1.65,
+   "score": 0.99,
+   "status": "ok",
+   "corrected": {
+    "from_cun": 9.99,
+    "to_cun": 8.31,
+    "ruler": "thigh_pubic_patella_base_R"
+   }
+  },
+  {
+   "id": "SP12_L",
+   "code": "SP12",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "abdomen_umbilicus_pubic",
+   "worst_ruler": "abdomen_umbilicus_pubic",
+   "cun_along_male": 5.13,
+   "cun_along_female": 5.26,
+   "cun_off_male": 2.19,
+   "cun_off_female": 2.21,
+   "score": 0.45,
+   "status": "ok"
+  },
+  {
+   "id": "SP12_R",
+   "code": "SP12",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "abdomen_umbilicus_pubic",
+   "worst_ruler": "abdomen_umbilicus_pubic",
+   "cun_along_male": 5.13,
+   "cun_along_female": 5.27,
+   "cun_off_male": 2.17,
+   "cun_off_female": 2.19,
+   "score": 0.48,
+   "status": "ok"
+  },
+  {
+   "id": "SP13_L",
+   "code": "SP13",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "SP13_R",
+   "code": "SP13",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "SP14_L",
+   "code": "SP14",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "SP14_R",
+   "code": "SP14",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "SP15_L",
+   "code": "SP15",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "SP15_R",
+   "code": "SP15",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "SP16_L",
+   "code": "SP16",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "SP16_R",
+   "code": "SP16",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "SP17_L",
+   "code": "SP17",
+   "rulers": 0,
+   "chest_under_breast": true,
+   "status": "chest: needs practitioner"
+  },
+  {
+   "id": "SP17_R",
+   "code": "SP17",
+   "rulers": 0,
+   "chest_under_breast": true,
+   "status": "chest: needs practitioner"
+  },
+  {
+   "id": "SP18_L",
+   "code": "SP18",
+   "rulers": 0,
+   "chest_under_breast": true,
+   "status": "chest: needs practitioner"
+  },
+  {
+   "id": "SP18_R",
+   "code": "SP18",
+   "rulers": 0,
+   "chest_under_breast": true,
+   "status": "chest: needs practitioner"
+  },
+  {
+   "id": "SP19_L",
+   "code": "SP19",
+   "rulers": 0,
+   "chest_under_breast": true,
+   "status": "chest: needs practitioner"
+  },
+  {
+   "id": "SP19_R",
+   "code": "SP19",
+   "rulers": 0,
+   "chest_under_breast": true,
+   "status": "chest: needs practitioner"
+  },
+  {
+   "id": "SP20_L",
+   "code": "SP20",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "SP20_R",
+   "code": "SP20",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "SP21_L",
+   "code": "SP21",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "SP21_R",
+   "code": "SP21",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "HT1_L",
+   "code": "HT1",
+   "rulers": 0,
+   "chest_under_breast": true,
+   "status": "chest: needs practitioner"
+  },
+  {
+   "id": "HT1_R",
+   "code": "HT1",
+   "rulers": 0,
+   "chest_under_breast": true,
+   "status": "chest: needs practitioner"
+  },
+  {
+   "id": "HT2_L",
+   "code": "HT2",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "HT2_R",
+   "code": "HT2",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "HT3_L",
+   "code": "HT3",
+   "rulers": 3,
+   "chest_under_breast": false,
+   "primary_ruler": "forearm_PC3_PC7",
+   "worst_ruler": "upper_arm_ant_axillary_fold_cubital_L",
+   "cun_along_male": 9.38,
+   "cun_along_female": 9.12,
+   "cun_off_male": 2.42,
+   "cun_off_female": 3.2,
+   "score": 1.56,
+   "status": "flag"
+  },
+  {
+   "id": "HT3_R",
+   "code": "HT3",
+   "rulers": 3,
+   "chest_under_breast": false,
+   "primary_ruler": "forearm_PC3_PC7",
+   "worst_ruler": "upper_arm_ant_axillary_fold_cubital_R",
+   "cun_along_male": 9.38,
+   "cun_along_female": 9.11,
+   "cun_off_male": 2.42,
+   "cun_off_female": 3.28,
+   "score": 1.72,
+   "status": "flag"
+  },
+  {
+   "id": "HT4_L",
+   "code": "HT4",
+   "rulers": 2,
+   "chest_under_breast": false,
+   "primary_ruler": "forearm_PC3_PC7",
+   "worst_ruler": "forearm_LU5_LU9",
+   "cun_along_male": 10.51,
+   "cun_along_female": 11.02,
+   "cun_off_male": 2.31,
+   "cun_off_female": 1.79,
+   "score": 1.68,
+   "status": "flag"
+  },
+  {
+   "id": "HT4_R",
+   "code": "HT4",
+   "rulers": 2,
+   "chest_under_breast": false,
+   "primary_ruler": "forearm_PC3_PC7",
+   "worst_ruler": "forearm_LU5_LU9",
+   "cun_along_male": 10.51,
+   "cun_along_female": 11.02,
+   "cun_off_male": 2.31,
+   "cun_off_female": 1.79,
+   "score": 1.68,
+   "status": "flag"
+  },
+  {
+   "id": "HT5_L",
+   "code": "HT5",
+   "rulers": 2,
+   "chest_under_breast": false,
+   "primary_ruler": "forearm_PC3_PC7",
+   "worst_ruler": "forearm_LU5_LU9",
+   "cun_along_male": 10.98,
+   "cun_along_female": 11.53,
+   "cun_off_male": 2.31,
+   "cun_off_female": 1.74,
+   "score": 1.84,
+   "status": "flag"
+  },
+  {
+   "id": "HT5_R",
+   "code": "HT5",
+   "rulers": 2,
+   "chest_under_breast": false,
+   "primary_ruler": "forearm_PC3_PC7",
+   "worst_ruler": "forearm_LU5_LU9",
+   "cun_along_male": 10.98,
+   "cun_along_female": 11.53,
+   "cun_off_male": 2.31,
+   "cun_off_female": 1.74,
+   "score": 1.84,
+   "status": "flag"
+  },
+  {
+   "id": "HT6_L",
+   "code": "HT6",
+   "rulers": 2,
+   "chest_under_breast": false,
+   "primary_ruler": "forearm_PC3_PC7",
+   "worst_ruler": "forearm_LU5_LU9",
+   "cun_along_male": 11.38,
+   "cun_along_female": 11.94,
+   "cun_off_male": 2.31,
+   "cun_off_female": 1.75,
+   "score": 1.89,
+   "status": "flag"
+  },
+  {
+   "id": "HT6_R",
+   "code": "HT6",
+   "rulers": 2,
+   "chest_under_breast": false,
+   "primary_ruler": "forearm_PC3_PC7",
+   "worst_ruler": "forearm_LU5_LU9",
+   "cun_along_male": 11.38,
+   "cun_along_female": 11.94,
+   "cun_off_male": 2.31,
+   "cun_off_female": 1.75,
+   "score": 1.89,
+   "status": "flag"
+  },
+  {
+   "id": "HT7_L",
+   "code": "HT7",
+   "rulers": 2,
+   "chest_under_breast": false,
+   "primary_ruler": "forearm_PC3_PC7",
+   "worst_ruler": "forearm_LU5_LU9",
+   "cun_along_male": 11.79,
+   "cun_along_female": 12.36,
+   "cun_off_male": 2.33,
+   "cun_off_female": 1.7,
+   "score": 1.9,
+   "status": "flag"
+  },
+  {
+   "id": "HT7_R",
+   "code": "HT7",
+   "rulers": 2,
+   "chest_under_breast": false,
+   "primary_ruler": "forearm_PC3_PC7",
+   "worst_ruler": "forearm_LU5_LU9",
+   "cun_along_male": 11.79,
+   "cun_along_female": 12.36,
+   "cun_off_male": 2.33,
+   "cun_off_female": 1.7,
+   "score": 1.91,
+   "status": "flag"
+  },
+  {
+   "id": "HT8_L",
+   "code": "HT8",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "HT8_R",
+   "code": "HT8",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "HT9_L",
+   "code": "HT9",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "HT9_R",
+   "code": "HT9",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "SI1_L",
+   "code": "SI1",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "SI1_R",
+   "code": "SI1",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "SI2_L",
+   "code": "SI2",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "SI2_R",
+   "code": "SI2",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "SI3_L",
+   "code": "SI3",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "SI3_R",
+   "code": "SI3",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "SI4_L",
+   "code": "SI4",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "SI4_R",
+   "code": "SI4",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "SI5_L",
+   "code": "SI5",
+   "rulers": 2,
+   "chest_under_breast": false,
+   "primary_ruler": "forearm_PC3_PC7",
+   "worst_ruler": "forearm_LU5_LU9",
+   "cun_along_male": 11.99,
+   "cun_along_female": 12.58,
+   "cun_off_male": 2.39,
+   "cun_off_female": 1.67,
+   "score": 1.95,
+   "status": "flag"
+  },
+  {
+   "id": "SI5_R",
+   "code": "SI5",
+   "rulers": 2,
+   "chest_under_breast": false,
+   "primary_ruler": "forearm_PC3_PC7",
+   "worst_ruler": "forearm_LU5_LU9",
+   "cun_along_male": 11.99,
+   "cun_along_female": 12.58,
+   "cun_off_male": 2.39,
+   "cun_off_female": 1.67,
+   "score": 1.95,
+   "status": "flag"
+  },
+  {
+   "id": "SI6_L",
+   "code": "SI6",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "forearm_PC3_PC7",
+   "worst_ruler": "forearm_PC3_PC7",
+   "cun_along_male": 11.23,
+   "cun_along_female": 11.23,
+   "cun_off_male": 2.06,
+   "cun_off_female": 2.3,
+   "score": 0.47,
+   "status": "ok",
+   "corrected": {
+    "from_cun": 11.63,
+    "to_cun": 11.23,
+    "ruler": "forearm_PC3_PC7"
+   }
+  },
+  {
+   "id": "SI6_R",
+   "code": "SI6",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "forearm_PC3_PC7",
+   "worst_ruler": "forearm_PC3_PC7",
+   "cun_along_male": 11.23,
+   "cun_along_female": 11.23,
+   "cun_off_male": 2.06,
+   "cun_off_female": 2.3,
+   "score": 0.47,
+   "status": "ok",
+   "corrected": {
+    "from_cun": 11.63,
+    "to_cun": 11.23,
+    "ruler": "forearm_PC3_PC7"
+   }
+  },
+  {
+   "id": "SI7_L",
+   "code": "SI7",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "forearm_PC3_PC7",
+   "worst_ruler": "forearm_PC3_PC7",
+   "cun_along_male": 6.86,
+   "cun_along_female": 7.07,
+   "cun_off_male": 2.24,
+   "cun_off_female": 2.33,
+   "score": 0.7,
+   "status": "ok"
+  },
+  {
+   "id": "SI7_R",
+   "code": "SI7",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "forearm_PC3_PC7",
+   "worst_ruler": "forearm_PC3_PC7",
+   "cun_along_male": 6.86,
+   "cun_along_female": 7.07,
+   "cun_off_male": 2.24,
+   "cun_off_female": 2.33,
+   "score": 0.69,
+   "status": "ok"
+  },
+  {
+   "id": "SI8_L",
+   "code": "SI8",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "SI8_R",
+   "code": "SI8",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "SI9_L",
+   "code": "SI9",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "SI9_R",
+   "code": "SI9",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "SI10_L",
+   "code": "SI10",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "SI10_R",
+   "code": "SI10",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "SI11_L",
+   "code": "SI11",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "SI11_R",
+   "code": "SI11",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "SI12_L",
+   "code": "SI12",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "SI12_R",
+   "code": "SI12",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "SI13_L",
+   "code": "SI13",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "SI13_R",
+   "code": "SI13",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "SI14_L",
+   "code": "SI14",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler",
+   "acusim": {
+    "female_gap_mm": 16.2,
+    "male_gap_mm": 10.8
+   }
+  },
+  {
+   "id": "SI14_R",
+   "code": "SI14",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler",
+   "acusim": {
+    "female_gap_mm": 16.2,
+    "male_gap_mm": 10.8
+   }
+  },
+  {
+   "id": "SI15_L",
+   "code": "SI15",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler",
+   "acusim": {
+    "female_gap_mm": 10.2,
+    "male_gap_mm": 12.3
+   }
+  },
+  {
+   "id": "SI15_R",
+   "code": "SI15",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler",
+   "acusim": {
+    "female_gap_mm": 10.2,
+    "male_gap_mm": 12.3
+   }
+  },
+  {
+   "id": "SI16_L",
+   "code": "SI16",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler",
+   "acusim": {
+    "female_gap_mm": 13.3,
+    "male_gap_mm": 16.0
+   }
+  },
+  {
+   "id": "SI16_R",
+   "code": "SI16",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler",
+   "acusim": {
+    "female_gap_mm": 13.3,
+    "male_gap_mm": 16.0
+   }
+  },
+  {
+   "id": "SI17_L",
+   "code": "SI17",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler",
+   "acusim": {
+    "female_gap_mm": 5.4,
+    "male_gap_mm": 5.9
+   }
+  },
+  {
+   "id": "SI17_R",
+   "code": "SI17",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler",
+   "acusim": {
+    "female_gap_mm": 5.4,
+    "male_gap_mm": 5.9
+   }
+  },
+  {
+   "id": "SI18_L",
+   "code": "SI18",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler",
+   "acusim": {
+    "female_gap_mm": 13.0,
+    "male_gap_mm": 13.0
+   }
+  },
+  {
+   "id": "SI18_R",
+   "code": "SI18",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler",
+   "acusim": {
+    "female_gap_mm": 13.0,
+    "male_gap_mm": 13.0
+   }
+  },
+  {
+   "id": "SI19_L",
+   "code": "SI19",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler",
+   "acusim": {
+    "female_gap_mm": 19.7,
+    "male_gap_mm": 18.1
+   }
+  },
+  {
+   "id": "SI19_R",
+   "code": "SI19",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler",
+   "acusim": {
+    "female_gap_mm": 19.7,
+    "male_gap_mm": 18.1
+   }
+  },
+  {
+   "id": "BL1_L",
+   "code": "BL1",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler",
+   "acusim": {
+    "female_gap_mm": 7.1,
+    "male_gap_mm": 10.8
+   }
+  },
+  {
+   "id": "BL1_R",
+   "code": "BL1",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler",
+   "acusim": {
+    "female_gap_mm": 7.1,
+    "male_gap_mm": 10.8
+   }
+  },
+  {
+   "id": "BL2_L",
+   "code": "BL2",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "head_glabella_ant_hairline",
+   "worst_ruler": "head_glabella_ant_hairline",
+   "cun_along_male": 0.01,
+   "cun_along_female": -0.19,
+   "cun_off_male": 0.51,
+   "cun_off_female": 0.85,
+   "score": 0.67,
+   "status": "ok",
+   "acusim": {
+    "female_gap_mm": 17.2,
+    "male_gap_mm": 16.6
+   }
+  },
+  {
+   "id": "BL2_R",
+   "code": "BL2",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "head_glabella_ant_hairline",
+   "worst_ruler": "head_glabella_ant_hairline",
+   "cun_along_male": 0.01,
+   "cun_along_female": -0.12,
+   "cun_off_male": 0.51,
+   "cun_off_female": 0.68,
+   "score": 0.43,
+   "status": "ok",
+   "acusim": {
+    "female_gap_mm": 17.2,
+    "male_gap_mm": 16.6
+   }
+  },
+  {
+   "id": "BL3_L",
+   "code": "BL3",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "head_ant_post_hairline",
+   "worst_ruler": "head_ant_post_hairline",
+   "cun_along_male": -0.04,
+   "cun_along_female": -0.08,
+   "cun_off_male": 0.79,
+   "cun_off_female": 0.84,
+   "score": 0.14,
+   "status": "ok",
+   "acusim": {
+    "female_gap_mm": 16.4,
+    "male_gap_mm": 7.2
+   }
+  },
+  {
+   "id": "BL3_R",
+   "code": "BL3",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "head_ant_post_hairline",
+   "worst_ruler": "head_ant_post_hairline",
+   "cun_along_male": -0.04,
+   "cun_along_female": -0.08,
+   "cun_off_male": 0.79,
+   "cun_off_female": 0.84,
+   "score": 0.13,
+   "status": "ok",
+   "acusim": {
+    "female_gap_mm": 16.4,
+    "male_gap_mm": 7.2
+   }
+  },
+  {
+   "id": "BL4_L",
+   "code": "BL4",
+   "rulers": 2,
+   "chest_under_breast": false,
+   "primary_ruler": "head_glabella_ant_hairline",
+   "worst_ruler": "head_glabella_ant_hairline",
+   "cun_along_male": 3.49,
+   "cun_along_female": 3.51,
+   "cun_off_male": 1.28,
+   "cun_off_female": 1.03,
+   "score": 0.49,
+   "status": "ok",
+   "acusim": {
+    "female_gap_mm": 14.0,
+    "male_gap_mm": 6.1
+   }
+  },
+  {
+   "id": "BL4_R",
+   "code": "BL4",
+   "rulers": 2,
+   "chest_under_breast": false,
+   "primary_ruler": "head_glabella_ant_hairline",
+   "worst_ruler": "head_glabella_ant_hairline",
+   "cun_along_male": 3.49,
+   "cun_along_female": 3.51,
+   "cun_off_male": 1.28,
+   "cun_off_female": 1.04,
+   "score": 0.48,
+   "status": "ok",
+   "acusim": {
+    "female_gap_mm": 14.0,
+    "male_gap_mm": 6.1
+   }
+  },
+  {
+   "id": "BL5_L",
+   "code": "BL5",
+   "rulers": 2,
+   "chest_under_breast": false,
+   "primary_ruler": "head_ant_post_hairline",
+   "worst_ruler": "head_frontal_hairline_corners",
+   "cun_along_male": 3.0,
+   "cun_along_female": 3.25,
+   "cun_off_male": 2.36,
+   "cun_off_female": 3.23,
+   "score": 1.75,
+   "status": "flag",
+   "acusim": {
+    "female_gap_mm": 13.6,
+    "male_gap_mm": 5.7
+   }
+  },
+  {
+   "id": "BL5_R",
+   "code": "BL5",
+   "rulers": 2,
+   "chest_under_breast": false,
+   "primary_ruler": "head_ant_post_hairline",
+   "worst_ruler": "head_frontal_hairline_corners",
+   "cun_along_male": 6.0,
+   "cun_along_female": 5.75,
+   "cun_off_male": 2.36,
+   "cun_off_female": 3.23,
+   "score": 1.75,
+   "status": "flag",
+   "acusim": {
+    "female_gap_mm": 13.6,
+    "male_gap_mm": 5.7
+   }
+  },
+  {
+   "id": "BL6_L",
+   "code": "BL6",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler",
+   "acusim": {
+    "female_gap_mm": 15.5,
+    "male_gap_mm": 10.9
+   }
+  },
+  {
+   "id": "BL6_R",
+   "code": "BL6",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler",
+   "acusim": {
+    "female_gap_mm": 15.5,
+    "male_gap_mm": 10.9
+   }
+  },
+  {
+   "id": "BL7_L",
+   "code": "BL7",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler",
+   "acusim": {
+    "female_gap_mm": 13.2,
+    "male_gap_mm": 8.0
+   }
+  },
+  {
+   "id": "BL7_R",
+   "code": "BL7",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler",
+   "acusim": {
+    "female_gap_mm": 13.2,
+    "male_gap_mm": 8.0
+   }
+  },
+  {
+   "id": "BL8_L",
+   "code": "BL8",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler",
+   "acusim": {
+    "female_gap_mm": 8.3,
+    "male_gap_mm": 12.4
+   }
+  },
+  {
+   "id": "BL8_R",
+   "code": "BL8",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler",
+   "acusim": {
+    "female_gap_mm": 8.3,
+    "male_gap_mm": 12.4
+   }
+  },
+  {
+   "id": "BL9_L",
+   "code": "BL9",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler",
+   "acusim": {
+    "female_gap_mm": 13.8,
+    "male_gap_mm": 14.1
+   }
+  },
+  {
+   "id": "BL9_R",
+   "code": "BL9",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler",
+   "acusim": {
+    "female_gap_mm": 13.8,
+    "male_gap_mm": 14.1
+   }
+  },
+  {
+   "id": "BL10_L",
+   "code": "BL10",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "head_ant_post_hairline",
+   "worst_ruler": "head_ant_post_hairline",
+   "cun_along_male": 11.38,
+   "cun_along_female": 11.34,
+   "cun_off_male": 1.4,
+   "cun_off_female": 1.08,
+   "score": 0.63,
+   "status": "ok",
+   "acusim": {
+    "female_gap_mm": 26.0,
+    "male_gap_mm": 17.7
+   }
+  },
+  {
+   "id": "BL10_R",
+   "code": "BL10",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "head_ant_post_hairline",
+   "worst_ruler": "head_ant_post_hairline",
+   "cun_along_male": 11.38,
+   "cun_along_female": 11.34,
+   "cun_off_male": 1.45,
+   "cun_off_female": 1.13,
+   "score": 0.65,
+   "status": "ok",
+   "acusim": {
+    "female_gap_mm": 26.0,
+    "male_gap_mm": 17.7
+   }
+  },
+  {
+   "id": "BL11_L",
+   "code": "BL11",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler",
+   "acusim": {
+    "female_gap_mm": 9.9,
+    "male_gap_mm": 7.2
+   }
+  },
+  {
+   "id": "BL11_R",
+   "code": "BL11",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler",
+   "acusim": {
+    "female_gap_mm": 9.9,
+    "male_gap_mm": 7.2
+   }
+  },
+  {
+   "id": "BL12_L",
+   "code": "BL12",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "BL12_R",
+   "code": "BL12",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "BL13_L",
+   "code": "BL13",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "BL13_R",
+   "code": "BL13",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "BL14_L",
+   "code": "BL14",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "back_scapular_medial_borders",
+   "worst_ruler": "back_scapular_medial_borders",
+   "cun_along_male": 1.55,
+   "cun_along_female": 1.5,
+   "cun_off_male": 1.5,
+   "cun_off_female": 1.48,
+   "score": 0.18,
+   "status": "ok"
+  },
+  {
+   "id": "BL14_R",
+   "code": "BL14",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "back_scapular_medial_borders",
+   "worst_ruler": "back_scapular_medial_borders",
+   "cun_along_male": 4.45,
+   "cun_along_female": 4.5,
+   "cun_off_male": 1.5,
+   "cun_off_female": 1.48,
+   "score": 0.18,
+   "status": "ok"
+  },
+  {
+   "id": "BL15_L",
+   "code": "BL15",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "back_scapular_medial_borders",
+   "worst_ruler": "back_scapular_medial_borders",
+   "cun_along_male": 1.56,
+   "cun_along_female": 1.64,
+   "cun_off_male": 0.2,
+   "cun_off_female": 0.43,
+   "score": 0.45,
+   "status": "ok"
+  },
+  {
+   "id": "BL15_R",
+   "code": "BL15",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "back_scapular_medial_borders",
+   "worst_ruler": "back_scapular_medial_borders",
+   "cun_along_male": 4.44,
+   "cun_along_female": 4.36,
+   "cun_off_male": 0.2,
+   "cun_off_female": 0.43,
+   "score": 0.45,
+   "status": "ok"
+  },
+  {
+   "id": "BL16_L",
+   "code": "BL16",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "back_scapular_medial_borders",
+   "worst_ruler": "back_scapular_medial_borders",
+   "cun_along_male": 1.53,
+   "cun_along_female": 1.7,
+   "cun_off_male": 1.54,
+   "cun_off_female": 2.21,
+   "score": 1.35,
+   "status": "flag"
+  },
+  {
+   "id": "BL16_R",
+   "code": "BL16",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "back_scapular_medial_borders",
+   "worst_ruler": "back_scapular_medial_borders",
+   "cun_along_male": 4.47,
+   "cun_along_female": 4.3,
+   "cun_off_male": 1.54,
+   "cun_off_female": 2.21,
+   "score": 1.35,
+   "status": "flag"
+  },
+  {
+   "id": "BL17_L",
+   "code": "BL17",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "BL17_R",
+   "code": "BL17",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "BL18_L",
+   "code": "BL18",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "BL18_R",
+   "code": "BL18",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "BL19_L",
+   "code": "BL19",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "BL19_R",
+   "code": "BL19",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "BL20_L",
+   "code": "BL20",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "BL20_R",
+   "code": "BL20",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "BL21_L",
+   "code": "BL21",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "BL21_R",
+   "code": "BL21",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "BL22_L",
+   "code": "BL22",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "BL22_R",
+   "code": "BL22",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "BL23_L",
+   "code": "BL23",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "BL23_R",
+   "code": "BL23",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "BL24_L",
+   "code": "BL24",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "BL24_R",
+   "code": "BL24",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "BL25_L",
+   "code": "BL25",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "BL25_R",
+   "code": "BL25",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "BL26_L",
+   "code": "BL26",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "BL26_R",
+   "code": "BL26",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "BL27_L",
+   "code": "BL27",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "BL27_R",
+   "code": "BL27",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "BL28_L",
+   "code": "BL28",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "BL28_R",
+   "code": "BL28",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "BL29_L",
+   "code": "BL29",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "BL29_R",
+   "code": "BL29",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "BL30_L",
+   "code": "BL30",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "BL30_R",
+   "code": "BL30",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "BL31_L",
+   "code": "BL31",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "BL31_R",
+   "code": "BL31",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "BL32_L",
+   "code": "BL32",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "BL32_R",
+   "code": "BL32",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "BL33_L",
+   "code": "BL33",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "BL33_R",
+   "code": "BL33",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "BL34_L",
+   "code": "BL34",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "BL34_R",
+   "code": "BL34",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "BL35_L",
+   "code": "BL35",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "BL35_R",
+   "code": "BL35",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "BL36_L",
+   "code": "BL36",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "BL36_R",
+   "code": "BL36",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "BL37_L",
+   "code": "BL37",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "thigh_gluteal_popliteal",
+   "worst_ruler": "thigh_gluteal_popliteal",
+   "cun_along_male": 6.12,
+   "cun_along_female": 6.13,
+   "cun_off_male": 0.23,
+   "cun_off_female": 0.78,
+   "score": 1.09,
+   "status": "flag",
+   "corrected": {
+    "from_cun": 9.5,
+    "to_cun": 6.12,
+    "ruler": "thigh_gluteal_popliteal"
+   }
+  },
+  {
+   "id": "BL37_R",
+   "code": "BL37",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "thigh_gluteal_popliteal",
+   "worst_ruler": "thigh_gluteal_popliteal",
+   "cun_along_male": 6.12,
+   "cun_along_female": 6.12,
+   "cun_off_male": 0.23,
+   "cun_off_female": 0.8,
+   "score": 1.14,
+   "status": "flag",
+   "corrected": {
+    "from_cun": 9.68,
+    "to_cun": 6.12,
+    "ruler": "thigh_gluteal_popliteal"
+   }
+  },
+  {
+   "id": "BL38_L",
+   "code": "BL38",
+   "rulers": 3,
+   "chest_under_breast": false,
+   "primary_ruler": "thigh_greater_trochanter_popliteal_L",
+   "worst_ruler": "knee_SP9_patella_apex_L",
+   "cun_along_male": 0.76,
+   "cun_along_female": 1.36,
+   "cun_off_male": 2.16,
+   "cun_off_female": 2.67,
+   "score": 2.0,
+   "status": "flag",
+   "corrected": {
+    "from_cun": 17.43,
+    "to_cun": 17.87,
+    "ruler": "thigh_greater_trochanter_popliteal_L"
+   }
+  },
+  {
+   "id": "BL38_R",
+   "code": "BL38",
+   "rulers": 3,
+   "chest_under_breast": false,
+   "primary_ruler": "thigh_greater_trochanter_popliteal_R",
+   "worst_ruler": "knee_SP9_patella_apex_R",
+   "cun_along_male": 0.76,
+   "cun_along_female": 1.55,
+   "cun_off_male": 2.16,
+   "cun_off_female": 2.75,
+   "score": 2.64,
+   "status": "flag"
+  },
+  {
+   "id": "BL39_L",
+   "code": "BL39",
+   "rulers": 4,
+   "chest_under_breast": false,
+   "primary_ruler": "leg_popliteal_lat_malleolus_L",
+   "worst_ruler": "knee_SP9_patella_apex_L",
+   "cun_along_male": 0.61,
+   "cun_along_female": 1.45,
+   "cun_off_male": 2.01,
+   "cun_off_female": 2.75,
+   "score": 2.8,
+   "status": "flag"
+  },
+  {
+   "id": "BL39_R",
+   "code": "BL39",
+   "rulers": 4,
+   "chest_under_breast": false,
+   "primary_ruler": "leg_popliteal_lat_malleolus_R",
+   "worst_ruler": "knee_SP9_patella_apex_R",
+   "cun_along_male": 0.61,
+   "cun_along_female": 1.42,
+   "cun_off_male": 2.01,
+   "cun_off_female": 2.72,
+   "score": 2.72,
+   "status": "flag"
+  },
+  {
+   "id": "BL40_L",
+   "code": "BL40",
+   "rulers": 4,
+   "chest_under_breast": false,
+   "primary_ruler": "thigh_gluteal_popliteal",
+   "worst_ruler": "leg_popliteal_lat_malleolus_L",
+   "cun_along_male": 0.06,
+   "cun_along_female": 0.54,
+   "cun_off_male": 0.84,
+   "cun_off_female": 1.56,
+   "score": 1.57,
+   "status": "flag"
+  },
+  {
+   "id": "BL40_R",
+   "code": "BL40",
+   "rulers": 4,
+   "chest_under_breast": false,
+   "primary_ruler": "thigh_gluteal_popliteal",
+   "worst_ruler": "knee_SP9_patella_apex_R",
+   "cun_along_male": 0.27,
+   "cun_along_female": 1.0,
+   "cun_off_male": 1.88,
+   "cun_off_female": 2.43,
+   "score": 2.43,
+   "status": "flag"
+  },
+  {
+   "id": "BL41_L",
+   "code": "BL41",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "BL41_R",
+   "code": "BL41",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "BL42_L",
+   "code": "BL42",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "BL42_R",
+   "code": "BL42",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "BL43_L",
+   "code": "BL43",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "back_scapular_medial_borders",
+   "worst_ruler": "back_scapular_medial_borders",
+   "cun_along_male": 0.06,
+   "cun_along_female": -0.03,
+   "cun_off_male": 1.49,
+   "cun_off_female": 1.54,
+   "score": 0.28,
+   "status": "ok"
+  },
+  {
+   "id": "BL43_R",
+   "code": "BL43",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "back_scapular_medial_borders",
+   "worst_ruler": "back_scapular_medial_borders",
+   "cun_along_male": 5.94,
+   "cun_along_female": 6.03,
+   "cun_off_male": 1.49,
+   "cun_off_female": 1.54,
+   "score": 0.28,
+   "status": "ok"
+  },
+  {
+   "id": "BL44_L",
+   "code": "BL44",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "back_scapular_medial_borders",
+   "worst_ruler": "back_scapular_medial_borders",
+   "cun_along_male": 0.0,
+   "cun_along_female": 0.0,
+   "cun_off_male": 0.0,
+   "cun_off_female": 0.0,
+   "score": 0.0,
+   "status": "ok"
+  },
+  {
+   "id": "BL44_R",
+   "code": "BL44",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "back_scapular_medial_borders",
+   "worst_ruler": "back_scapular_medial_borders",
+   "cun_along_male": 6.0,
+   "cun_along_female": 6.0,
+   "cun_off_male": 0.0,
+   "cun_off_female": 0.0,
+   "score": 0.0,
+   "status": "ok"
+  },
+  {
+   "id": "BL45_L",
+   "code": "BL45",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "back_scapular_medial_borders",
+   "worst_ruler": "back_scapular_medial_borders",
+   "cun_along_male": -0.01,
+   "cun_along_female": 0.19,
+   "cun_off_male": 1.53,
+   "cun_off_female": 2.06,
+   "score": 1.06,
+   "status": "flag"
+  },
+  {
+   "id": "BL45_R",
+   "code": "BL45",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "back_scapular_medial_borders",
+   "worst_ruler": "back_scapular_medial_borders",
+   "cun_along_male": 6.01,
+   "cun_along_female": 5.81,
+   "cun_off_male": 1.53,
+   "cun_off_female": 2.06,
+   "score": 1.05,
+   "status": "flag"
+  },
+  {
+   "id": "BL46_L",
+   "code": "BL46",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "BL46_R",
+   "code": "BL46",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "BL47_L",
+   "code": "BL47",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "BL47_R",
+   "code": "BL47",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "BL48_L",
+   "code": "BL48",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "BL48_R",
+   "code": "BL48",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "BL49_L",
+   "code": "BL49",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "BL49_R",
+   "code": "BL49",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "BL50_L",
+   "code": "BL50",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "BL50_R",
+   "code": "BL50",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "BL51_L",
+   "code": "BL51",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "BL51_R",
+   "code": "BL51",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "BL52_L",
+   "code": "BL52",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "BL52_R",
+   "code": "BL52",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "BL53_L",
+   "code": "BL53",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "BL53_R",
+   "code": "BL53",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "BL54_L",
+   "code": "BL54",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "BL54_R",
+   "code": "BL54",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "BL55_L",
+   "code": "BL55",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "leg_popliteal_lat_malleolus_L",
+   "worst_ruler": "leg_popliteal_lat_malleolus_L",
+   "cun_along_male": 2.35,
+   "cun_along_female": 2.07,
+   "cun_off_male": 1.66,
+   "cun_off_female": 1.69,
+   "score": 0.92,
+   "status": "ok"
+  },
+  {
+   "id": "BL55_R",
+   "code": "BL55",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "leg_popliteal_lat_malleolus_R",
+   "worst_ruler": "leg_popliteal_lat_malleolus_R",
+   "cun_along_male": 2.35,
+   "cun_along_female": 2.3,
+   "cun_off_male": 1.66,
+   "cun_off_female": 1.71,
+   "score": 0.14,
+   "status": "ok",
+   "corrected": {
+    "from_cun": 2.01,
+    "to_cun": 2.35,
+    "ruler": "leg_popliteal_lat_malleolus_R"
+   }
+  },
+  {
+   "id": "BL56_L",
+   "code": "BL56",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "leg_popliteal_lat_malleolus_L",
+   "worst_ruler": "leg_popliteal_lat_malleolus_L",
+   "cun_along_male": 5.11,
+   "cun_along_female": 5.1,
+   "cun_off_male": 2.14,
+   "cun_off_female": 2.05,
+   "score": 0.17,
+   "status": "ok",
+   "corrected": {
+    "from_cun": 4.54,
+    "to_cun": 5.11,
+    "ruler": "leg_popliteal_lat_malleolus_L"
+   }
+  },
+  {
+   "id": "BL56_R",
+   "code": "BL56",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "leg_popliteal_lat_malleolus_R",
+   "worst_ruler": "leg_popliteal_lat_malleolus_R",
+   "cun_along_male": 5.11,
+   "cun_along_female": 5.1,
+   "cun_off_male": 2.14,
+   "cun_off_female": 2.05,
+   "score": 0.18,
+   "status": "ok",
+   "corrected": {
+    "from_cun": 4.5,
+    "to_cun": 5.11,
+    "ruler": "leg_popliteal_lat_malleolus_R"
+   }
+  },
+  {
+   "id": "BL57_L",
+   "code": "BL57",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "leg_popliteal_lat_malleolus_L",
+   "worst_ruler": "leg_popliteal_lat_malleolus_L",
+   "cun_along_male": 7.86,
+   "cun_along_female": 7.86,
+   "cun_off_male": 2.07,
+   "cun_off_female": 1.95,
+   "score": 0.23,
+   "status": "ok",
+   "corrected": {
+    "from_cun": 7.12,
+    "to_cun": 7.86,
+    "ruler": "leg_popliteal_lat_malleolus_L"
+   }
+  },
+  {
+   "id": "BL57_R",
+   "code": "BL57",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "leg_popliteal_lat_malleolus_R",
+   "worst_ruler": "leg_popliteal_lat_malleolus_R",
+   "cun_along_male": 7.86,
+   "cun_along_female": 7.86,
+   "cun_off_male": 2.07,
+   "cun_off_female": 1.96,
+   "score": 0.21,
+   "status": "ok",
+   "corrected": {
+    "from_cun": 7.09,
+    "to_cun": 7.86,
+    "ruler": "leg_popliteal_lat_malleolus_R"
+   }
+  },
+  {
+   "id": "BL58_L",
+   "code": "BL58",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "leg_popliteal_lat_malleolus_L",
+   "worst_ruler": "leg_popliteal_lat_malleolus_L",
+   "cun_along_male": 8.9,
+   "cun_along_female": 8.9,
+   "cun_off_male": 1.55,
+   "cun_off_female": 1.69,
+   "score": 0.27,
+   "status": "ok",
+   "corrected": {
+    "from_cun": 7.99,
+    "to_cun": 8.9,
+    "ruler": "leg_popliteal_lat_malleolus_L"
+   }
+  },
+  {
+   "id": "BL58_R",
+   "code": "BL58",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "leg_popliteal_lat_malleolus_R",
+   "worst_ruler": "leg_popliteal_lat_malleolus_R",
+   "cun_along_male": 8.9,
+   "cun_along_female": 8.9,
+   "cun_off_male": 1.55,
+   "cun_off_female": 1.69,
+   "score": 0.28,
+   "status": "ok",
+   "corrected": {
+    "from_cun": 8.0,
+    "to_cun": 8.9,
+    "ruler": "leg_popliteal_lat_malleolus_R"
+   }
+  },
+  {
+   "id": "BL59_L",
+   "code": "BL59",
+   "rulers": 2,
+   "chest_under_breast": false,
+   "primary_ruler": "leg_popliteal_lat_malleolus_L",
+   "worst_ruler": "leg_SP9_KI3",
+   "cun_along_male": 10.82,
+   "cun_along_female": 10.61,
+   "cun_off_male": 2.19,
+   "cun_off_female": 1.76,
+   "score": 0.87,
+   "status": "ok",
+   "corrected": {
+    "from_cun": 11.99,
+    "to_cun": 12.59,
+    "ruler": "leg_popliteal_lat_malleolus_L"
+   }
+  },
+  {
+   "id": "BL59_R",
+   "code": "BL59",
+   "rulers": 2,
+   "chest_under_breast": false,
+   "primary_ruler": "leg_popliteal_lat_malleolus_R",
+   "worst_ruler": "leg_SP9_KI3",
+   "cun_along_male": 10.82,
+   "cun_along_female": 10.63,
+   "cun_off_male": 2.19,
+   "cun_off_female": 1.75,
+   "score": 0.87,
+   "status": "ok",
+   "corrected": {
+    "from_cun": 11.93,
+    "to_cun": 12.59,
+    "ruler": "leg_popliteal_lat_malleolus_R"
+   }
+  },
+  {
+   "id": "BL60_L",
+   "code": "BL60",
+   "rulers": 2,
+   "chest_under_breast": false,
+   "primary_ruler": "leg_popliteal_lat_malleolus_L",
+   "worst_ruler": "foot_med_malleolus_sole_L",
+   "cun_along_male": 0.73,
+   "cun_along_female": 0.11,
+   "cun_off_male": 2.22,
+   "cun_off_female": 1.74,
+   "score": 2.07,
+   "status": "flag"
+  },
+  {
+   "id": "BL60_R",
+   "code": "BL60",
+   "rulers": 2,
+   "chest_under_breast": false,
+   "primary_ruler": "leg_popliteal_lat_malleolus_R",
+   "worst_ruler": "foot_med_malleolus_sole_R",
+   "cun_along_male": 0.73,
+   "cun_along_female": 0.12,
+   "cun_off_male": 2.22,
+   "cun_off_female": 1.75,
+   "score": 2.03,
+   "status": "flag"
+  },
+  {
+   "id": "BL61_L",
+   "code": "BL61",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "foot_med_malleolus_sole_L",
+   "worst_ruler": "foot_med_malleolus_sole_L",
+   "cun_along_male": 1.72,
+   "cun_along_female": 1.64,
+   "cun_off_male": 2.44,
+   "cun_off_female": 2.23,
+   "score": 0.43,
+   "status": "ok",
+   "corrected": {
+    "from_cun": 1.01,
+    "to_cun": 1.72,
+    "ruler": "foot_med_malleolus_sole_L"
+   }
+  },
+  {
+   "id": "BL61_R",
+   "code": "BL61",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "foot_med_malleolus_sole_R",
+   "worst_ruler": "foot_med_malleolus_sole_R",
+   "cun_along_male": 1.72,
+   "cun_along_female": 1.64,
+   "cun_off_male": 2.44,
+   "cun_off_female": 2.22,
+   "score": 0.45,
+   "status": "ok",
+   "corrected": {
+    "from_cun": 1.02,
+    "to_cun": 1.72,
+    "ruler": "foot_med_malleolus_sole_R"
+   }
+  },
+  {
+   "id": "BL62_L",
+   "code": "BL62",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "leg_popliteal_lat_malleolus_L",
+   "worst_ruler": "leg_popliteal_lat_malleolus_L",
+   "cun_along_male": 16.05,
+   "cun_along_female": 16.09,
+   "cun_off_male": 0.1,
+   "cun_off_female": 0.11,
+   "score": 0.14,
+   "status": "ok"
+  },
+  {
+   "id": "BL62_R",
+   "code": "BL62",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "leg_popliteal_lat_malleolus_R",
+   "worst_ruler": "leg_popliteal_lat_malleolus_R",
+   "cun_along_male": 16.05,
+   "cun_along_female": 16.09,
+   "cun_off_male": 0.1,
+   "cun_off_female": 0.1,
+   "score": 0.14,
+   "status": "ok"
+  },
+  {
+   "id": "BL63_L",
+   "code": "BL63",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "BL63_R",
+   "code": "BL63",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "BL64_L",
+   "code": "BL64",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "BL64_R",
+   "code": "BL64",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "BL65_L",
+   "code": "BL65",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "BL65_R",
+   "code": "BL65",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "BL66_L",
+   "code": "BL66",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "BL66_R",
+   "code": "BL66",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "BL67_L",
+   "code": "BL67",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "BL67_R",
+   "code": "BL67",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "KI1_L",
+   "code": "KI1",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "KI1_R",
+   "code": "KI1",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "KI2_L",
+   "code": "KI2",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "foot_med_malleolus_sole_L",
+   "worst_ruler": "foot_med_malleolus_sole_L",
+   "cun_along_male": 1.52,
+   "cun_along_female": 1.53,
+   "cun_off_male": 1.09,
+   "cun_off_female": 1.32,
+   "score": 0.47,
+   "status": "ok",
+   "corrected": {
+    "from_cun": 2.38,
+    "to_cun": 1.52,
+    "ruler": "foot_med_malleolus_sole_L"
+   }
+  },
+  {
+   "id": "KI2_R",
+   "code": "KI2",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "foot_med_malleolus_sole_R",
+   "worst_ruler": "foot_med_malleolus_sole_R",
+   "cun_along_male": 1.52,
+   "cun_along_female": 1.53,
+   "cun_off_male": 1.09,
+   "cun_off_female": 1.33,
+   "score": 0.49,
+   "status": "ok",
+   "corrected": {
+    "from_cun": 2.37,
+    "to_cun": 1.52,
+    "ruler": "foot_med_malleolus_sole_R"
+   }
+  },
+  {
+   "id": "KI3_L",
+   "code": "KI3",
+   "rulers": 3,
+   "chest_under_breast": false,
+   "primary_ruler": "leg_SP9_KI3",
+   "worst_ruler": "foot_med_malleolus_sole_L",
+   "cun_along_male": -0.07,
+   "cun_along_female": -0.38,
+   "cun_off_male": 1.21,
+   "cun_off_female": 0.86,
+   "score": 1.03,
+   "status": "flag"
+  },
+  {
+   "id": "KI3_R",
+   "code": "KI3",
+   "rulers": 3,
+   "chest_under_breast": false,
+   "primary_ruler": "leg_SP9_KI3",
+   "worst_ruler": "foot_med_malleolus_sole_R",
+   "cun_along_male": -0.07,
+   "cun_along_female": -0.38,
+   "cun_off_male": 1.21,
+   "cun_off_female": 0.87,
+   "score": 1.02,
+   "status": "flag"
+  },
+  {
+   "id": "KI4_L",
+   "code": "KI4",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "foot_med_malleolus_sole_L",
+   "worst_ruler": "foot_med_malleolus_sole_L",
+   "cun_along_male": 0.78,
+   "cun_along_female": 0.77,
+   "cun_off_male": 1.68,
+   "cun_off_female": 1.15,
+   "score": 1.05,
+   "status": "flag",
+   "corrected": {
+    "from_cun": 0.38,
+    "to_cun": 0.78,
+    "ruler": "foot_med_malleolus_sole_L"
+   }
+  },
+  {
+   "id": "KI4_R",
+   "code": "KI4",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "foot_med_malleolus_sole_R",
+   "worst_ruler": "foot_med_malleolus_sole_R",
+   "cun_along_male": 0.78,
+   "cun_along_female": 0.78,
+   "cun_off_male": 1.68,
+   "cun_off_female": 1.15,
+   "score": 1.04,
+   "status": "flag",
+   "corrected": {
+    "from_cun": 0.39,
+    "to_cun": 0.78,
+    "ruler": "foot_med_malleolus_sole_R"
+   }
+  },
+  {
+   "id": "KI5_L",
+   "code": "KI5",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "foot_med_malleolus_sole_L",
+   "worst_ruler": "foot_med_malleolus_sole_L",
+   "cun_along_male": 1.2,
+   "cun_along_female": 0.93,
+   "cun_off_male": 1.12,
+   "cun_off_female": 0.73,
+   "score": 0.9,
+   "status": "ok"
+  },
+  {
+   "id": "KI5_R",
+   "code": "KI5",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "foot_med_malleolus_sole_R",
+   "worst_ruler": "foot_med_malleolus_sole_R",
+   "cun_along_male": 1.2,
+   "cun_along_female": 0.94,
+   "cun_off_male": 1.12,
+   "cun_off_female": 0.73,
+   "score": 0.87,
+   "status": "ok"
+  },
+  {
+   "id": "KI6_L",
+   "code": "KI6",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "foot_med_malleolus_sole_L",
+   "worst_ruler": "foot_med_malleolus_sole_L",
+   "cun_along_male": 0.63,
+   "cun_along_female": 0.78,
+   "cun_off_male": 0.1,
+   "cun_off_female": 0.13,
+   "score": 0.48,
+   "status": "ok"
+  },
+  {
+   "id": "KI6_R",
+   "code": "KI6",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "foot_med_malleolus_sole_R",
+   "worst_ruler": "foot_med_malleolus_sole_R",
+   "cun_along_male": 0.63,
+   "cun_along_female": 0.78,
+   "cun_off_male": 0.1,
+   "cun_off_female": 0.13,
+   "score": 0.49,
+   "status": "ok"
+  },
+  {
+   "id": "KI7_L",
+   "code": "KI7",
+   "rulers": 3,
+   "chest_under_breast": false,
+   "primary_ruler": "leg_SP9_KI3",
+   "worst_ruler": "leg_popliteal_lat_malleolus_L",
+   "cun_along_male": 12.67,
+   "cun_along_female": 12.94,
+   "cun_off_male": 2.37,
+   "cun_off_female": 1.91,
+   "score": 0.91,
+   "status": "ok",
+   "corrected": {
+    "from_cun": 9.94,
+    "to_cun": 10.71,
+    "ruler": "leg_SP9_KI3"
+   }
+  },
+  {
+   "id": "KI7_R",
+   "code": "KI7",
+   "rulers": 3,
+   "chest_under_breast": false,
+   "primary_ruler": "leg_SP9_KI3",
+   "worst_ruler": "leg_popliteal_lat_malleolus_R",
+   "cun_along_male": 12.67,
+   "cun_along_female": 12.91,
+   "cun_off_male": 2.37,
+   "cun_off_female": 1.91,
+   "score": 0.92,
+   "status": "ok",
+   "corrected": {
+    "from_cun": 9.93,
+    "to_cun": 10.71,
+    "ruler": "leg_SP9_KI3"
+   }
+  },
+  {
+   "id": "KI8_L",
+   "code": "KI8",
+   "rulers": 3,
+   "chest_under_breast": false,
+   "primary_ruler": "leg_patella_apex_med_malleolus_L",
+   "worst_ruler": "leg_popliteal_lat_malleolus_L",
+   "cun_along_male": 12.7,
+   "cun_along_female": 13.12,
+   "cun_off_male": 2.36,
+   "cun_off_female": 1.94,
+   "score": 1.42,
+   "status": "flag",
+   "corrected": {
+    "from_cun": 11.89,
+    "to_cun": 12.75,
+    "ruler": "leg_patella_apex_med_malleolus_L"
+   }
+  },
+  {
+   "id": "KI8_R",
+   "code": "KI8",
+   "rulers": 3,
+   "chest_under_breast": false,
+   "primary_ruler": "leg_patella_apex_med_malleolus_R",
+   "worst_ruler": "leg_popliteal_lat_malleolus_R",
+   "cun_along_male": 12.7,
+   "cun_along_female": 13.1,
+   "cun_off_male": 2.36,
+   "cun_off_female": 1.93,
+   "score": 1.34,
+   "status": "flag",
+   "corrected": {
+    "from_cun": 11.82,
+    "to_cun": 12.75,
+    "ruler": "leg_patella_apex_med_malleolus_R"
+   }
+  },
+  {
+   "id": "KI9_L",
+   "code": "KI9",
+   "rulers": 3,
+   "chest_under_breast": false,
+   "primary_ruler": "leg_SP9_KI3",
+   "worst_ruler": "leg_popliteal_lat_malleolus_L",
+   "cun_along_male": 10.03,
+   "cun_along_female": 10.4,
+   "cun_off_male": 2.42,
+   "cun_off_female": 2.1,
+   "score": 1.23,
+   "status": "flag",
+   "corrected": {
+    "from_cun": 7.0,
+    "to_cun": 7.88,
+    "ruler": "leg_SP9_KI3"
+   }
+  },
+  {
+   "id": "KI9_R",
+   "code": "KI9",
+   "rulers": 3,
+   "chest_under_breast": false,
+   "primary_ruler": "leg_SP9_KI3",
+   "worst_ruler": "leg_patella_apex_med_malleolus_R",
+   "cun_along_male": 10.17,
+   "cun_along_female": 9.89,
+   "cun_off_male": 2.13,
+   "cun_off_female": 1.47,
+   "score": 1.31,
+   "status": "flag",
+   "corrected": {
+    "from_cun": 7.09,
+    "to_cun": 7.88,
+    "ruler": "leg_SP9_KI3"
+   }
+  },
+  {
+   "id": "KI10_L",
+   "code": "KI10",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "knee_SP9_patella_apex_L",
+   "worst_ruler": "knee_SP9_patella_apex_L",
+   "cun_along_male": -0.13,
+   "cun_along_female": 0.23,
+   "cun_off_male": 1.13,
+   "cun_off_female": 1.41,
+   "score": 1.2,
+   "status": "flag",
+   "corrected": {
+    "from_cun": 0.6,
+    "to_cun": -0.13,
+    "ruler": "knee_SP9_patella_apex_L"
+   }
+  },
+  {
+   "id": "KI10_R",
+   "code": "KI10",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "knee_SP9_patella_apex_R",
+   "worst_ruler": "knee_SP9_patella_apex_R",
+   "cun_along_male": -0.13,
+   "cun_along_female": 0.21,
+   "cun_off_male": 1.13,
+   "cun_off_female": 1.41,
+   "score": 1.12,
+   "status": "flag",
+   "corrected": {
+    "from_cun": 0.55,
+    "to_cun": -0.13,
+    "ruler": "knee_SP9_patella_apex_R"
+   }
+  },
+  {
+   "id": "KI11_L",
+   "code": "KI11",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "abdomen_umbilicus_pubic",
+   "worst_ruler": "abdomen_umbilicus_pubic",
+   "cun_along_male": 5.16,
+   "cun_along_female": 5.38,
+   "cun_off_male": 0.36,
+   "cun_off_female": 0.36,
+   "score": 0.72,
+   "status": "ok"
+  },
+  {
+   "id": "KI11_R",
+   "code": "KI11",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "abdomen_umbilicus_pubic",
+   "worst_ruler": "abdomen_umbilicus_pubic",
+   "cun_along_male": 5.16,
+   "cun_along_female": 5.38,
+   "cun_off_male": 0.34,
+   "cun_off_female": 0.34,
+   "score": 0.73,
+   "status": "ok"
+  },
+  {
+   "id": "KI12_L",
+   "code": "KI12",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "abdomen_umbilicus_pubic",
+   "worst_ruler": "abdomen_umbilicus_pubic",
+   "cun_along_male": 4.14,
+   "cun_along_female": 4.28,
+   "cun_off_male": 0.43,
+   "cun_off_female": 0.33,
+   "score": 0.48,
+   "status": "ok"
+  },
+  {
+   "id": "KI12_R",
+   "code": "KI12",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "abdomen_umbilicus_pubic",
+   "worst_ruler": "abdomen_umbilicus_pubic",
+   "cun_along_male": 4.14,
+   "cun_along_female": 4.28,
+   "cun_off_male": 0.41,
+   "cun_off_female": 0.47,
+   "score": 0.48,
+   "status": "ok"
+  },
+  {
+   "id": "KI13_L",
+   "code": "KI13",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "abdomen_umbilicus_pubic",
+   "worst_ruler": "abdomen_umbilicus_pubic",
+   "cun_along_male": 3.05,
+   "cun_along_female": 3.05,
+   "cun_off_male": 0.58,
+   "cun_off_female": 0.25,
+   "score": 0.65,
+   "status": "ok",
+   "corrected": {
+    "from_cun": 3.4,
+    "to_cun": 3.05,
+    "ruler": "abdomen_umbilicus_pubic"
+   }
+  },
+  {
+   "id": "KI13_R",
+   "code": "KI13",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "abdomen_umbilicus_pubic",
+   "worst_ruler": "abdomen_umbilicus_pubic",
+   "cun_along_male": 3.05,
+   "cun_along_female": 3.05,
+   "cun_off_male": 0.56,
+   "cun_off_female": 0.53,
+   "score": 0.06,
+   "status": "ok",
+   "corrected": {
+    "from_cun": 3.36,
+    "to_cun": 3.05,
+    "ruler": "abdomen_umbilicus_pubic"
+   }
+  },
+  {
+   "id": "KI14_L",
+   "code": "KI14",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "abdomen_umbilicus_pubic",
+   "worst_ruler": "abdomen_umbilicus_pubic",
+   "cun_along_male": 1.96,
+   "cun_along_female": 1.97,
+   "cun_off_male": 0.69,
+   "cun_off_female": 0.39,
+   "score": 0.59,
+   "status": "ok",
+   "corrected": {
+    "from_cun": 2.29,
+    "to_cun": 1.96,
+    "ruler": "abdomen_umbilicus_pubic"
+   }
+  },
+  {
+   "id": "KI14_R",
+   "code": "KI14",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "abdomen_umbilicus_pubic",
+   "worst_ruler": "abdomen_umbilicus_pubic",
+   "cun_along_male": 1.96,
+   "cun_along_female": 1.97,
+   "cun_off_male": 0.68,
+   "cun_off_female": 0.54,
+   "score": 0.27,
+   "status": "ok",
+   "corrected": {
+    "from_cun": 2.27,
+    "to_cun": 1.96,
+    "ruler": "abdomen_umbilicus_pubic"
+   }
+  },
+  {
+   "id": "KI15_L",
+   "code": "KI15",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "abdomen_umbilicus_pubic",
+   "worst_ruler": "abdomen_umbilicus_pubic",
+   "cun_along_male": 0.91,
+   "cun_along_female": 1.14,
+   "cun_off_male": 0.68,
+   "cun_off_female": 0.43,
+   "score": 0.78,
+   "status": "ok"
+  },
+  {
+   "id": "KI15_R",
+   "code": "KI15",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "abdomen_umbilicus_pubic",
+   "worst_ruler": "abdomen_umbilicus_pubic",
+   "cun_along_male": 0.91,
+   "cun_along_female": 1.09,
+   "cun_off_male": 0.66,
+   "cun_off_female": 0.51,
+   "score": 0.61,
+   "status": "ok"
+  },
+  {
+   "id": "KI16_L",
+   "code": "KI16",
+   "rulers": 2,
+   "chest_under_breast": false,
+   "primary_ruler": "abdomen_umbilicus_pubic",
+   "worst_ruler": "abdomen_xiphisternal_umbilicus",
+   "cun_along_male": 7.87,
+   "cun_along_female": 7.84,
+   "cun_off_male": 0.55,
+   "cun_off_female": 0.42,
+   "score": 0.27,
+   "status": "ok"
+  },
+  {
+   "id": "KI16_R",
+   "code": "KI16",
+   "rulers": 2,
+   "chest_under_breast": false,
+   "primary_ruler": "abdomen_umbilicus_pubic",
+   "worst_ruler": "abdomen_xiphisternal_umbilicus",
+   "cun_along_male": 7.87,
+   "cun_along_female": 7.83,
+   "cun_off_male": 0.53,
+   "cun_off_female": 0.41,
+   "score": 0.24,
+   "status": "ok"
+  },
+  {
+   "id": "KI17_L",
+   "code": "KI17",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "abdomen_xiphisternal_umbilicus",
+   "worst_ruler": "abdomen_xiphisternal_umbilicus",
+   "cun_along_male": 5.98,
+   "cun_along_female": 5.95,
+   "cun_off_male": 0.62,
+   "cun_off_female": 0.36,
+   "score": 0.53,
+   "status": "ok"
+  },
+  {
+   "id": "KI17_R",
+   "code": "KI17",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "abdomen_xiphisternal_umbilicus",
+   "worst_ruler": "abdomen_xiphisternal_umbilicus",
+   "cun_along_male": 5.98,
+   "cun_along_female": 5.95,
+   "cun_off_male": 0.6,
+   "cun_off_female": 0.35,
+   "score": 0.5,
+   "status": "ok"
+  },
+  {
+   "id": "KI18_L",
+   "code": "KI18",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "abdomen_xiphisternal_umbilicus",
+   "worst_ruler": "abdomen_xiphisternal_umbilicus",
+   "cun_along_male": 5.04,
+   "cun_along_female": 5.03,
+   "cun_off_male": 0.67,
+   "cun_off_female": 0.36,
+   "score": 0.62,
+   "status": "ok"
+  },
+  {
+   "id": "KI18_R",
+   "code": "KI18",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "abdomen_xiphisternal_umbilicus",
+   "worst_ruler": "abdomen_xiphisternal_umbilicus",
+   "cun_along_male": 5.04,
+   "cun_along_female": 5.04,
+   "cun_off_male": 0.66,
+   "cun_off_female": 0.35,
+   "score": 0.62,
+   "status": "ok"
+  },
+  {
+   "id": "KI19_L",
+   "code": "KI19",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "abdomen_xiphisternal_umbilicus",
+   "worst_ruler": "abdomen_xiphisternal_umbilicus",
+   "cun_along_male": 3.97,
+   "cun_along_female": 3.89,
+   "cun_off_male": 0.78,
+   "cun_off_female": 0.36,
+   "score": 0.84,
+   "status": "ok"
+  },
+  {
+   "id": "KI19_R",
+   "code": "KI19",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "abdomen_xiphisternal_umbilicus",
+   "worst_ruler": "abdomen_xiphisternal_umbilicus",
+   "cun_along_male": 3.97,
+   "cun_along_female": 3.9,
+   "cun_off_male": 0.78,
+   "cun_off_female": 0.34,
+   "score": 0.87,
+   "status": "ok"
+  },
+  {
+   "id": "KI20_L",
+   "code": "KI20",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "abdomen_xiphisternal_umbilicus",
+   "worst_ruler": "abdomen_xiphisternal_umbilicus",
+   "cun_along_male": 3.01,
+   "cun_along_female": 2.83,
+   "cun_off_male": 0.78,
+   "cun_off_female": 0.37,
+   "score": 0.82,
+   "status": "ok"
+  },
+  {
+   "id": "KI20_R",
+   "code": "KI20",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "abdomen_xiphisternal_umbilicus",
+   "worst_ruler": "abdomen_xiphisternal_umbilicus",
+   "cun_along_male": 3.02,
+   "cun_along_female": 2.84,
+   "cun_off_male": 0.78,
+   "cun_off_female": 0.35,
+   "score": 0.86,
+   "status": "ok"
+  },
+  {
+   "id": "KI21_L",
+   "code": "KI21",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "abdomen_xiphisternal_umbilicus",
+   "worst_ruler": "abdomen_xiphisternal_umbilicus",
+   "cun_along_male": 1.88,
+   "cun_along_female": 1.71,
+   "cun_off_male": 0.73,
+   "cun_off_female": 0.44,
+   "score": 0.59,
+   "status": "ok"
+  },
+  {
+   "id": "KI21_R",
+   "code": "KI21",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "abdomen_xiphisternal_umbilicus",
+   "worst_ruler": "abdomen_xiphisternal_umbilicus",
+   "cun_along_male": 1.88,
+   "cun_along_female": 1.71,
+   "cun_off_male": 0.73,
+   "cun_off_female": 0.4,
+   "score": 0.64,
+   "status": "ok"
+  },
+  {
+   "id": "KI22_L",
+   "code": "KI22",
+   "rulers": 2,
+   "chest_under_breast": true,
+   "primary_ruler": "chest_nipples",
+   "worst_ruler": "abdomen_xiphisternal_umbilicus",
+   "cun_along_male": -0.01,
+   "cun_along_female": 0.28,
+   "cun_off_male": 1.92,
+   "cun_off_female": 2.46,
+   "score": 1.09,
+   "status": "chest: needs practitioner"
+  },
+  {
+   "id": "KI22_R",
+   "code": "KI22",
+   "rulers": 2,
+   "chest_under_breast": true,
+   "primary_ruler": "chest_nipples",
+   "worst_ruler": "abdomen_xiphisternal_umbilicus",
+   "cun_along_male": 0.0,
+   "cun_along_female": 0.17,
+   "cun_off_male": 1.92,
+   "cun_off_female": 2.46,
+   "score": 1.07,
+   "status": "chest: needs practitioner"
+  },
+  {
+   "id": "KI23_L",
+   "code": "KI23",
+   "rulers": 1,
+   "chest_under_breast": true,
+   "primary_ruler": "chest_nipples",
+   "worst_ruler": "chest_nipples",
+   "cun_along_male": 2.22,
+   "cun_along_female": 2.06,
+   "cun_off_male": 0.38,
+   "cun_off_female": 0.28,
+   "score": 0.54,
+   "status": "chest: needs practitioner"
+  },
+  {
+   "id": "KI23_R",
+   "code": "KI23",
+   "rulers": 1,
+   "chest_under_breast": true,
+   "primary_ruler": "chest_nipples",
+   "worst_ruler": "chest_nipples",
+   "cun_along_male": 5.78,
+   "cun_along_female": 5.93,
+   "cun_off_male": 0.38,
+   "cun_off_female": 0.29,
+   "score": 0.51,
+   "status": "chest: needs practitioner"
+  },
+  {
+   "id": "KI24_L",
+   "code": "KI24",
+   "rulers": 1,
+   "chest_under_breast": true,
+   "primary_ruler": "chest_nipples",
+   "worst_ruler": "chest_nipples",
+   "cun_along_male": 2.34,
+   "cun_along_female": 2.38,
+   "cun_off_male": 0.89,
+   "cun_off_female": 1.46,
+   "score": 1.13,
+   "status": "chest: needs practitioner"
+  },
+  {
+   "id": "KI24_R",
+   "code": "KI24",
+   "rulers": 1,
+   "chest_under_breast": true,
+   "primary_ruler": "chest_nipples",
+   "worst_ruler": "chest_nipples",
+   "cun_along_male": 5.66,
+   "cun_along_female": 5.62,
+   "cun_off_male": 0.89,
+   "cun_off_female": 1.47,
+   "score": 1.15,
+   "status": "chest: needs practitioner"
+  },
+  {
+   "id": "KI25_L",
+   "code": "KI25",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "chest_nipples",
+   "worst_ruler": "chest_nipples",
+   "cun_along_male": 2.39,
+   "cun_along_female": 2.36,
+   "cun_off_male": 1.91,
+   "cun_off_female": 2.55,
+   "score": 1.3,
+   "status": "flag"
+  },
+  {
+   "id": "KI25_R",
+   "code": "KI25",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "chest_nipples",
+   "worst_ruler": "chest_nipples",
+   "cun_along_male": 5.61,
+   "cun_along_female": 5.66,
+   "cun_off_male": 1.91,
+   "cun_off_female": 2.53,
+   "score": 1.26,
+   "status": "flag"
+  },
+  {
+   "id": "KI26_L",
+   "code": "KI26",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "chest_suprasternal_xiphisternal",
+   "worst_ruler": "chest_suprasternal_xiphisternal",
+   "cun_along_male": 2.49,
+   "cun_along_female": 2.47,
+   "cun_off_male": 2.42,
+   "cun_off_female": 2.13,
+   "score": 0.57,
+   "status": "ok",
+   "corrected": {
+    "from_cun": 2.03,
+    "to_cun": 2.49,
+    "ruler": "chest_suprasternal_xiphisternal"
+   }
+  },
+  {
+   "id": "KI26_R",
+   "code": "KI26",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "chest_suprasternal_xiphisternal",
+   "worst_ruler": "chest_suprasternal_xiphisternal",
+   "cun_along_male": 2.49,
+   "cun_along_female": 2.47,
+   "cun_off_male": 2.43,
+   "cun_off_female": 2.11,
+   "score": 0.65,
+   "status": "ok",
+   "corrected": {
+    "from_cun": 2.03,
+    "to_cun": 2.49,
+    "ruler": "chest_suprasternal_xiphisternal"
+   }
+  },
+  {
+   "id": "KI27_L",
+   "code": "KI27",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "chest_suprasternal_xiphisternal",
+   "worst_ruler": "chest_suprasternal_xiphisternal",
+   "cun_along_male": 0.51,
+   "cun_along_female": 0.53,
+   "cun_off_male": 1.96,
+   "cun_off_female": 1.52,
+   "score": 0.89,
+   "status": "ok"
+  },
+  {
+   "id": "KI27_R",
+   "code": "KI27",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "chest_suprasternal_xiphisternal",
+   "worst_ruler": "chest_suprasternal_xiphisternal",
+   "cun_along_male": 0.52,
+   "cun_along_female": 0.54,
+   "cun_off_male": 1.98,
+   "cun_off_female": 1.52,
+   "score": 0.92,
+   "status": "ok"
+  },
+  {
+   "id": "PC1_L",
+   "code": "PC1",
+   "rulers": 1,
+   "chest_under_breast": true,
+   "primary_ruler": "chest_nipples",
+   "worst_ruler": "chest_nipples",
+   "cun_along_male": -0.01,
+   "cun_along_female": 0.0,
+   "cun_off_male": 0.03,
+   "cun_off_female": 0.03,
+   "score": 0.03,
+   "status": "chest: needs practitioner"
+  },
+  {
+   "id": "PC1_R",
+   "code": "PC1",
+   "rulers": 1,
+   "chest_under_breast": true,
+   "primary_ruler": "chest_nipples",
+   "worst_ruler": "chest_nipples",
+   "cun_along_male": 8.01,
+   "cun_along_female": 8.0,
+   "cun_off_male": 0.03,
+   "cun_off_female": 0.01,
+   "score": 0.04,
+   "status": "chest: needs practitioner"
+  },
+  {
+   "id": "PC2_L",
+   "code": "PC2",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "upper_arm_ant_axillary_fold_cubital_L",
+   "worst_ruler": "upper_arm_ant_axillary_fold_cubital_L",
+   "cun_along_male": 0.85,
+   "cun_along_female": 0.73,
+   "cun_off_male": 1.01,
+   "cun_off_female": 1.38,
+   "score": 0.76,
+   "status": "ok"
+  },
+  {
+   "id": "PC2_R",
+   "code": "PC2",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "upper_arm_ant_axillary_fold_cubital_R",
+   "worst_ruler": "upper_arm_ant_axillary_fold_cubital_R",
+   "cun_along_male": 0.85,
+   "cun_along_female": 0.74,
+   "cun_off_male": 1.01,
+   "cun_off_female": 1.37,
+   "score": 0.73,
+   "status": "ok"
+  },
+  {
+   "id": "PC3_L",
+   "code": "PC3",
+   "rulers": 3,
+   "chest_under_breast": false,
+   "primary_ruler": "forearm_PC3_PC7",
+   "worst_ruler": "upper_arm_ant_axillary_fold_cubital_L",
+   "cun_along_male": 9.45,
+   "cun_along_female": 9.27,
+   "cun_off_male": 1.18,
+   "cun_off_female": 2.06,
+   "score": 1.77,
+   "status": "flag"
+  },
+  {
+   "id": "PC3_R",
+   "code": "PC3",
+   "rulers": 3,
+   "chest_under_breast": false,
+   "primary_ruler": "forearm_PC3_PC7",
+   "worst_ruler": "upper_arm_ant_axillary_fold_cubital_R",
+   "cun_along_male": 9.45,
+   "cun_along_female": 9.27,
+   "cun_off_male": 1.18,
+   "cun_off_female": 2.11,
+   "score": 1.87,
+   "status": "flag"
+  },
+  {
+   "id": "PC4_L",
+   "code": "PC4",
+   "rulers": 2,
+   "chest_under_breast": false,
+   "primary_ruler": "forearm_PC3_PC7",
+   "worst_ruler": "forearm_PC3_PC7",
+   "cun_along_male": 6.97,
+   "cun_along_female": 6.77,
+   "cun_off_male": 0.37,
+   "cun_off_female": 0.23,
+   "score": 0.66,
+   "status": "ok"
+  },
+  {
+   "id": "PC4_R",
+   "code": "PC4",
+   "rulers": 2,
+   "chest_under_breast": false,
+   "primary_ruler": "forearm_PC3_PC7",
+   "worst_ruler": "forearm_PC3_PC7",
+   "cun_along_male": 6.97,
+   "cun_along_female": 6.77,
+   "cun_off_male": 0.37,
+   "cun_off_female": 0.22,
+   "score": 0.65,
+   "status": "ok"
+  },
+  {
+   "id": "PC5_L",
+   "code": "PC5",
+   "rulers": 2,
+   "chest_under_breast": false,
+   "primary_ruler": "forearm_PC3_PC7",
+   "worst_ruler": "forearm_LU5_LU9",
+   "cun_along_male": 9.05,
+   "cun_along_female": 9.2,
+   "cun_off_male": 1.46,
+   "cun_off_female": 1.39,
+   "score": 0.53,
+   "status": "ok"
+  },
+  {
+   "id": "PC5_R",
+   "code": "PC5",
+   "rulers": 2,
+   "chest_under_breast": false,
+   "primary_ruler": "forearm_PC3_PC7",
+   "worst_ruler": "forearm_LU5_LU9",
+   "cun_along_male": 9.05,
+   "cun_along_female": 9.21,
+   "cun_off_male": 1.46,
+   "cun_off_female": 1.39,
+   "score": 0.53,
+   "status": "ok"
+  },
+  {
+   "id": "PC6_L",
+   "code": "PC6",
+   "rulers": 2,
+   "chest_under_breast": false,
+   "primary_ruler": "forearm_PC3_PC7",
+   "worst_ruler": "forearm_LU5_LU9",
+   "cun_along_male": 10.39,
+   "cun_along_female": 10.76,
+   "cun_off_male": 1.36,
+   "cun_off_female": 1.21,
+   "score": 1.25,
+   "status": "flag"
+  },
+  {
+   "id": "PC6_R",
+   "code": "PC6",
+   "rulers": 2,
+   "chest_under_breast": false,
+   "primary_ruler": "forearm_PC3_PC7",
+   "worst_ruler": "forearm_LU5_LU9",
+   "cun_along_male": 10.39,
+   "cun_along_female": 10.77,
+   "cun_off_male": 1.36,
+   "cun_off_female": 1.21,
+   "score": 1.25,
+   "status": "flag"
+  },
+  {
+   "id": "PC7_L",
+   "code": "PC7",
+   "rulers": 2,
+   "chest_under_breast": false,
+   "primary_ruler": "forearm_PC3_PC7",
+   "worst_ruler": "forearm_LU5_LU9",
+   "cun_along_male": 11.9,
+   "cun_along_female": 12.21,
+   "cun_off_male": 1.27,
+   "cun_off_female": 1.16,
+   "score": 1.04,
+   "status": "flag"
+  },
+  {
+   "id": "PC7_R",
+   "code": "PC7",
+   "rulers": 2,
+   "chest_under_breast": false,
+   "primary_ruler": "forearm_PC3_PC7",
+   "worst_ruler": "forearm_LU5_LU9",
+   "cun_along_male": 11.9,
+   "cun_along_female": 12.21,
+   "cun_off_male": 1.27,
+   "cun_off_female": 1.16,
+   "score": 1.05,
+   "status": "flag"
+  },
+  {
+   "id": "PC8_L",
+   "code": "PC8",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "PC8_R",
+   "code": "PC8",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "PC9_L",
+   "code": "PC9",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "PC9_R",
+   "code": "PC9",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "TE1_L",
+   "code": "TE1",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "TE1_R",
+   "code": "TE1",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "TE2_L",
+   "code": "TE2",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "TE2_R",
+   "code": "TE2",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "TE3_L",
+   "code": "TE3",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "TE3_R",
+   "code": "TE3",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "TE4_L",
+   "code": "TE4",
+   "rulers": 2,
+   "chest_under_breast": false,
+   "primary_ruler": "forearm_PC3_PC7",
+   "worst_ruler": "forearm_LU5_LU9",
+   "cun_along_male": 12.05,
+   "cun_along_female": 12.38,
+   "cun_off_male": 2.18,
+   "cun_off_female": 2.23,
+   "score": 1.08,
+   "status": "flag",
+   "corrected": {
+    "from_cun": 12.41,
+    "to_cun": 12.11,
+    "ruler": "forearm_PC3_PC7"
+   }
+  },
+  {
+   "id": "TE4_R",
+   "code": "TE4",
+   "rulers": 2,
+   "chest_under_breast": false,
+   "primary_ruler": "forearm_PC3_PC7",
+   "worst_ruler": "forearm_LU5_LU9",
+   "cun_along_male": 12.05,
+   "cun_along_female": 12.38,
+   "cun_off_male": 2.18,
+   "cun_off_female": 2.24,
+   "score": 1.09,
+   "status": "flag",
+   "corrected": {
+    "from_cun": 12.41,
+    "to_cun": 12.11,
+    "ruler": "forearm_PC3_PC7"
+   }
+  },
+  {
+   "id": "TE5_L",
+   "code": "TE5",
+   "rulers": 2,
+   "chest_under_breast": false,
+   "primary_ruler": "forearm_LU5_LU9",
+   "worst_ruler": "forearm_PC3_PC7",
+   "cun_along_male": 10.12,
+   "cun_along_female": 9.92,
+   "cun_off_male": 2.24,
+   "cun_off_female": 2.72,
+   "score": 0.96,
+   "status": "ok",
+   "corrected": {
+    "from_cun": 10.56,
+    "to_cun": 10.15,
+    "ruler": "forearm_LU5_LU9"
+   }
+  },
+  {
+   "id": "TE5_R",
+   "code": "TE5",
+   "rulers": 2,
+   "chest_under_breast": false,
+   "primary_ruler": "forearm_LU5_LU9",
+   "worst_ruler": "forearm_PC3_PC7",
+   "cun_along_male": 10.12,
+   "cun_along_female": 9.92,
+   "cun_off_male": 2.24,
+   "cun_off_female": 2.72,
+   "score": 0.96,
+   "status": "ok",
+   "corrected": {
+    "from_cun": 10.57,
+    "to_cun": 10.15,
+    "ruler": "forearm_LU5_LU9"
+   }
+  },
+  {
+   "id": "TE6_L",
+   "code": "TE6",
+   "rulers": 2,
+   "chest_under_breast": false,
+   "primary_ruler": "forearm_LU5_LU9",
+   "worst_ruler": "forearm_LU5_LU9",
+   "cun_along_male": 9.17,
+   "cun_along_female": 9.46,
+   "cun_off_male": 2.29,
+   "cun_off_female": 2.54,
+   "score": 0.95,
+   "status": "ok"
+  },
+  {
+   "id": "TE6_R",
+   "code": "TE6",
+   "rulers": 2,
+   "chest_under_breast": false,
+   "primary_ruler": "forearm_LU5_LU9",
+   "worst_ruler": "forearm_LU5_LU9",
+   "cun_along_male": 9.17,
+   "cun_along_female": 9.46,
+   "cun_off_male": 2.29,
+   "cun_off_female": 2.54,
+   "score": 0.95,
+   "status": "ok"
+  },
+  {
+   "id": "TE7_L",
+   "code": "TE7",
+   "rulers": 2,
+   "chest_under_breast": false,
+   "primary_ruler": "forearm_PC3_PC7",
+   "worst_ruler": "forearm_LU5_LU9",
+   "cun_along_male": 9.15,
+   "cun_along_female": 9.48,
+   "cun_off_male": 2.42,
+   "cun_off_female": 2.64,
+   "score": 1.09,
+   "status": "flag"
+  },
+  {
+   "id": "TE7_R",
+   "code": "TE7",
+   "rulers": 2,
+   "chest_under_breast": false,
+   "primary_ruler": "forearm_PC3_PC7",
+   "worst_ruler": "forearm_LU5_LU9",
+   "cun_along_male": 9.15,
+   "cun_along_female": 9.48,
+   "cun_off_male": 2.42,
+   "cun_off_female": 2.64,
+   "score": 1.09,
+   "status": "flag"
+  },
+  {
+   "id": "TE8_L",
+   "code": "TE8",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "forearm_LU5_LU9",
+   "worst_ruler": "forearm_LU5_LU9",
+   "cun_along_male": 8.29,
+   "cun_along_female": 8.49,
+   "cun_off_male": 2.37,
+   "cun_off_female": 2.68,
+   "score": 0.69,
+   "status": "ok"
+  },
+  {
+   "id": "TE8_R",
+   "code": "TE8",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "forearm_LU5_LU9",
+   "worst_ruler": "forearm_LU5_LU9",
+   "cun_along_male": 8.29,
+   "cun_along_female": 8.49,
+   "cun_off_male": 2.37,
+   "cun_off_female": 2.68,
+   "score": 0.68,
+   "status": "ok"
+  },
+  {
+   "id": "TE9_L",
+   "code": "TE9",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "TE9_R",
+   "code": "TE9",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "TE10_L",
+   "code": "TE10",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "TE10_R",
+   "code": "TE10",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "TE11_L",
+   "code": "TE11",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "TE11_R",
+   "code": "TE11",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "TE12_L",
+   "code": "TE12",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "TE12_R",
+   "code": "TE12",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "TE13_L",
+   "code": "TE13",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "TE13_R",
+   "code": "TE13",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "TE14_L",
+   "code": "TE14",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "TE14_R",
+   "code": "TE14",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "TE15_L",
+   "code": "TE15",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler",
+   "acusim": {
+    "female_gap_mm": 6.6,
+    "male_gap_mm": 3.3
+   }
+  },
+  {
+   "id": "TE15_R",
+   "code": "TE15",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler",
+   "acusim": {
+    "female_gap_mm": 6.6,
+    "male_gap_mm": 3.3
+   }
+  },
+  {
+   "id": "TE16_L",
+   "code": "TE16",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "head_mastoids",
+   "worst_ruler": "head_mastoids",
+   "cun_along_male": 0.57,
+   "cun_along_female": 0.45,
+   "cun_off_male": 1.77,
+   "cun_off_female": 2.03,
+   "score": 0.5,
+   "status": "ok",
+   "acusim": {
+    "female_gap_mm": 10.4,
+    "male_gap_mm": 6.3
+   }
+  },
+  {
+   "id": "TE16_R",
+   "code": "TE16",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "head_mastoids",
+   "worst_ruler": "head_mastoids",
+   "cun_along_male": 8.43,
+   "cun_along_female": 8.55,
+   "cun_off_male": 1.77,
+   "cun_off_female": 2.02,
+   "score": 0.5,
+   "status": "ok",
+   "acusim": {
+    "female_gap_mm": 10.4,
+    "male_gap_mm": 6.3
+   }
+  },
+  {
+   "id": "TE17_L",
+   "code": "TE17",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "head_mastoids",
+   "worst_ruler": "head_mastoids",
+   "cun_along_male": -0.1,
+   "cun_along_female": -0.64,
+   "cun_off_male": 1.72,
+   "cun_off_female": 1.78,
+   "score": 1.78,
+   "status": "flag",
+   "corrected": {
+    "from_cun": -0.84,
+    "to_cun": -0.1,
+    "ruler": "head_mastoids"
+   },
+   "acusim": {
+    "female_gap_mm": 6.8,
+    "male_gap_mm": 4.6
+   }
+  },
+  {
+   "id": "TE17_R",
+   "code": "TE17",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "head_mastoids",
+   "worst_ruler": "head_mastoids",
+   "cun_along_male": 9.1,
+   "cun_along_female": 9.64,
+   "cun_off_male": 1.72,
+   "cun_off_female": 1.77,
+   "score": 1.78,
+   "status": "flag",
+   "corrected": {
+    "from_cun": 9.84,
+    "to_cun": 9.1,
+    "ruler": "head_mastoids"
+   },
+   "acusim": {
+    "female_gap_mm": 6.8,
+    "male_gap_mm": 4.6
+   }
+  },
+  {
+   "id": "TE18_L",
+   "code": "TE18",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler",
+   "acusim": {
+    "female_gap_mm": 6.4,
+    "male_gap_mm": 2.5
+   }
+  },
+  {
+   "id": "TE18_R",
+   "code": "TE18",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler",
+   "acusim": {
+    "female_gap_mm": 6.4,
+    "male_gap_mm": 2.5
+   }
+  },
+  {
+   "id": "TE19_L",
+   "code": "TE19",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler",
+   "acusim": {
+    "female_gap_mm": 4.6,
+    "male_gap_mm": 7.4
+   }
+  },
+  {
+   "id": "TE19_R",
+   "code": "TE19",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler",
+   "acusim": {
+    "female_gap_mm": 4.6,
+    "male_gap_mm": 7.4
+   }
+  },
+  {
+   "id": "TE20_L",
+   "code": "TE20",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler",
+   "acusim": {
+    "female_gap_mm": 7.0,
+    "male_gap_mm": 9.3
+   }
+  },
+  {
+   "id": "TE20_R",
+   "code": "TE20",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler",
+   "acusim": {
+    "female_gap_mm": 7.0,
+    "male_gap_mm": 9.3
+   }
+  },
+  {
+   "id": "TE21_L",
+   "code": "TE21",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler",
+   "acusim": {
+    "female_gap_mm": 20.8,
+    "male_gap_mm": 15.4
+   }
+  },
+  {
+   "id": "TE21_R",
+   "code": "TE21",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler",
+   "acusim": {
+    "female_gap_mm": 20.8,
+    "male_gap_mm": 15.4
+   }
+  },
+  {
+   "id": "TE22_L",
+   "code": "TE22",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler",
+   "acusim": {
+    "female_gap_mm": 23.8,
+    "male_gap_mm": 18.9
+   }
+  },
+  {
+   "id": "TE22_R",
+   "code": "TE22",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler",
+   "acusim": {
+    "female_gap_mm": 23.8,
+    "male_gap_mm": 18.9
+   }
+  },
+  {
+   "id": "TE23_L",
+   "code": "TE23",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler",
+   "acusim": {
+    "female_gap_mm": 8.2,
+    "male_gap_mm": 9.4
+   }
+  },
+  {
+   "id": "TE23_R",
+   "code": "TE23",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler",
+   "acusim": {
+    "female_gap_mm": 8.2,
+    "male_gap_mm": 9.4
+   }
+  },
+  {
+   "id": "GB1_L",
+   "code": "GB1",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler",
+   "acusim": {
+    "female_gap_mm": 7.6,
+    "male_gap_mm": 7.3
+   }
+  },
+  {
+   "id": "GB1_R",
+   "code": "GB1",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler",
+   "acusim": {
+    "female_gap_mm": 7.6,
+    "male_gap_mm": 7.3
+   }
+  },
+  {
+   "id": "GB2_L",
+   "code": "GB2",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler",
+   "acusim": {
+    "female_gap_mm": 6.0,
+    "male_gap_mm": 5.7
+   }
+  },
+  {
+   "id": "GB2_R",
+   "code": "GB2",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler",
+   "acusim": {
+    "female_gap_mm": 6.0,
+    "male_gap_mm": 5.7
+   }
+  },
+  {
+   "id": "GB3_L",
+   "code": "GB3",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler",
+   "acusim": {
+    "female_gap_mm": 11.0,
+    "male_gap_mm": 6.8
+   }
+  },
+  {
+   "id": "GB3_R",
+   "code": "GB3",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler",
+   "acusim": {
+    "female_gap_mm": 11.0,
+    "male_gap_mm": 6.8
+   }
+  },
+  {
+   "id": "GB4_L",
+   "code": "GB4",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "flag",
+   "acusim": {
+    "female_gap_mm": 19.9,
+    "male_gap_mm": 9.8
+   }
+  },
+  {
+   "id": "GB4_R",
+   "code": "GB4",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "flag",
+   "acusim": {
+    "female_gap_mm": 19.9,
+    "male_gap_mm": 9.8
+   }
+  },
+  {
+   "id": "GB5_L",
+   "code": "GB5",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "flag",
+   "acusim": {
+    "female_gap_mm": 23.4,
+    "male_gap_mm": 9.0
+   }
+  },
+  {
+   "id": "GB5_R",
+   "code": "GB5",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "flag",
+   "acusim": {
+    "female_gap_mm": 23.4,
+    "male_gap_mm": 9.0
+   }
+  },
+  {
+   "id": "GB6_L",
+   "code": "GB6",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "flag",
+   "acusim": {
+    "female_gap_mm": 23.1,
+    "male_gap_mm": 9.1
+   }
+  },
+  {
+   "id": "GB6_R",
+   "code": "GB6",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "flag",
+   "acusim": {
+    "female_gap_mm": 23.1,
+    "male_gap_mm": 9.1
+   }
+  },
+  {
+   "id": "GB7_L",
+   "code": "GB7",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler",
+   "acusim": {
+    "female_gap_mm": 12.7,
+    "male_gap_mm": 9.4
+   }
+  },
+  {
+   "id": "GB7_R",
+   "code": "GB7",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler",
+   "acusim": {
+    "female_gap_mm": 12.7,
+    "male_gap_mm": 9.4
+   }
+  },
+  {
+   "id": "GB8_L",
+   "code": "GB8",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler",
+   "acusim": {
+    "female_gap_mm": 11.0,
+    "male_gap_mm": 12.7
+   }
+  },
+  {
+   "id": "GB8_R",
+   "code": "GB8",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler",
+   "acusim": {
+    "female_gap_mm": 11.0,
+    "male_gap_mm": 12.7
+   }
+  },
+  {
+   "id": "GB9_L",
+   "code": "GB9",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler",
+   "acusim": {
+    "female_gap_mm": 6.4,
+    "male_gap_mm": 14.0
+   }
+  },
+  {
+   "id": "GB9_R",
+   "code": "GB9",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler",
+   "acusim": {
+    "female_gap_mm": 6.4,
+    "male_gap_mm": 14.0
+   }
+  },
+  {
+   "id": "GB10_L",
+   "code": "GB10",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler",
+   "acusim": {
+    "female_gap_mm": 10.3,
+    "male_gap_mm": 10.6
+   }
+  },
+  {
+   "id": "GB10_R",
+   "code": "GB10",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler",
+   "acusim": {
+    "female_gap_mm": 10.3,
+    "male_gap_mm": 10.6
+   }
+  },
+  {
+   "id": "GB11_L",
+   "code": "GB11",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler",
+   "acusim": {
+    "female_gap_mm": 14.2,
+    "male_gap_mm": 4.8
+   }
+  },
+  {
+   "id": "GB11_R",
+   "code": "GB11",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler",
+   "acusim": {
+    "female_gap_mm": 14.2,
+    "male_gap_mm": 4.8
+   }
+  },
+  {
+   "id": "GB12_L",
+   "code": "GB12",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "head_mastoids",
+   "worst_ruler": "head_mastoids",
+   "cun_along_male": -0.19,
+   "cun_along_female": -0.24,
+   "cun_off_male": 0.35,
+   "cun_off_female": 0.36,
+   "score": 0.16,
+   "status": "ok",
+   "acusim": {
+    "female_gap_mm": 9.9,
+    "male_gap_mm": 14.0
+   }
+  },
+  {
+   "id": "GB12_R",
+   "code": "GB12",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "head_mastoids",
+   "worst_ruler": "head_mastoids",
+   "cun_along_male": 9.19,
+   "cun_along_female": 9.24,
+   "cun_off_male": 0.35,
+   "cun_off_female": 0.36,
+   "score": 0.16,
+   "status": "ok",
+   "acusim": {
+    "female_gap_mm": 9.9,
+    "male_gap_mm": 14.0
+   }
+  },
+  {
+   "id": "GB13_L",
+   "code": "GB13",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "head_frontal_hairline_corners",
+   "worst_ruler": "head_frontal_hairline_corners",
+   "cun_along_male": 1.44,
+   "cun_along_female": 1.41,
+   "cun_off_male": 1.54,
+   "cun_off_female": 2.36,
+   "score": 1.64,
+   "status": "flag",
+   "acusim": {
+    "female_gap_mm": 17.6,
+    "male_gap_mm": 4.4
+   }
+  },
+  {
+   "id": "GB13_R",
+   "code": "GB13",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "head_frontal_hairline_corners",
+   "worst_ruler": "head_frontal_hairline_corners",
+   "cun_along_male": 7.56,
+   "cun_along_female": 7.59,
+   "cun_off_male": 1.54,
+   "cun_off_female": 2.36,
+   "score": 1.64,
+   "status": "flag",
+   "acusim": {
+    "female_gap_mm": 17.6,
+    "male_gap_mm": 4.4
+   }
+  },
+  {
+   "id": "GB14_L",
+   "code": "GB14",
+   "rulers": 2,
+   "chest_under_breast": false,
+   "primary_ruler": "head_glabella_ant_hairline",
+   "worst_ruler": "head_ant_post_hairline",
+   "cun_along_male": 0.99,
+   "cun_along_female": 1.34,
+   "cun_off_male": 2.29,
+   "cun_off_female": 2.71,
+   "score": 1.16,
+   "status": "flag",
+   "acusim": {
+    "female_gap_mm": 7.4,
+    "male_gap_mm": 3.3
+   }
+  },
+  {
+   "id": "GB14_R",
+   "code": "GB14",
+   "rulers": 2,
+   "chest_under_breast": false,
+   "primary_ruler": "head_glabella_ant_hairline",
+   "worst_ruler": "head_ant_post_hairline",
+   "cun_along_male": 0.98,
+   "cun_along_female": 1.33,
+   "cun_off_male": 2.3,
+   "cun_off_female": 2.72,
+   "score": 1.17,
+   "status": "flag",
+   "acusim": {
+    "female_gap_mm": 7.4,
+    "male_gap_mm": 3.3
+   }
+  },
+  {
+   "id": "GB15_L",
+   "code": "GB15",
+   "rulers": 2,
+   "chest_under_breast": false,
+   "primary_ruler": "head_ant_post_hairline",
+   "worst_ruler": "head_frontal_hairline_corners",
+   "cun_along_male": 2.4,
+   "cun_along_female": 2.5,
+   "cun_off_male": 2.16,
+   "cun_off_female": 3.05,
+   "score": 1.78,
+   "status": "flag",
+   "acusim": {
+    "female_gap_mm": 20.8,
+    "male_gap_mm": 6.9
+   }
+  },
+  {
+   "id": "GB15_R",
+   "code": "GB15",
+   "rulers": 2,
+   "chest_under_breast": false,
+   "primary_ruler": "head_ant_post_hairline",
+   "worst_ruler": "head_frontal_hairline_corners",
+   "cun_along_male": 6.6,
+   "cun_along_female": 6.5,
+   "cun_off_male": 2.15,
+   "cun_off_female": 3.05,
+   "score": 1.78,
+   "status": "flag",
+   "acusim": {
+    "female_gap_mm": 20.8,
+    "male_gap_mm": 6.9
+   }
+  },
+  {
+   "id": "GB16_L",
+   "code": "GB16",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "head_frontal_hairline_corners",
+   "worst_ruler": "head_frontal_hairline_corners",
+   "cun_along_male": 2.37,
+   "cun_along_female": 2.58,
+   "cun_off_male": 2.39,
+   "cun_off_female": 3.04,
+   "score": 1.3,
+   "status": "flag",
+   "acusim": {
+    "female_gap_mm": 16.5,
+    "male_gap_mm": 16.5
+   }
+  },
+  {
+   "id": "GB16_R",
+   "code": "GB16",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "head_frontal_hairline_corners",
+   "worst_ruler": "head_frontal_hairline_corners",
+   "cun_along_male": 6.63,
+   "cun_along_female": 6.42,
+   "cun_off_male": 2.39,
+   "cun_off_female": 3.04,
+   "score": 1.29,
+   "status": "flag",
+   "acusim": {
+    "female_gap_mm": 16.5,
+    "male_gap_mm": 16.5
+   }
+  },
+  {
+   "id": "GB17_L",
+   "code": "GB17",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler",
+   "acusim": {
+    "female_gap_mm": 20.8,
+    "male_gap_mm": 21.4
+   }
+  },
+  {
+   "id": "GB17_R",
+   "code": "GB17",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler",
+   "acusim": {
+    "female_gap_mm": 20.8,
+    "male_gap_mm": 21.4
+   }
+  },
+  {
+   "id": "GB18_L",
+   "code": "GB18",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler",
+   "acusim": {
+    "female_gap_mm": 21.3,
+    "male_gap_mm": 21.2
+   }
+  },
+  {
+   "id": "GB18_R",
+   "code": "GB18",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler",
+   "acusim": {
+    "female_gap_mm": 21.3,
+    "male_gap_mm": 21.2
+   }
+  },
+  {
+   "id": "GB19_L",
+   "code": "GB19",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler",
+   "acusim": {
+    "female_gap_mm": 9.4,
+    "male_gap_mm": 16.4
+   }
+  },
+  {
+   "id": "GB19_R",
+   "code": "GB19",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler",
+   "acusim": {
+    "female_gap_mm": 9.4,
+    "male_gap_mm": 16.4
+   }
+  },
+  {
+   "id": "GB20_L",
+   "code": "GB20",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler",
+   "acusim": {
+    "female_gap_mm": 11.9,
+    "male_gap_mm": 7.7
+   }
+  },
+  {
+   "id": "GB20_R",
+   "code": "GB20",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler",
+   "acusim": {
+    "female_gap_mm": 11.9,
+    "male_gap_mm": 7.7
+   }
+  },
+  {
+   "id": "GB21_L",
+   "code": "GB21",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler",
+   "acusim": {
+    "female_gap_mm": 10.3,
+    "male_gap_mm": 13.0
+   }
+  },
+  {
+   "id": "GB21_R",
+   "code": "GB21",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler",
+   "acusim": {
+    "female_gap_mm": 10.3,
+    "male_gap_mm": 13.0
+   }
+  },
+  {
+   "id": "GB22_L",
+   "code": "GB22",
+   "rulers": 0,
+   "chest_under_breast": true,
+   "status": "chest: needs practitioner"
+  },
+  {
+   "id": "GB22_R",
+   "code": "GB22",
+   "rulers": 0,
+   "chest_under_breast": true,
+   "status": "chest: needs practitioner"
+  },
+  {
+   "id": "GB23_L",
+   "code": "GB23",
+   "rulers": 0,
+   "chest_under_breast": true,
+   "status": "chest: needs practitioner"
+  },
+  {
+   "id": "GB23_R",
+   "code": "GB23",
+   "rulers": 0,
+   "chest_under_breast": true,
+   "status": "chest: needs practitioner"
+  },
+  {
+   "id": "GB24_L",
+   "code": "GB24",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "GB24_R",
+   "code": "GB24",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "GB25_L",
+   "code": "GB25",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "GB25_R",
+   "code": "GB25",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "GB26_L",
+   "code": "GB26",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "GB26_R",
+   "code": "GB26",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "GB27_L",
+   "code": "GB27",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "GB27_R",
+   "code": "GB27",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "GB28_L",
+   "code": "GB28",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "GB28_R",
+   "code": "GB28",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "GB29_L",
+   "code": "GB29",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "GB29_R",
+   "code": "GB29",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "GB30_L",
+   "code": "GB30",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "GB30_R",
+   "code": "GB30",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "GB31_L",
+   "code": "GB31",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "thigh_greater_trochanter_popliteal_L",
+   "worst_ruler": "thigh_greater_trochanter_popliteal_L",
+   "cun_along_male": 10.31,
+   "cun_along_female": 10.31,
+   "cun_off_male": 2.46,
+   "cun_off_female": 1.89,
+   "score": 1.14,
+   "status": "flag",
+   "corrected": {
+    "from_cun": 11.22,
+    "to_cun": 10.31,
+    "ruler": "thigh_greater_trochanter_popliteal_L"
+   }
+  },
+  {
+   "id": "GB31_R",
+   "code": "GB31",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "thigh_greater_trochanter_popliteal_R",
+   "worst_ruler": "thigh_greater_trochanter_popliteal_R",
+   "cun_along_male": 10.31,
+   "cun_along_female": 10.31,
+   "cun_off_male": 2.46,
+   "cun_off_female": 1.8,
+   "score": 1.32,
+   "status": "flag",
+   "corrected": {
+    "from_cun": 11.55,
+    "to_cun": 10.31,
+    "ruler": "thigh_greater_trochanter_popliteal_R"
+   }
+  },
+  {
+   "id": "GB32_L",
+   "code": "GB32",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "GB32_R",
+   "code": "GB32",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "GB33_L",
+   "code": "GB33",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "knee_SP9_patella_apex_L",
+   "worst_ruler": "knee_SP9_patella_apex_L",
+   "cun_along_male": 1.93,
+   "cun_along_female": 1.91,
+   "cun_off_male": 2.12,
+   "cun_off_female": 2.84,
+   "score": 1.44,
+   "status": "flag",
+   "corrected": {
+    "from_cun": 3.31,
+    "to_cun": 1.93,
+    "ruler": "knee_SP9_patella_apex_L"
+   }
+  },
+  {
+   "id": "GB33_R",
+   "code": "GB33",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "knee_SP9_patella_apex_R",
+   "worst_ruler": "knee_SP9_patella_apex_R",
+   "cun_along_male": 1.93,
+   "cun_along_female": 1.91,
+   "cun_off_male": 2.12,
+   "cun_off_female": 2.82,
+   "score": 1.4,
+   "status": "flag",
+   "corrected": {
+    "from_cun": 3.28,
+    "to_cun": 1.93,
+    "ruler": "knee_SP9_patella_apex_R"
+   }
+  },
+  {
+   "id": "GB34_L",
+   "code": "GB34",
+   "rulers": 2,
+   "chest_under_breast": false,
+   "primary_ruler": "knee_SP9_patella_apex_L",
+   "worst_ruler": "leg_popliteal_lat_malleolus_L",
+   "cun_along_male": 2.94,
+   "cun_along_female": 3.99,
+   "cun_off_male": 2.26,
+   "cun_off_female": 2.44,
+   "score": 3.5,
+   "status": "flag",
+   "corrected": {
+    "from_cun": 1.94,
+    "to_cun": 1.25,
+    "ruler": "knee_SP9_patella_apex_L"
+   }
+  },
+  {
+   "id": "GB34_R",
+   "code": "GB34",
+   "rulers": 2,
+   "chest_under_breast": false,
+   "primary_ruler": "knee_SP9_patella_apex_R",
+   "worst_ruler": "leg_popliteal_lat_malleolus_R",
+   "cun_along_male": 2.94,
+   "cun_along_female": 4.01,
+   "cun_off_male": 2.26,
+   "cun_off_female": 2.44,
+   "score": 3.57,
+   "status": "flag",
+   "corrected": {
+    "from_cun": 1.88,
+    "to_cun": 1.25,
+    "ruler": "knee_SP9_patella_apex_R"
+   }
+  },
+  {
+   "id": "GB35_L",
+   "code": "GB35",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "leg_popliteal_lat_malleolus_L",
+   "worst_ruler": "leg_popliteal_lat_malleolus_L",
+   "cun_along_male": 9.04,
+   "cun_along_female": 9.02,
+   "cun_off_male": 1.22,
+   "cun_off_female": 1.16,
+   "score": 0.12,
+   "status": "ok",
+   "corrected": {
+    "from_cun": 8.12,
+    "to_cun": 9.04,
+    "ruler": "leg_popliteal_lat_malleolus_L"
+   }
+  },
+  {
+   "id": "GB35_R",
+   "code": "GB35",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "leg_popliteal_lat_malleolus_R",
+   "worst_ruler": "leg_popliteal_lat_malleolus_R",
+   "cun_along_male": 9.04,
+   "cun_along_female": 9.02,
+   "cun_off_male": 1.22,
+   "cun_off_female": 1.18,
+   "score": 0.09,
+   "status": "ok",
+   "corrected": {
+    "from_cun": 8.14,
+    "to_cun": 9.04,
+    "ruler": "leg_popliteal_lat_malleolus_R"
+   }
+  },
+  {
+   "id": "GB36_L",
+   "code": "GB36",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "leg_popliteal_lat_malleolus_L",
+   "worst_ruler": "leg_popliteal_lat_malleolus_L",
+   "cun_along_male": 9.12,
+   "cun_along_female": 9.1,
+   "cun_off_male": 1.54,
+   "cun_off_female": 1.41,
+   "score": 0.26,
+   "status": "ok",
+   "corrected": {
+    "from_cun": 8.57,
+    "to_cun": 9.12,
+    "ruler": "leg_popliteal_lat_malleolus_L"
+   }
+  },
+  {
+   "id": "GB36_R",
+   "code": "GB36",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "leg_popliteal_lat_malleolus_R",
+   "worst_ruler": "leg_popliteal_lat_malleolus_R",
+   "cun_along_male": 9.12,
+   "cun_along_female": 9.11,
+   "cun_off_male": 1.54,
+   "cun_off_female": 1.44,
+   "score": 0.19,
+   "status": "ok",
+   "corrected": {
+    "from_cun": 8.78,
+    "to_cun": 9.12,
+    "ruler": "leg_popliteal_lat_malleolus_R"
+   }
+  },
+  {
+   "id": "GB37_L",
+   "code": "GB37",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "leg_popliteal_lat_malleolus_L",
+   "worst_ruler": "leg_popliteal_lat_malleolus_L",
+   "cun_along_male": 10.9,
+   "cun_along_female": 10.87,
+   "cun_off_male": 1.13,
+   "cun_off_female": 0.99,
+   "score": 0.28,
+   "status": "ok",
+   "corrected": {
+    "from_cun": 10.24,
+    "to_cun": 10.9,
+    "ruler": "leg_popliteal_lat_malleolus_L"
+   }
+  },
+  {
+   "id": "GB37_R",
+   "code": "GB37",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "leg_popliteal_lat_malleolus_R",
+   "worst_ruler": "leg_popliteal_lat_malleolus_R",
+   "cun_along_male": 10.9,
+   "cun_along_female": 10.87,
+   "cun_off_male": 1.13,
+   "cun_off_female": 1.05,
+   "score": 0.17,
+   "status": "ok",
+   "corrected": {
+    "from_cun": 10.32,
+    "to_cun": 10.9,
+    "ruler": "leg_popliteal_lat_malleolus_R"
+   }
+  },
+  {
+   "id": "GB38_L",
+   "code": "GB38",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "leg_popliteal_lat_malleolus_L",
+   "worst_ruler": "leg_popliteal_lat_malleolus_L",
+   "cun_along_male": 11.8,
+   "cun_along_female": 11.78,
+   "cun_off_male": 0.94,
+   "cun_off_female": 0.84,
+   "score": 0.2,
+   "status": "ok",
+   "corrected": {
+    "from_cun": 11.37,
+    "to_cun": 11.8,
+    "ruler": "leg_popliteal_lat_malleolus_L"
+   }
+  },
+  {
+   "id": "GB38_R",
+   "code": "GB38",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "leg_popliteal_lat_malleolus_R",
+   "worst_ruler": "leg_popliteal_lat_malleolus_R",
+   "cun_along_male": 11.8,
+   "cun_along_female": 11.77,
+   "cun_off_male": 0.94,
+   "cun_off_female": 0.89,
+   "score": 0.1,
+   "status": "ok",
+   "corrected": {
+    "from_cun": 11.17,
+    "to_cun": 11.8,
+    "ruler": "leg_popliteal_lat_malleolus_R"
+   }
+  },
+  {
+   "id": "GB39_L",
+   "code": "GB39",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "leg_popliteal_lat_malleolus_L",
+   "worst_ruler": "leg_popliteal_lat_malleolus_L",
+   "cun_along_male": 12.67,
+   "cun_along_female": 12.66,
+   "cun_off_male": 0.76,
+   "cun_off_female": 0.64,
+   "score": 0.24,
+   "status": "ok",
+   "corrected": {
+    "from_cun": 12.37,
+    "to_cun": 12.67,
+    "ruler": "leg_popliteal_lat_malleolus_L"
+   }
+  },
+  {
+   "id": "GB39_R",
+   "code": "GB39",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "leg_popliteal_lat_malleolus_R",
+   "worst_ruler": "leg_popliteal_lat_malleolus_R",
+   "cun_along_male": 12.67,
+   "cun_along_female": 12.66,
+   "cun_off_male": 0.76,
+   "cun_off_female": 0.69,
+   "score": 0.13,
+   "status": "ok",
+   "corrected": {
+    "from_cun": 12.16,
+    "to_cun": 12.67,
+    "ruler": "leg_popliteal_lat_malleolus_R"
+   }
+  },
+  {
+   "id": "GB40_L",
+   "code": "GB40",
+   "rulers": 2,
+   "chest_under_breast": false,
+   "primary_ruler": "leg_popliteal_lat_malleolus_L",
+   "worst_ruler": "foot_med_malleolus_sole_L",
+   "cun_along_male": 0.85,
+   "cun_along_female": 0.59,
+   "cun_off_male": 2.45,
+   "cun_off_female": 2.03,
+   "score": 0.87,
+   "status": "ok",
+   "corrected": {
+    "from_cun": 16.17,
+    "to_cun": 15.76,
+    "ruler": "leg_popliteal_lat_malleolus_L"
+   }
+  },
+  {
+   "id": "GB40_R",
+   "code": "GB40",
+   "rulers": 2,
+   "chest_under_breast": false,
+   "primary_ruler": "leg_popliteal_lat_malleolus_R",
+   "worst_ruler": "foot_med_malleolus_sole_R",
+   "cun_along_male": 0.85,
+   "cun_along_female": 0.58,
+   "cun_off_male": 2.45,
+   "cun_off_female": 2.03,
+   "score": 0.87,
+   "status": "ok",
+   "corrected": {
+    "from_cun": 16.16,
+    "to_cun": 15.76,
+    "ruler": "leg_popliteal_lat_malleolus_R"
+   }
+  },
+  {
+   "id": "GB41_L",
+   "code": "GB41",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "GB41_R",
+   "code": "GB41",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "GB42_L",
+   "code": "GB42",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "GB42_R",
+   "code": "GB42",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "GB43_L",
+   "code": "GB43",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "GB43_R",
+   "code": "GB43",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "GB44_L",
+   "code": "GB44",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "GB44_R",
+   "code": "GB44",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "LR1_L",
+   "code": "LR1",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "LR1_R",
+   "code": "LR1",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "LR2_L",
+   "code": "LR2",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "LR2_R",
+   "code": "LR2",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "LR3_L",
+   "code": "LR3",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "LR3_R",
+   "code": "LR3",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "LR4_L",
+   "code": "LR4",
+   "rulers": 2,
+   "chest_under_breast": false,
+   "primary_ruler": "foot_med_malleolus_sole_L",
+   "worst_ruler": "leg_patella_apex_med_malleolus_L",
+   "cun_along_male": 14.32,
+   "cun_along_female": 14.27,
+   "cun_off_male": 1.77,
+   "cun_off_female": 1.59,
+   "score": 0.37,
+   "status": "ok",
+   "corrected": {
+    "from_cun": 0.28,
+    "to_cun": -0.15,
+    "ruler": "foot_med_malleolus_sole_L"
+   }
+  },
+  {
+   "id": "LR4_R",
+   "code": "LR4",
+   "rulers": 2,
+   "chest_under_breast": false,
+   "primary_ruler": "foot_med_malleolus_sole_R",
+   "worst_ruler": "leg_patella_apex_med_malleolus_R",
+   "cun_along_male": 14.32,
+   "cun_along_female": 14.29,
+   "cun_off_male": 1.77,
+   "cun_off_female": 1.6,
+   "score": 0.34,
+   "status": "ok",
+   "corrected": {
+    "from_cun": 0.26,
+    "to_cun": -0.15,
+    "ruler": "foot_med_malleolus_sole_R"
+   }
+  },
+  {
+   "id": "LR5_L",
+   "code": "LR5",
+   "rulers": 3,
+   "chest_under_breast": false,
+   "primary_ruler": "leg_patella_apex_med_malleolus_L",
+   "worst_ruler": "leg_popliteal_lat_malleolus_L",
+   "cun_along_male": 10.22,
+   "cun_along_female": 10.73,
+   "cun_off_male": 2.41,
+   "cun_off_female": 2.26,
+   "score": 1.7,
+   "status": "flag",
+   "corrected": {
+    "from_cun": 8.69,
+    "to_cun": 9.83,
+    "ruler": "leg_patella_apex_med_malleolus_L"
+   }
+  },
+  {
+   "id": "LR5_R",
+   "code": "LR5",
+   "rulers": 3,
+   "chest_under_breast": false,
+   "primary_ruler": "leg_patella_apex_med_malleolus_R",
+   "worst_ruler": "leg_popliteal_lat_malleolus_R",
+   "cun_along_male": 10.22,
+   "cun_along_female": 10.71,
+   "cun_off_male": 2.41,
+   "cun_off_female": 2.25,
+   "score": 1.65,
+   "status": "flag",
+   "corrected": {
+    "from_cun": 8.83,
+    "to_cun": 9.83,
+    "ruler": "leg_patella_apex_med_malleolus_R"
+   }
+  },
+  {
+   "id": "LR6_L",
+   "code": "LR6",
+   "rulers": 2,
+   "chest_under_breast": false,
+   "primary_ruler": "leg_patella_apex_med_malleolus_L",
+   "worst_ruler": "leg_patella_apex_med_malleolus_L",
+   "cun_along_male": 7.91,
+   "cun_along_female": 7.91,
+   "cun_off_male": 0.87,
+   "cun_off_female": 0.14,
+   "score": 1.46,
+   "status": "flag",
+   "corrected": {
+    "from_cun": 7.12,
+    "to_cun": 7.91,
+    "ruler": "leg_patella_apex_med_malleolus_L"
+   }
+  },
+  {
+   "id": "LR6_R",
+   "code": "LR6",
+   "rulers": 2,
+   "chest_under_breast": false,
+   "primary_ruler": "leg_patella_apex_med_malleolus_R",
+   "worst_ruler": "leg_patella_apex_med_malleolus_R",
+   "cun_along_male": 7.91,
+   "cun_along_female": 7.91,
+   "cun_off_male": 0.87,
+   "cun_off_female": 0.13,
+   "score": 1.49,
+   "status": "flag",
+   "corrected": {
+    "from_cun": 7.33,
+    "to_cun": 7.91,
+    "ruler": "leg_patella_apex_med_malleolus_R"
+   }
+  },
+  {
+   "id": "LR7_L",
+   "code": "LR7",
+   "rulers": 2,
+   "chest_under_breast": false,
+   "primary_ruler": "knee_SP9_patella_apex_L",
+   "worst_ruler": "knee_SP9_patella_apex_L",
+   "cun_along_male": -0.35,
+   "cun_along_female": -0.22,
+   "cun_off_male": 0.42,
+   "cun_off_female": 0.65,
+   "score": 0.47,
+   "status": "ok",
+   "corrected": {
+    "from_cun": -0.02,
+    "to_cun": -0.35,
+    "ruler": "knee_SP9_patella_apex_L"
+   }
+  },
+  {
+   "id": "LR7_R",
+   "code": "LR7",
+   "rulers": 2,
+   "chest_under_breast": false,
+   "primary_ruler": "knee_SP9_patella_apex_R",
+   "worst_ruler": "leg_SP9_KI3",
+   "cun_along_male": -0.27,
+   "cun_along_female": -0.59,
+   "cun_off_male": 1.11,
+   "cun_off_female": 0.89,
+   "score": 1.07,
+   "status": "flag"
+  },
+  {
+   "id": "LR8_L",
+   "code": "LR8",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "knee_SP9_patella_apex_L",
+   "worst_ruler": "knee_SP9_patella_apex_L",
+   "cun_along_male": 0.11,
+   "cun_along_female": 0.42,
+   "cun_off_male": 0.98,
+   "cun_off_female": 1.18,
+   "score": 1.02,
+   "status": "flag",
+   "corrected": {
+    "from_cun": 0.79,
+    "to_cun": 0.11,
+    "ruler": "knee_SP9_patella_apex_L"
+   }
+  },
+  {
+   "id": "LR8_R",
+   "code": "LR8",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "knee_SP9_patella_apex_R",
+   "worst_ruler": "knee_SP9_patella_apex_R",
+   "cun_along_male": 0.11,
+   "cun_along_female": 0.41,
+   "cun_off_male": 0.98,
+   "cun_off_female": 1.18,
+   "score": 0.99,
+   "status": "ok",
+   "corrected": {
+    "from_cun": 0.76,
+    "to_cun": 0.11,
+    "ruler": "knee_SP9_patella_apex_R"
+   }
+  },
+  {
+   "id": "LR9_L",
+   "code": "LR9",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "LR9_R",
+   "code": "LR9",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "LR10_L",
+   "code": "LR10",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "LR10_R",
+   "code": "LR10",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "LR11_L",
+   "code": "LR11",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "LR11_R",
+   "code": "LR11",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "LR12_L",
+   "code": "LR12",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "abdomen_umbilicus_pubic",
+   "worst_ruler": "abdomen_umbilicus_pubic",
+   "cun_along_male": 5.22,
+   "cun_along_female": 5.3,
+   "cun_off_male": 1.52,
+   "cun_off_female": 1.7,
+   "score": 0.36,
+   "status": "ok"
+  },
+  {
+   "id": "LR12_R",
+   "code": "LR12",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "abdomen_umbilicus_pubic",
+   "worst_ruler": "abdomen_umbilicus_pubic",
+   "cun_along_male": 5.22,
+   "cun_along_female": 5.3,
+   "cun_off_male": 1.51,
+   "cun_off_female": 1.66,
+   "score": 0.31,
+   "status": "ok"
+  },
+  {
+   "id": "LR13_L",
+   "code": "LR13",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "LR13_R",
+   "code": "LR13",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "LR14_L",
+   "code": "LR14",
+   "rulers": 1,
+   "chest_under_breast": true,
+   "primary_ruler": "chest_nipples",
+   "worst_ruler": "chest_nipples",
+   "cun_along_male": 0.26,
+   "cun_along_female": 0.55,
+   "cun_off_male": 2.23,
+   "cun_off_female": 2.34,
+   "score": 0.95,
+   "status": "chest: needs practitioner"
+  },
+  {
+   "id": "LR14_R",
+   "code": "LR14",
+   "rulers": 1,
+   "chest_under_breast": true,
+   "primary_ruler": "chest_nipples",
+   "worst_ruler": "chest_nipples",
+   "cun_along_male": 7.74,
+   "cun_along_female": 7.41,
+   "cun_off_male": 2.23,
+   "cun_off_female": 2.38,
+   "score": 1.08,
+   "status": "chest: needs practitioner"
+  },
+  {
+   "id": "GV1_M",
+   "code": "GV1",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "GV2_M",
+   "code": "GV2",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "GV3_M",
+   "code": "GV3",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "GV4_M",
+   "code": "GV4",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "GV5_M",
+   "code": "GV5",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "GV6_M",
+   "code": "GV6",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "GV7_M",
+   "code": "GV7",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "GV8_M",
+   "code": "GV8",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "GV9_M",
+   "code": "GV9",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "GV10_M",
+   "code": "GV10",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "back_scapular_medial_borders",
+   "worst_ruler": "back_scapular_medial_borders",
+   "cun_along_male": 2.99,
+   "cun_along_female": 3.0,
+   "cun_off_male": 1.77,
+   "cun_off_female": 2.57,
+   "score": 1.61,
+   "status": "flag"
+  },
+  {
+   "id": "GV11_M",
+   "code": "GV11",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "back_scapular_medial_borders",
+   "worst_ruler": "back_scapular_medial_borders",
+   "cun_along_male": 2.99,
+   "cun_along_female": 3.0,
+   "cun_off_male": 0.7,
+   "cun_off_female": 0.91,
+   "score": 0.42,
+   "status": "ok"
+  },
+  {
+   "id": "GV12_M",
+   "code": "GV12",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "GV13_M",
+   "code": "GV13",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler",
+   "acusim": {
+    "female_gap_mm": 4.7,
+    "male_gap_mm": 7.9
+   }
+  },
+  {
+   "id": "GV14_M",
+   "code": "GV14",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler",
+   "acusim": {
+    "female_gap_mm": 2.4,
+    "male_gap_mm": 3.8
+   }
+  },
+  {
+   "id": "GV15_M",
+   "code": "GV15",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "head_ant_post_hairline",
+   "worst_ruler": "head_ant_post_hairline",
+   "cun_along_male": 11.35,
+   "cun_along_female": 11.34,
+   "cun_off_male": 0.9,
+   "cun_off_female": 0.68,
+   "score": 0.44,
+   "status": "ok",
+   "acusim": {
+    "female_gap_mm": 12.1,
+    "male_gap_mm": 5.8
+   }
+  },
+  {
+   "id": "GV16_M",
+   "code": "GV16",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "head_ant_post_hairline",
+   "worst_ruler": "head_ant_post_hairline",
+   "cun_along_male": 10.93,
+   "cun_along_female": 10.91,
+   "cun_off_male": 1.99,
+   "cun_off_female": 1.34,
+   "score": 1.31,
+   "status": "flag",
+   "acusim": {
+    "female_gap_mm": 9.4,
+    "male_gap_mm": 4.7
+   }
+  },
+  {
+   "id": "GV17_M",
+   "code": "GV17",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler",
+   "acusim": {
+    "female_gap_mm": 9.3,
+    "male_gap_mm": 14.4
+   }
+  },
+  {
+   "id": "GV18_M",
+   "code": "GV18",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler",
+   "acusim": {
+    "female_gap_mm": 9.0,
+    "male_gap_mm": 17.1
+   }
+  },
+  {
+   "id": "GV19_M",
+   "code": "GV19",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler",
+   "acusim": {
+    "female_gap_mm": 13.3,
+    "male_gap_mm": 18.3
+   }
+  },
+  {
+   "id": "GV20_M",
+   "code": "GV20",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler",
+   "acusim": {
+    "female_gap_mm": 6.1,
+    "male_gap_mm": 10.0
+   }
+  },
+  {
+   "id": "GV21_M",
+   "code": "GV21",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler",
+   "acusim": {
+    "female_gap_mm": 8.9,
+    "male_gap_mm": 10.9
+   }
+  },
+  {
+   "id": "GV22_M",
+   "code": "GV22",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler",
+   "acusim": {
+    "female_gap_mm": 8.1,
+    "male_gap_mm": 6.2
+   }
+  },
+  {
+   "id": "GV23_M",
+   "code": "GV23",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "head_ant_post_hairline",
+   "worst_ruler": "head_ant_post_hairline",
+   "cun_along_male": -0.11,
+   "cun_along_female": -0.12,
+   "cun_off_male": 1.41,
+   "cun_off_female": 1.44,
+   "score": 0.06,
+   "status": "ok",
+   "acusim": {
+    "female_gap_mm": 7.2,
+    "male_gap_mm": 10.0
+   }
+  },
+  {
+   "id": "GV24_M",
+   "code": "GV24",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "head_ant_post_hairline",
+   "worst_ruler": "head_ant_post_hairline",
+   "cun_along_male": -0.07,
+   "cun_along_female": -0.09,
+   "cun_off_male": 0.59,
+   "cun_off_female": 0.57,
+   "score": 0.07,
+   "status": "ok",
+   "acusim": {
+    "female_gap_mm": 14.3,
+    "male_gap_mm": 6.4
+   }
+  },
+  {
+   "id": "GV25_M",
+   "code": "GV25",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler",
+   "acusim": {
+    "female_gap_mm": 10.8,
+    "male_gap_mm": 5.0
+   }
+  },
+  {
+   "id": "GV26_M",
+   "code": "GV26",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "flag",
+   "acusim": {
+    "female_gap_mm": 24.5,
+    "male_gap_mm": 7.4
+   }
+  },
+  {
+   "id": "GV27_M",
+   "code": "GV27",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "flag",
+   "acusim": {
+    "female_gap_mm": 23.3,
+    "male_gap_mm": 6.3
+   }
+  },
+  {
+   "id": "GV28_M",
+   "code": "GV28",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "flag",
+   "acusim": {
+    "female_gap_mm": 22.6,
+    "male_gap_mm": 9.6
+   }
+  },
+  {
+   "id": "CV1_M",
+   "code": "CV1",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler"
+  },
+  {
+   "id": "CV2_M",
+   "code": "CV2",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "abdomen_umbilicus_pubic",
+   "worst_ruler": "abdomen_umbilicus_pubic",
+   "cun_along_male": 5.0,
+   "cun_along_female": 5.0,
+   "cun_off_male": 0.0,
+   "cun_off_female": 0.0,
+   "score": 0.0,
+   "status": "ok"
+  },
+  {
+   "id": "CV3_M",
+   "code": "CV3",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "abdomen_umbilicus_pubic",
+   "worst_ruler": "abdomen_umbilicus_pubic",
+   "cun_along_male": 4.02,
+   "cun_along_female": 4.21,
+   "cun_off_male": 0.27,
+   "cun_off_female": 0.11,
+   "score": 0.65,
+   "status": "ok"
+  },
+  {
+   "id": "CV4_M",
+   "code": "CV4",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "abdomen_umbilicus_pubic",
+   "worst_ruler": "abdomen_umbilicus_pubic",
+   "cun_along_male": 2.95,
+   "cun_along_female": 2.95,
+   "cun_off_male": 0.45,
+   "cun_off_female": 0.18,
+   "score": 0.54,
+   "status": "ok",
+   "corrected": {
+    "from_cun": 3.31,
+    "to_cun": 2.95,
+    "ruler": "abdomen_umbilicus_pubic"
+   }
+  },
+  {
+   "id": "CV5_M",
+   "code": "CV5",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "abdomen_umbilicus_pubic",
+   "worst_ruler": "abdomen_umbilicus_pubic",
+   "cun_along_male": 1.92,
+   "cun_along_female": 1.93,
+   "cun_off_male": 0.56,
+   "cun_off_female": 0.31,
+   "score": 0.49,
+   "status": "ok",
+   "corrected": {
+    "from_cun": 2.24,
+    "to_cun": 1.92,
+    "ruler": "abdomen_umbilicus_pubic"
+   }
+  },
+  {
+   "id": "CV6_M",
+   "code": "CV6",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "abdomen_umbilicus_pubic",
+   "worst_ruler": "abdomen_umbilicus_pubic",
+   "cun_along_male": 1.36,
+   "cun_along_female": 1.62,
+   "cun_off_male": 0.57,
+   "cun_off_female": 0.3,
+   "score": 0.86,
+   "status": "ok"
+  },
+  {
+   "id": "CV7_M",
+   "code": "CV7",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "abdomen_umbilicus_pubic",
+   "worst_ruler": "abdomen_umbilicus_pubic",
+   "cun_along_male": 0.73,
+   "cun_along_female": 0.94,
+   "cun_off_male": 0.49,
+   "cun_off_female": 0.28,
+   "score": 0.67,
+   "status": "ok"
+  },
+  {
+   "id": "CV8_M",
+   "code": "CV8",
+   "rulers": 2,
+   "chest_under_breast": false,
+   "primary_ruler": "abdomen_umbilicus_pubic",
+   "worst_ruler": "abdomen_xiphisternal_umbilicus",
+   "cun_along_male": 8.0,
+   "cun_along_female": 8.0,
+   "cun_off_male": 0.0,
+   "cun_off_female": 0.0,
+   "score": 0.0,
+   "status": "ok"
+  },
+  {
+   "id": "CV9_M",
+   "code": "CV9",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "abdomen_xiphisternal_umbilicus",
+   "worst_ruler": "abdomen_xiphisternal_umbilicus",
+   "cun_along_male": 6.94,
+   "cun_along_female": 6.91,
+   "cun_off_male": 0.25,
+   "cun_off_female": 0.05,
+   "score": 0.4,
+   "status": "ok"
+  },
+  {
+   "id": "CV10_M",
+   "code": "CV10",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "abdomen_xiphisternal_umbilicus",
+   "worst_ruler": "abdomen_xiphisternal_umbilicus",
+   "cun_along_male": 5.95,
+   "cun_along_female": 5.9,
+   "cun_off_male": 0.38,
+   "cun_off_female": 0.08,
+   "score": 0.59,
+   "status": "ok"
+  },
+  {
+   "id": "CV11_M",
+   "code": "CV11",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "abdomen_xiphisternal_umbilicus",
+   "worst_ruler": "abdomen_xiphisternal_umbilicus",
+   "cun_along_male": 4.98,
+   "cun_along_female": 4.89,
+   "cun_off_male": 0.49,
+   "cun_off_female": 0.16,
+   "score": 0.65,
+   "status": "ok"
+  },
+  {
+   "id": "CV12_M",
+   "code": "CV12",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "abdomen_xiphisternal_umbilicus",
+   "worst_ruler": "abdomen_xiphisternal_umbilicus",
+   "cun_along_male": 3.99,
+   "cun_along_female": 3.81,
+   "cun_off_male": 0.58,
+   "cun_off_female": 0.17,
+   "score": 0.81,
+   "status": "ok"
+  },
+  {
+   "id": "CV13_M",
+   "code": "CV13",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "abdomen_xiphisternal_umbilicus",
+   "worst_ruler": "abdomen_xiphisternal_umbilicus",
+   "cun_along_male": 3.02,
+   "cun_along_female": 2.72,
+   "cun_off_male": 0.57,
+   "cun_off_female": 0.15,
+   "score": 0.98,
+   "status": "ok"
+  },
+  {
+   "id": "CV14_M",
+   "code": "CV14",
+   "rulers": 1,
+   "chest_under_breast": true,
+   "primary_ruler": "abdomen_xiphisternal_umbilicus",
+   "worst_ruler": "abdomen_xiphisternal_umbilicus",
+   "cun_along_male": 2.05,
+   "cun_along_female": 1.71,
+   "cun_off_male": 0.49,
+   "cun_off_female": 0.11,
+   "score": 1.13,
+   "status": "chest: needs practitioner"
+  },
+  {
+   "id": "CV15_M",
+   "code": "CV15",
+   "rulers": 2,
+   "chest_under_breast": true,
+   "primary_ruler": "abdomen_xiphisternal_umbilicus",
+   "worst_ruler": "abdomen_xiphisternal_umbilicus",
+   "cun_along_male": 1.03,
+   "cun_along_female": 1.0,
+   "cun_off_male": 0.29,
+   "cun_off_female": 0.1,
+   "score": 0.39,
+   "status": "chest: needs practitioner"
+  },
+  {
+   "id": "CV16_M",
+   "code": "CV16",
+   "rulers": 3,
+   "chest_under_breast": true,
+   "primary_ruler": "chest_suprasternal_xiphisternal",
+   "worst_ruler": "chest_nipples",
+   "cun_along_male": 4.0,
+   "cun_along_female": 4.0,
+   "cun_off_male": 1.27,
+   "cun_off_female": 1.26,
+   "score": 0.02,
+   "status": "chest: needs practitioner"
+  },
+  {
+   "id": "CV17_M",
+   "code": "CV17",
+   "rulers": 2,
+   "chest_under_breast": true,
+   "primary_ruler": "chest_nipples",
+   "worst_ruler": "chest_suprasternal_xiphisternal",
+   "cun_along_male": 7.0,
+   "cun_along_female": 6.11,
+   "cun_off_male": 0.6,
+   "cun_off_female": 0.56,
+   "score": 2.98,
+   "status": "chest: needs practitioner"
+  },
+  {
+   "id": "CV18_M",
+   "code": "CV18",
+   "rulers": 2,
+   "chest_under_breast": false,
+   "primary_ruler": "chest_suprasternal_xiphisternal",
+   "worst_ruler": "chest_suprasternal_xiphisternal",
+   "cun_along_male": 5.35,
+   "cun_along_female": 5.34,
+   "cun_off_male": 0.78,
+   "cun_off_female": 0.6,
+   "score": 0.37,
+   "status": "ok",
+   "corrected": {
+    "from_cun": 4.03,
+    "to_cun": 5.35,
+    "ruler": "chest_suprasternal_xiphisternal"
+   }
+  },
+  {
+   "id": "CV19_M",
+   "code": "CV19",
+   "rulers": 2,
+   "chest_under_breast": false,
+   "primary_ruler": "chest_suprasternal_xiphisternal",
+   "worst_ruler": "chest_nipples",
+   "cun_along_male": 4.01,
+   "cun_along_female": 4.03,
+   "cun_off_male": 2.23,
+   "cun_off_female": 2.41,
+   "score": 0.36,
+   "status": "ok",
+   "corrected": {
+    "from_cun": 2.96,
+    "to_cun": 3.84,
+    "ruler": "chest_suprasternal_xiphisternal"
+   }
+  },
+  {
+   "id": "CV20_M",
+   "code": "CV20",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "chest_suprasternal_xiphisternal",
+   "worst_ruler": "chest_suprasternal_xiphisternal",
+   "cun_along_male": 2.68,
+   "cun_along_female": 2.68,
+   "cun_off_male": 0.7,
+   "cun_off_female": 0.59,
+   "score": 0.22,
+   "status": "ok",
+   "corrected": {
+    "from_cun": 2.24,
+    "to_cun": 2.68,
+    "ruler": "chest_suprasternal_xiphisternal"
+   }
+  },
+  {
+   "id": "CV21_M",
+   "code": "CV21",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "chest_suprasternal_xiphisternal",
+   "worst_ruler": "chest_suprasternal_xiphisternal",
+   "cun_along_male": 1.69,
+   "cun_along_female": 1.5,
+   "cun_off_male": 0.49,
+   "cun_off_female": 0.4,
+   "score": 0.61,
+   "status": "ok"
+  },
+  {
+   "id": "CV22_M",
+   "code": "CV22",
+   "rulers": 1,
+   "chest_under_breast": false,
+   "primary_ruler": "chest_suprasternal_xiphisternal",
+   "worst_ruler": "chest_suprasternal_xiphisternal",
+   "cun_along_male": 0.0,
+   "cun_along_female": 0.0,
+   "cun_off_male": 0.0,
+   "cun_off_female": 0.0,
+   "score": 0.0,
+   "status": "ok"
+  },
+  {
+   "id": "CV23_M",
+   "code": "CV23",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "no ruler",
+   "acusim": {
+    "female_gap_mm": 10.9,
+    "male_gap_mm": 9.5
+   }
+  },
+  {
+   "id": "CV24_M",
+   "code": "CV24",
+   "rulers": 0,
+   "chest_under_breast": false,
+   "status": "flag",
+   "acusim": {
+    "female_gap_mm": 16.7,
+    "male_gap_mm": 3.9
+   }
+  }
+ ],
+ "acusim": {
+  "source": "AcuSim test_F/test_M markers, github.com/ZoeApokalypse/acuSim (public domain)",
+  "points_compared": 80,
+  "median_gap_mm": {
+   "female_vs_ours": 12.0,
+   "male_vs_panel": 9.5
+  },
+  "rule": "flag when the female gap exceeds the male gap by more than 10 mm"
+ }
+}

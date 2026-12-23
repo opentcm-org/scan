@@ -48,3 +48,9 @@ The note of one ruler (`head_glabella_ant_hairline`) cites the note on Yintang i
 ## Meridian lines
 
 The lines in `data/meridians.json` were computed by the authors on the skin of this body through the points of `data/points.json`. The order in which points are joined follows the body-surface course shown in standard meridian charts and the point order of WHO 2008.
+
+## Female display variant (`variants/female/`)
+
+The unverified female body is MakeHuman's female (base mesh, targets and default rig: CC0,
+<https://github.com/makehumancommunity/makehuman>), posed to the Acu361 stance. The Acu361 points, meridians and rulers
+were carried onto it; that data stays CC BY-SA 4.0. See `variants/female/README.md`.

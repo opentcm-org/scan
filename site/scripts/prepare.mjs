@@ -10,6 +10,8 @@
 //
 //   node scripts/prepare.mjs               rebuild everything
 //   node scripts/prepare.mjs --if-missing  skip when the outputs exist and the inputs are unchanged
+//   node scripts/prepare.mjs --variant female   build the unverified female display variant from ../variants/female
+//                                               (skin layer only) into public/female/
 import { createHash } from 'node:crypto';
 import { execFile } from 'node:child_process';
 import { promisify } from 'node:util';
@@ -23,26 +25,33 @@ const run = promisify(execFile);
 const here = path.dirname(fileURLToPath(import.meta.url));
 const SITE = path.resolve(here, '..');
 const REPO = path.resolve(SITE, '..');
-const DATA = path.join(REPO, 'data');
-const OUT_BODY = path.join(SITE, 'public/body');
-const OUT_DATA = path.join(SITE, 'public/data');
+const vi = process.argv.indexOf('--variant');
+const VARIANT = vi > 0 ? process.argv[vi + 1] : null;
+if (VARIANT !== null && !/^[a-z]+$/.test(VARIANT || '')) throw new Error('--variant needs a lowercase name');
+const VDIR = VARIANT ? path.join(REPO, 'variants', VARIANT) : null;
+const DATA = VDIR ? path.join(VDIR, 'data') : path.join(REPO, 'data');
+const OUT_BODY = path.join(SITE, VARIANT ? `public/${VARIANT}/body` : 'public/body');
+const OUT_DATA = path.join(SITE, VARIANT ? `public/${VARIANT}/data` : 'public/data');
+const GARMENT = VDIR ? path.join(VDIR, 'garment.glb') : path.join(SITE, 'display/garment.glb');
+const PREFIX = VARIANT ? `${VARIANT}/` : '';
 const GLTFPACK = path.join(SITE, 'node_modules/gltfpack/cli.js');
 const FLAGS = ['-cc', '-ce', 'ext', '-vp', '16', '-kn', '-ke'];
-const LAYERS = ['skin', 'muscle', 'bone', 'ligament', 'organ', 'vessel', 'nerve'];
+const LAYERS = VARIANT ? ['skin'] : ['skin', 'muscle', 'bone', 'ligament', 'organ', 'vessel', 'nerve'];
 const DATA_FILES = ['points.json', 'points.csv', 'meridians.json', 'rulers.json', 'manifest.json'];
+if (process.argv.includes('--variant')) DATA_FILES.push('check.json');
 const MAX_ERR_MM = 0.1;
-const VERSION = 'prepare/3';
+const VERSION = 'prepare/4';
 const rel = (p) => path.relative(REPO, p).split(path.sep).join('/');
 
 const inputs = [
   ...LAYERS.map((l) => ({ id: l, src: path.join(DATA, 'body', `${l}.glb`) })),
-  { id: 'garment', src: path.join(SITE, 'display/garment.glb') },
+  { id: 'garment', src: GARMENT },
 ];
 const sha = (b) => createHash('sha256').update(b).digest('hex');
 const kb = (b) => `${(b / 1024).toFixed(0)} KB`;
 
 async function stamp() {
-  const h = createHash('sha256').update(VERSION + FLAGS.join(' '));
+  const h = createHash('sha256').update(VERSION + FLAGS.join(' ') + (VARIANT || ''));
   for (const f of [...inputs.map((i) => i.src), ...DATA_FILES.map((f) => path.join(DATA, f))]) h.update(await fs.readFile(f));
   h.update(await fs.readFile(fileURLToPath(import.meta.url)));
   return h.digest('hex');
@@ -145,7 +154,7 @@ async function main() {
     const o = await readGlb(ob); const c = await readGlb(cb);
     const err = compareMeshes(o, c, inp.id);
     let tris = 0, verts = 0; for (const m of o.meshes) { tris += m.F.length / 3; verts += m.V.length / 3; }
-    layers[inp.id] = { file: `body/${inp.id}.glb`, bytes: cb.length, source_bytes: ob.length, nodes: o.meshes.length, vertices: verts,
+    layers[inp.id] = { file: `${PREFIX}body/${inp.id}.glb`, bytes: cb.length, source_bytes: ob.length, nodes: o.meshes.length, vertices: verts,
       triangles: tris, max_vertex_error_mm: +err.toFixed(4) };
     if (inp.id === 'skin') { skinOrig = o; skinComp = c; }
     console.log(`  ${inp.id.padEnd(8)} ${kb(ob.length).padStart(9)} -> ${kb(cb.length).padStart(8)}  ${String(o.meshes.length).padStart(4)} nodes  max vertex error ${err.toFixed(4)} mm`);
@@ -164,7 +173,7 @@ async function main() {
   console.log(`  points -> skin surface: original max ${maxO.toFixed(4)} mm; compressed max ${maxC.toFixed(4)} mm, mean ${(sumC / points.length).toFixed(4)} mm (${points.length} points)`);
 
   // 3. points and meridian samples under the display garment -> outer garment surface (display only)
-  const garment = merge((await readGlb(await fs.readFile(path.join(SITE, 'display/garment.glb')))).meshes);
+  const garment = merge((await readGlb(await fs.readFile(GARMENT))).meshes);
   const gGrid = new TriGrid(garment.V, garment.F, 8);
   const gb = { lo: [Infinity, Infinity, Infinity], hi: [-Infinity, -Infinity, -Infinity] };
   for (let i = 0; i < garment.V.length; i += 3) for (let c = 0; c < 3; c++) {
@@ -210,7 +219,7 @@ async function main() {
   for (const f of DATA_FILES) await fs.copyFile(path.join(DATA, f), path.join(OUT_DATA, f));
 
   await fs.writeFile(path.join(OUT_BODY, 'index.json'), JSON.stringify({
-    gltfpack: gltfpackVersion, flags: FLAGS.join(' '), layers,
+    variant: VARIANT, verified: !VARIANT, gltfpack: gltfpackVersion, flags: FLAGS.join(' '), layers,
     check: { points: points.length, point_to_skin_max_mm: +maxC.toFixed(4), point_to_skin_mean_mm: +(sumC / points.length).toFixed(4) },
   }, null, 1));
   await fs.writeFile(stampFile, st);

@@ -1,5 +1,6 @@
 import * as THREE from 'three';
 import type { Atlas, Point } from '../data';
+import { VARIANT, REVIEW } from '../data';
 import { boneName } from '../data';
 import { MERIDIANS, MERIDIAN, LAYERS, meridianName, type LayerId } from '../palette';
 import { getLang, onLang, setLang, t, type Lang } from '../i18n';
@@ -73,15 +74,18 @@ export class Explorer {
   private build() {
     const counts = new Map<string, number>();
     for (const p of this.atlas.points) counts.set(p.meridian, (counts.get(p.meridian) || 0) + 1);
-    const layerRows = LAYERS.map((l) => `<li><label class="toggle" data-layer="${l.id}"><span class="sw" style="background:${l.color}"></span>` +
+    const layerRows = LAYERS.filter((l) => !VARIANT || l.id === 'skin').map((l) => `<li><label class="toggle" data-layer="${l.id}"><span class="sw" style="background:${l.color}"></span>` +
       `<span data-t="layer_${l.id}"></span><span class="st"></span><input type="checkbox" ${l.id === 'skin' ? 'checked' : ''}><span class="knob"></span>` +
       `<span class="bar" hidden><span></span></span></label>${l.id === 'skin' ? `<div class="slider"><span data-t="skinOpacity"></span><output>100%</output><input type="range" min="0" max="100" value="100" step="1" data-t-aria="skinOpacity"></div>` : ''}</li>`).join('');
     const merRows = MERIDIANS.map((m) => `<li><button type="button" data-mer="${m.code}" aria-pressed="false"><span class="dot" style="background:${m.color}"></span>` +
       `<span class="mc">${m.code}</span><span class="mn" data-mname="${m.code}"></span><span class="mk">${counts.get(m.code) || 0}</span></button></li>`).join('');
-    this.ui.innerHTML = `
+const bodySwitch = REVIEW ? `<section class="psec body-sw"><h3><span>Body</span></h3><div class="cl-mode" role="group" aria-label="Body">` +
+      `<a href="?review" aria-pressed="${!VARIANT}">Male · verified</a><a href="?body=female" aria-pressed="${VARIANT === 'female'}">Female · review</a></div></section>` : '';
+    const banner = VARIANT ? `<div class="variant-banner" role="note"><b>Female body · review only.</b> Points were carried over automatically from the panel-verified male model and checked against the WHO proportional measurements. They have <b>not</b> been verified by practitioners. <a href="?review">Back to the verified body</a></div>` : '';
+    this.ui.innerHTML = `${banner}
       <aside class="panel" id="panel" aria-label="Controls">
         <div class="panel-head"><b data-t="controls"></b><button type="button" class="icon-btn" data-close-panel data-t-aria="close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
-        <section class="psec"><h3><span data-t="meridians"></span><button type="button" data-showall hidden data-t="showAll"></button></h3><ul class="mlist">${merRows}</ul></section>
+        ${bodySwitch}<section class="psec"><h3><span data-t="meridians"></span><button type="button" data-showall hidden data-t="showAll"></button></h3><ul class="mlist">${merRows}</ul></section>
         <section class="psec"><h3><span data-t="layers"></span></h3><ul class="toggles">${layerRows}</ul></section>
         <section class="psec"><h3><span data-t="overlays"></span></h3><ul class="toggles">
           <li><label class="toggle" data-ov="points"><span class="sw" style="background:conic-gradient(${MERIDIANS.map((m, i) => `${m.color} ${i * 25.7}deg ${(i + 1) * 25.7}deg`).join(',')});border-radius:50%"></span><span data-t="points"></span><span class="st"></span><input type="checkbox" checked><span class="knob"></span></label></li>
@@ -98,7 +102,7 @@ export class Explorer {
       <button type="button" class="fab" aria-controls="panel" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10"/></svg><span data-t="controls"></span></button>
       <p class="hint"><span data-hint></span></p>
       <svg class="axes" viewBox="-28 -28 56 56" aria-hidden="true"></svg>
-      <p class="credit"><a href="#license">Body: Z-Anatomy · CC BY-SA 4.0</a></p>`;
+      <p class="credit"><a href="#license">${VARIANT ? 'Body: MakeHuman (CC0) · points CC BY-SA 4.0 · unverified' : 'Body: Z-Anatomy · CC BY-SA 4.0'}</a></p>`;
     this.panel = $('#panel', this.ui);
     this.card = $('#card', this.ui);
 
@@ -207,6 +211,7 @@ export class Explorer {
   }
 
   setLayer(id: LayerId, on: boolean) {
+    if (VARIANT && id !== 'skin') return; // the female variant has the skin only
     const range = $<HTMLInputElement>('.slider input', this.panel);
     this.v.body.want(id, on);
     const inner = LAYERS.filter((l) => l.id !== 'skin' && this.v.body.isWanted(l.id)).length;
@@ -272,6 +277,20 @@ export class Explorer {
     return { prev: same[i - 1] || null, next: same[i + 1] || null };
   }
 
+  private checkRows(p: Point) {
+    const r = this.atlas.check?.get(p.id);
+    const label: Record<string, string> = {
+      ok: 'Passes the automatic cun check', flag: 'Off by more than 0.3 cun on a WHO ruler',
+      'no ruler': 'No proportional ruler covers it: practitioner check only', 'chest: needs practitioner': 'Defined by the nipple or rib spaces: practitioner check only',
+    };
+    const st = r ? r.status : 'unknown';
+    const cls = st === 'ok' ? 'ok' : st === 'flag' ? 'w' : 'q';
+    const fix = r?.corrected ? `<span class="sub">Moved back from ${r.corrected.from_cun} to ${r.corrected.to_cun} cun along ${esc(r.corrected.ruler.replace(/_/g, ' '))}</span>` : '';
+    return `<dt>Automatic check</dt><dd><span class="chk ${cls}">${esc(label[st] || st)}</span>${fix}</dd>
+        ${r?.acusim ? `<dt>vs AcuSim</dt><dd><span class="chk ${r.acusim.female_gap_mm - r.acusim.male_gap_mm > 10 ? 'w' : 'ok'}">${r.acusim.female_gap_mm} mm from AcuSim's female</span><span class="sub">The panel male is ${r.acusim.male_gap_mm} mm from AcuSim's male</span></dd>` : ''}
+        <dt>Practitioner review</dt><dd><span class="chk q">Not yet reviewed</span></dd>`;
+  }
+
   private renderCard() {
     const p = this.sel; if (!p) return;
     const s = t(), lang = getLang();
@@ -294,8 +313,8 @@ export class Explorer {
       </div>
       <dl>
         <dt>${esc(s.side)}</dt><dd>${p.side === 'M' ? esc(s.side_M) : esc(p.side === 'L' ? s.side_L : s.side_R)}${mirror ? ` <button type="button" class="mini" data-act="mirror">${esc(s.mirror)} →</button>` : ''}</dd>
-        <dt>${esc(s.nearestBone)}</dt><dd title="${esc(p.nearest_bone)}">${esc(bone.name)}${esc(boneSide)}</dd>
-        <dt>${esc(s.boneDistance)}</dt><dd><span class="tnum">${p.bone_distance_mm.toFixed(1)} mm</span><span class="sub">${esc(s.boneNote)}</span></dd>
+        ${VARIANT ? this.checkRows(p) : `<dt>${esc(s.nearestBone)}</dt><dd title="${esc(p.nearest_bone)}">${esc(bone.name)}${esc(boneSide)}</dd>
+        <dt>${esc(s.boneDistance)}</dt><dd><span class="tnum">${p.bone_distance_mm.toFixed(1)} mm</span><span class="sub">${esc(s.boneNote)}</span></dd>`}
       </dl>
       ${lifted ? `<p class="card-note"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 11v5M12 8v.01"/></svg>${esc(s.lifted)}</p>` : ''}
       <div class="card-actions">
